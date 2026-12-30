@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="44" viewBox="0 0 152 44" role="img" aria-label="Leave a tip">
+  <rect x="1" y="1" width="150" height="42" rx="10" fill="#17191d" stroke="#e0b27a" stroke-width="1.5"/>
+  <g fill="none" stroke="#e0b27a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 19h17v7a7 7 0 0 1-7 7h-3a7 7 0 0 1-7-7z"/>
+    <path d="M33 21h2.5a3.5 3.5 0 0 1 0 7H32.500"/>
+    <path d="M21 14.500c-1.500-1.500 1.500-2.500 0-4.500M28 14.500c-1.500-1.500 1.500-2.500 0-4.500"/>
+  </g>
+  <text x="50" y="27.500" fill="#f2f2f3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600">Leave a tip</text>
+</svg>

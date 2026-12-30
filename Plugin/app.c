@@ -15,7 +15,7 @@ LV_FONT_DECLARE(font_xs)
 LV_FONT_DECLARE(font_l)
 LV_FONT_DECLARE(font_xl)
 
-#define VERSION "0.6.0"
+#define VERSION "0.6.1"
 #define BASE   0x0b0c0e
 #define TEXT   0xf2f2f3
 #define MUTED  0x9a9ca2
@@ -286,11 +286,28 @@ static void scene_apply(void)
     if (pics[base + PIC_DIAL].state == 2) picture(dial, &pics[base + PIC_DIAL].dsc);
 }
 
-/* setup.ini лежит рядом с плагином на флешке и правится до установки: language=ru|en, protocol=auto|mtp03|moip.
- * Действует, пока на экране не сохранён свой выбор. */
+/* Название машины над картинкой: car= из setup.ini. Остаются только знаки, которые есть в шрифте. */
+static char car_name[97] = "BMW X1 xDrive";
+static void car_name_set(const char *s, const char *end)
+{
+    unsigned n = 0, chars = 0;
+    while (end > s && (unsigned char)end[-1] <= ' ') --end;
+    while (s < end && (unsigned char)*s <= ' ') ++s;
+    while (s < end && chars < 48) {
+        unsigned a = (unsigned char)*s, b = s + 1 < end ? (unsigned char)s[1] : 0, c;
+        if (a >= 0x20 && a < 0x7f) { car_name[n++] = *s++; ++chars; continue; }
+        c = (a & 0xe0) == 0xc0 && (b & 0xc0) == 0x80 ? (a & 31u) << 6 | (b & 63u) : 0;
+        if (c == 0x401 || c == 0x451 || (c >= 0x410 && c <= 0x44f)) { car_name[n++] = *s; car_name[n++] = s[1]; ++chars; }
+        s += c ? 2 : 1;
+    }
+    car_name[n] = 0;
+}
+
+/* setup.ini лежит рядом с плагином на флешке и правится до установки: car=название, language=ru|en, protocol=auto|mtp03|moip.
+ * Язык и протокол действуют, пока на экране не сохранён свой выбор; название всегда берётся отсюда. */
 static void setup_load(void)
 {
-    static char b[1024];
+    static char b[2048];
     long n = cfw_file_read(CFW_ASSET, "setup.ini", 0, b, sizeof b - 1);
     char *p = b, *q;
     if (n <= 0) return;
@@ -300,8 +317,9 @@ static void setup_load(void)
         unsigned k = 0;
         for (q = p; *q && *q != '\n'; ++q)
             if ((unsigned char)*q > ' ' && (unsigned char)*q < 0x7f && k < sizeof word - 1) word[k++] = *q >= 'A' && *q <= 'Z' ? (char)(*q + 32) : *q;
-        if (*q) ++q;
         word[k] = 0;
+        if (!strncmp(word, "car=", 4)) car_name_set(strchr(p, '=') + 1, q);
+        if (*q) ++q;
         if (!strcmp(word, "language=en")) cfg.english = 1;
         else if (!strcmp(word, "language=ru")) cfg.english = 0;
         else if (!strcmp(word, "protocol=auto")) cfg.link = MD_LINK_AUTO;
@@ -497,6 +515,7 @@ static void build_live(lv_obj_t *p)
     int i, r = d->r - (SPORT ? 40 : 44);
     speed = label(p, SPORT ? 60 : 46, 66, &font_xl, TEXT, DASH);
     speed_unit = label(p, 0, 0, &font_m, TEXT, T("км/ч", "km/h"));
+    lv_obj_align_to(speed_unit, speed, LV_ALIGN_OUT_RIGHT_BOTTOM, 8, -9); /* до первых данных тоже на месте */
 
     arc = lv_arc_create(p);
     lv_obj_remove_style_all(arc);
@@ -1057,7 +1076,11 @@ static void build_common(lv_obj_t *s)
     link_ = label(s, 0, 0, &font_b, ACCENT, md_source_is_demo() ? T("Демо-данные", "Demo data") : md_source_status());
     lv_obj_align(link_, LV_ALIGN_TOP_RIGHT, -24, 9);
 
-    label(s, 656, 56, &font_m, TEXT, "BMW X1 xDrive");
+    {
+        lv_obj_t *t = label(s, 656, 56, &font_m, TEXT, car_name);
+        lv_obj_set_size(t, 600, 28); /* длинное название кончается многоточием */
+        lv_label_set_long_mode(t, LV_LABEL_LONG_DOT);
+    }
     car_sub = label(s, 656, 86, &font_s, MUTED, "");
 
     side_icon = icon(s, 28, 438, &icon_turbo, MUTED);

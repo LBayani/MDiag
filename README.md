@@ -1,3 +1,5 @@
+[![Leave a tip](docs/tip.svg)](https://hipolink.net/lbayani/tips)
+
 [Русская версия](README.ru.md)
 
 # MDiag
@@ -30,13 +32,13 @@ The screenshots come from the PC test bench with simulated values.
 | Control units | E series (KWP2000). F series (UDS) is not supported |
 
 **Tested in a car:** BMW X1 E84 20d with CIC ASN, version 0.4.0: `mtp03` connection, gauges, reading faults.
-**Tested only on the bench so far:** everything new in 0.6.0, `MOIP` included. Reports from owners of a standard CIC are welcome: open an issue and attach `CFW_DATA/mdiag/car.log` from the stick.
+**Tested only on the bench so far:** everything new in 0.6.x, `MOIP` included. Reports from owners of a standard CIC are welcome: open an issue and attach `CFW_DATA/mdiag/car.log` from the stick.
 
 ## Installation
 
-1. Download [`MDiag-0.6.0-USB.zip`](https://github.com/LBayani/MDiag/raw/main/dist/MDiag-0.6.0-USB.zip).
+1. Download [`MDiag-0.6.1-USB.zip`](https://github.com/LBayani/MDiag/raw/main/dist/MDiag-0.6.1-USB.zip).
 2. Extract it to the root of an empty **FAT32** USB stick. The root must contain `copie_scr.sh`, `CFW` and `plugins`.
-3. For English from the first start, open `plugins/mdiag/setup.ini` and set `language=en`. The protocol can be set there too: `protocol=auto`, `mtp03` or `moip`.
+3. For English from the first start, open `plugins/mdiag/setup.ini` and set `language=en`. The same file sets the car name (`car=BMW M3 F80`) and the protocol (`protocol=auto`, `mtp03` or `moip`).
 4. Park the car, switch the ignition on, wait until the CIC has started and insert the stick.
 5. Wait for the installation and the CIC restart. The report is `CFWINSTALL.TXT` on the stick.
 6. Open **Vehicle Information > MDiag**.
@@ -61,8 +63,9 @@ Run only one diagnosis program at a time: close INPA, BMW Diagnostics and Live M
 1. Take [`template/car_template.jpg`](template/car_template.jpg) and the prompt from [`template/prompt.txt`](template/prompt.txt).
 2. Replace the three parts in `[brackets]`: the car, the color, the lights.
 3. Give the picture and the prompt to an image generator that accepts a reference image. If the result is not 1280x480, the converter fits it.
-4. Open [`MDiag_Backdrops.exe`](https://github.com/LBayani/MDiag/raw/main/dist/MDiag_Backdrops.exe) and drop the picture on a slot: day, night, diagnosis or M Sport.
-5. Press **Write to USB** with the MDiag stick inserted, then insert the stick into the car.
+4. On the stick, open `plugins/mdiag/setup.ini` and write your model: `car=BMW M3 F80 Competition`.
+5. Open [`MDiag_Backdrops.exe`](https://github.com/LBayani/MDiag/raw/main/dist/MDiag_Backdrops.exe) and drop the picture on a slot: day, night, diagnosis or M Sport.
+6. Press **Write to USB** with the MDiag stick inserted: it also raises the version, so the CIC notices the new name. Then insert the stick into the car.
 
 ![Converter](docs/screens/converter.png)
 
@@ -81,7 +84,7 @@ STRICT COMPOSITION & TECHNICAL SPECIFICATIONS:
 
 </details>
 
-A plugin update brings the original pictures back, so write yours again after it. The title "BMW X1 xDrive" and the fault markers on the car are fixed in the code.
+A plugin update brings the original pictures back, so write yours again after it, the name included. The fault markers on the car are placed for the template angle.
 
 ## Safety
 

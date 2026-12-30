@@ -226,7 +226,7 @@ fn save(hwnd: HWND, to_usb: bool) {
     });
     APP.with_borrow_mut(|a| match &result {
         Ok(v) if to_usb => a.say(false, tr!("Записано на флешку, картинок: {total}. Версия {v}. Можно нести в машину.", "Written to the stick, pictures: {total}. Version {v}. Ready for the car.")),
-        Ok(v) if base.is_none() => a.say(false, tr!("Готово, картинок: {total}. Версия {v}. Если плагин новее 0.6.0, вставьте флешку с ним и нажмите ещё раз.", "Done, pictures: {total}. Version {v}. If the plugin is newer than 0.6.0, insert its stick and press again.")),
+        Ok(v) if base.is_none() => a.say(false, tr!("Готово, картинок: {total}. Версия {v}. Если плагин новее 0.6.1, вставьте флешку с ним и нажмите ещё раз.", "Done, pictures: {total}. Version {v}. If the plugin is newer than 0.6.1, insert its stick and press again.")),
         Ok(v) => a.say(false, tr!("Готово, картинок: {total}. Версия {v}. Папка открыта: скопируйте из неё всё в plugins\\mdiag.", "Done, pictures: {total}. Version {v}. The folder is open: copy everything to plugins\\mdiag.")),
         Err(e) => a.say(true, e.clone()),
     });

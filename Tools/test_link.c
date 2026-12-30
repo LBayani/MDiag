@@ -13,7 +13,13 @@ int main(int c, char **a) {
     /* setup.ini из Блокнота: BOM, CRLF, пробелы, регистр */
     setup = "\xef\xbb\xbf# x\r\n Language = EN \r\nprotocol=MOIP";
     app = cfw_app_query(); app->start(); if (app->open(0, 1280, 480)) return 1; app->visible(1);
-    NEED(md_english && cfg.link == MD_LINK_MOIP);
+    NEED(md_english && cfg.link == MD_LINK_MOIP && !strcmp(car_name, "BMW X1 xDrive")); /* строки car= нет: прежнее название */
+    { static const char *const in[][2] = {{"car= BMW M3 F80 = Competition \r\nlanguage=en", "BMW M3 F80 = Competition"}, {"\xef\xbb\xbf" "car=\nprotocol=moip", ""}, {"CAR = Лада Нива", "Лада Нива"},
+        {"car=Citro\xc3\xabn \xf0\x9f\x9a\x97 C5\xd0", "Citron  C5"}, {"#car=X\ncar=A\xff\xfe" "B", "AB"}}; char big[300] = "car=";
+      const char *old = setup; for (i = 0; i < 5; ++i) { setup = in[i][0]; setup_load(); if (strcmp(car_name, in[i][1])) { printf("CAR %u [%s]\n", i, car_name); return 1; } }
+      for (i = 0; i < 100; ++i) strcat(big, "Ж");
+      setup = big; setup_load(); NEED(strlen(car_name) == 96); build_all(); refresh(); run(300); shot("car_long"); NEED(lv_obj_get_x(speed_unit) > 46);
+      setup = "car=BMW M3 F80 Competition"; setup_load(); build_all(); refresh(); scene_apply(); setup = old; }
     run(9000); NEED(!opened && !strcmp(md_source_status(), "No MOIP service (TCP)")); shot("en_nomoip"); /* выбран MOIP: канал mtp03 не трогаем */
     { static const uint8_t v2[] = {2, 1, 0, 0, 1, 2, 3, 9, 9}, bad[] = {3, 0, 0, 0, 1, 2, 3, 9, 9, 7, 9}; /* настройки 0.5.3 сохраняются, язык и протокол берутся из setup.ini */
       cfw_file_write(CFW_DATA, "config", v2, sizeof v2); cfg.english = 0; config_load(); NEED(cfg.theme == 1 && cfg.english == 1 && cfg.link == MD_LINK_MOIP && cfg.version == 3);
