@@ -1,0 +1,3 @@
+5cfcc1f43f0e0f32977db8faa2e32e22651dc49a469fdbcdceb5db2b035ec778  MDiag-0.6.0-USB.zip
+fe4b02bbf9bd19e86d5bf193f4f41468a412b4daab65fd78a7a997e508f35d1a  MDiag_Backdrops.exe
+f74eec9ae726215ae22adedc6449cf5d5848bd7170c7fb875772d73e81ab633a  mdiag.zip

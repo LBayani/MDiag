@@ -25,7 +25,7 @@ The screenshots come from the PC test bench with simulated values.
 | | |
 |---|---|
 | Head unit | CIC HIGH, wide 8.8" screen (1280x480), `REMOTE_HMI` coded active |
-| Framework | CFW 0.12.0, included in the release archive |
+| Framework | CFW 0.12.0, included in the USB archive |
 | Engine values | N47 diesel (DDE7). Other engines may show dashes |
 | Control units | E series (KWP2000). F series (UDS) is not supported |
 
@@ -34,7 +34,7 @@ The screenshots come from the PC test bench with simulated values.
 
 ## Installation
 
-1. Download `MDiag-0.6.0-USB.zip` from [Releases](https://github.com/LBayani/MDiag/releases/latest).
+1. Download [`MDiag-0.6.0-USB.zip`](https://github.com/LBayani/MDiag/raw/main/dist/MDiag-0.6.0-USB.zip).
 2. Extract it to the root of an empty **FAT32** USB stick. The root must contain `copie_scr.sh`, `CFW` and `plugins`.
 3. For English from the first start, open `plugins/mdiag/setup.ini` and set `language=en`. The protocol can be set there too: `protocol=auto`, `mtp03` or `moip`.
 4. Park the car, switch the ignition on, wait until the CIC has started and insert the stick.
@@ -61,7 +61,7 @@ Run only one diagnosis program at a time: close INPA, BMW Diagnostics and Live M
 1. Take [`template/car_template.jpg`](template/car_template.jpg) and the prompt from [`template/prompt.txt`](template/prompt.txt).
 2. Replace the three parts in `[brackets]`: the car, the color, the lights.
 3. Give the picture and the prompt to an image generator that accepts a reference image. If the result is not 1280x480, the converter fits it.
-4. Open `MDiag_Backdrops.exe` from [Releases](https://github.com/LBayani/MDiag/releases/latest) and drop the picture on a slot: day, night, diagnosis or M Sport.
+4. Open [`MDiag_Backdrops.exe`](https://github.com/LBayani/MDiag/raw/main/dist/MDiag_Backdrops.exe) and drop the picture on a slot: day, night, diagnosis or M Sport.
 5. Press **Write to USB** with the MDiag stick inserted, then insert the stick into the car.
 
 ![Converter](docs/screens/converter.png)

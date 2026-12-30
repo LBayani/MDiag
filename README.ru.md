@@ -25,7 +25,7 @@
 | | |
 |---|---|
 | Головное устройство | CIC HIGH, широкий экран 8.8" (1280x480), закодирован `REMOTE_HMI=aktiv` |
-| Фреймворк | CFW 0.12.0, уже в архиве релиза |
+| Фреймворк | CFW 0.12.0, уже в архиве для флешки |
 | Параметры двигателя | дизель N47 (DDE7). На других моторах возможны прочерки |
 | Блоки | E-серия (KWP2000). F-серия (UDS) не поддержана |
 
@@ -34,7 +34,7 @@
 
 ## Установка
 
-1. Скачайте `MDiag-0.6.0-USB.zip` в разделе [Releases](https://github.com/LBayani/MDiag/releases/latest).
+1. Скачайте [`MDiag-0.6.0-USB.zip`](https://github.com/LBayani/MDiag/raw/main/dist/MDiag-0.6.0-USB.zip).
 2. Распакуйте в корень пустой флешки **FAT32**. В корне должны лежать `copie_scr.sh`, `CFW` и `plugins`.
 3. При желании откройте `plugins/mdiag/setup.ini` и задайте язык (`language=ru` или `en`) и протокол (`protocol=auto`, `mtp03` или `moip`). Позже они меняются на экране.
 4. Остановите машину, включите зажигание, дождитесь загрузки CIC и вставьте флешку.
@@ -61,7 +61,7 @@
 1. Возьмите [`template/car_template.jpg`](template/car_template.jpg) и промпт из [`template/prompt.ru.txt`](template/prompt.ru.txt).
 2. Замените три места в `[квадратных скобках]`: машину, цвет, свет.
 3. Отдайте картинку и промпт генератору изображений, который принимает референс. Если размер выйдет не 1280x480, конвертер подгонит.
-4. Откройте `MDiag_Backdrops.exe` из [Releases](https://github.com/LBayani/MDiag/releases/latest) и перетащите картинку в нужное окно: день, ночь, диагностика или спорт.
+4. Откройте [`MDiag_Backdrops.exe`](https://github.com/LBayani/MDiag/raw/main/dist/MDiag_Backdrops.exe) и перетащите картинку в нужное окно: день, ночь, диагностика или спорт.
 5. Вставьте флешку с MDiag, нажмите **«Записать на флешку»**, затем вставьте её в машину.
 
 ![Конвертер](docs/screens/converter_ru.png)

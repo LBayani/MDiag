@@ -4,6 +4,7 @@
 |---|---|
 | `Plugin` | App source and assets. `car_link.c`: protocol choice and session, `car_qnx.c`: mtp03 channel, `source_car.c`: values and faults, `app.c`: screen |
 | `Tools` | Build, tests, asset scripts, `MDiag_Backdrops` (Rust) |
+| `dist` | Ready files: USB archive, plugin alone, converter |
 | `IMG` | Source pictures for the backdrops |
 | `template` | Car template and prompt |
 

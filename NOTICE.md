@@ -15,7 +15,7 @@ Required Notice: Copyright (c) 2026 josemalm32 (https://github.com/josemalm32)
 
 License: [PolyForm Noncommercial 1.0.0](licenses/PolyForm-Noncommercial-1.0.0.md), https://polyformproject.org/licenses/noncommercial/1.0.0
 
-- CIC Plugin Framework (CFW): SDK used for the build; unmodified CFW 0.12.0 binaries are inside the release USB archive.
+- CIC Plugin Framework (CFW): SDK used for the build; unmodified CFW 0.12.0 binaries are inside `dist/MDiag-0.6.0-USB.zip`.
 - BMW Diagnostics: fault descriptions `dtc_*.txt`; `dte_*.txt` is an English translation of them.
 - CIC Live Monitor: engine measurement numbers.
 - CIC xDrive: xDrive clutch request.
