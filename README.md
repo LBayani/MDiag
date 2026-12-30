@@ -26,7 +26,7 @@ The screenshots come from the PC test bench with simulated values.
 
 | | |
 |---|---|
-| Head unit | CIC HIGH, wide 8.8" screen (1280x480), `REMOTE_HMI` coded active |
+| Head unit | CIC HIGH, wide 8.8" screen (1280x480), `REMOTE_HMI=aktiv` coded, see the [coding list](docs/CODING.md) |
 | Framework | CFW 0.12.0, included in the USB archive |
 | Engine values | N47 diesel (DDE7). Other engines may show dashes |
 | Control units | E series (KWP2000). F series (UDS) is not supported |
@@ -35,6 +35,8 @@ The screenshots come from the PC test bench with simulated values.
 **Tested only on the bench so far:** everything new in 0.6.x, `MOIP` included. Reports from owners of a standard CIC are welcome: open an issue and attach `CFW_DATA/mdiag/car.log` from the stick.
 
 ## Installation
+
+Check the CIC coding first: `REMOTE_HMI=aktiv` is required. Full list and steps: [docs/CODING.md](docs/CODING.md).
 
 1. Download [`MDiag-0.6.1-USB.zip`](https://github.com/LBayani/MDiag/raw/main/dist/MDiag-0.6.1-USB.zip).
 2. Extract it to the root of an empty **FAT32** USB stick. The root must contain `copie_scr.sh`, `CFW` and `plugins`.
