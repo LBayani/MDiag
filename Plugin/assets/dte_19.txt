@@ -1,0 +1,56 @@
+5209 Terminal 30: undervoltage
+520A Terminal 30: overvoltage
+520B Terminal 30: open circuit
+520C Terminal 30g: undervoltage
+520D Terminal 30g: open circuit
+5212 Motor position sensor: faulty
+5213 Servomotor: load circuit fault
+5214 Electric load circuit: faulty
+5215 Control unit: internal fault (Watchdog)
+5216 Control unit: overtemperature
+5219 Control unit: EEPROM read/write error
+521A Control unit: EEPROM End of Life
+521C Control unit: not coded
+521D Coding data: implausible
+521E Control unit: not permitted swap from another car
+521F Applied torque outside the torque curve
+5220 End stop search: implausible
+5221 Armature circuit resistance: implausible
+5222 Control unit: fault of the whole system
+5223 End of transfer case service life reached
+5224 VTG: oil wear
+5225 Classification: missing
+5226 Initial calibration: missing
+5227 Calibration: faulty
+522A Control unit: internal fault (Watchdog, unexpected reset)
+522B Control unit: internal fault (Watchdog, deactivated)
+522D Control unit: internal fault
+522E Offset compensation: faulty
+5245 Wrong part fitted - transfer case does not match the vehicle variant
+5246 Wrong part fitted - transfer case ATCx5L does not match the vehicle variant
+5247 VTG: calibration angle deviation outside tolerance
+5248 VTG: classification plausibility check failed or not possible
+5249 Transfer case temporarily shut down
+524A Transfer case temporarily shut down - actuator protection
+524D Unexpected PWM deactivation
+524E Motor position sensor: faulty
+524F Drivetrain protection function deactivated
+5252 Applied torque outside the torque curve
+CF4B PT-CAN communication fault
+CF57 Message (Engine 1, 1D0): message missing
+CF5D Message (Mileage/range, 330): message missing
+CF5E Message (Terminal status, 130): message missing
+CF60 Message (Target torque request, BB): message missing
+CF63 Message (Torque 3 PT-CAN, AA): message missing
+CF6D Message (Mileage/range, 330): error in the message
+CF6E Message (Terminal status, 130): error in the message
+CF70 Message (Target torque request, BB): error in the message
+CF73 Message (Torque 3 PT-CAN, AA): error in the message
+CF77 Message (Engine 1, 1D0): implausible signal or value
+CF7D Signal from the instrument cluster: Mileage/range
+CF7E Signal from CAS: Terminal status
+CF80 Signal from DSC: Target torque request
+CF83 Signal from engine management: Torque 3
+CF86 Message (Torque 3 PT-CAN, AA): message missing
+CF8C Test bench mode
+FFFF Unknown fault location

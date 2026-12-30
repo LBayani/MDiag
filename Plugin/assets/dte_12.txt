@@ -1,0 +1,1662 @@
+2E3B EWS tamper protection
+2E3C EWS tamper protection
+2E3D EWS-DDE interface
+2E3F EWS-DDE interface
+2E40 EWS-DDE interface
+2E41 EWS-DDE interface
+2E42 DDE control unit, internal (EWS data)
+2E43 DDE control unit, internal (EWS data)
+2E44 DDE control unit, internal (EWS data)
+2E45 DDE control unit, internal (EWS data)
+2E46 EWS-DDE message faulty
+2E47 EWS-DDE message faulty
+32ED SWT tamper protection
+32EE SWT tamper protection
+32EF SWT tamper protection
+3E81 CC message (ID 278)
+3E82 CC message (ID 220)
+3E83 CC message (ID 397)
+3E84 CC message (ID 450)
+3E85 CC message (ID 27)
+3E86 CC message (ID 229)
+3E87 CC message (ID 25)
+3E88 CC message (ID 212)
+3E89 CC message (ID 39)
+3E8A CC message (ID 257)
+3E90 Crankshaft sensor, signal
+3E91 Crankshaft sensor, signal
+3EAA Rail pressure plausibility CPC (coupled pressure/quantity control)
+3EBA Rail pressure plausibility CPC (coupled pressure/quantity control)
+3EC0 Camshaft sensor, signal
+3EC1 Camshaft sensor, signal
+3ECA Rail pressure plausibility CPC (coupled pressure/quantity control)
+3EE0 Coolant temperature sensor, signal
+3EE1 Coolant temperature sensor, signal
+3EE2 Coolant temperature sensor, signal
+3EF0 Coolant temperature sensor, plausibility
+3F00 Boost pressure sensor, signal
+3F01 Boost pressure sensor, signal
+3F03 Boost pressure sensor, signal
+3F10 Accelerator pedal module sensor 1, signal
+3F11 Accelerator pedal module sensor 1, signal
+3F20 Accelerator pedal module sensor 2, signal
+3F21 Accelerator pedal module sensor 2, signal
+3F25 Charge air hose monitoring
+3F30 Rail pressure sensor, signal
+3F31 Rail pressure sensor, signal
+3F35 Charge air hose monitoring at idle
+3F40 Rail pressure sensor offset test
+3F41 Rail pressure sensor offset test
+3F50 Vehicle speed signal
+3F53 Vehicle speed signal
+3F62 Vehicle speed signal over CAN
+3F70 Intake air temperature sensor, signal
+3F71 Intake air temperature sensor, signal
+3F80 Outside temperature sensor, signal
+3F81 Outside temperature sensor, signal
+3F90 Oil pressure sensor, signal
+3F91 Oil pressure sensor, signal
+3FF0 Air mass meter
+3FF1 Air mass meter
+4000 Fuel temperature sensor, signal
+4001 Fuel temperature sensor, signal
+4010 Exhaust back-pressure sensor before particulate filter, signal
+4011 Exhaust back-pressure sensor before particulate filter, signal
+4020 Exhaust temperature sensor before particulate filter, signal
+4021 Exhaust temperature sensor before particulate filter, signal
+4060 Ambient pressure sensor (inside the control unit), signal
+4061 Ambient pressure sensor (inside the control unit), signal
+4073 Clutch switch, signal
+4083 Brake light / brake test switch, signals
+4093 Info - safety case
+40A4 EGR actuator position, long-term drift
+40B4 EGR actuator position, short-term drift
+40D4 EGR actuator, position control
+40E0 Alternator
+40E9 EGR actuator, position control
+4120 DDE main relay
+4121 DDE main relay
+412E Message (STAT_ZV_KLAPPEN, 0x2FC)
+412F Message (STAT_ZV_KLAPPEN, 0x2FC)
+4130 Swirl flap actuator, activation
+4134 Neutral sensor, signal
+4139 Neutral sensor, signal
+413E Neutral sensor, signal
+413F Neutral sensor, signal
+4141 Swirl flap actuator, activation
+4152 Swirl flap actuator, activation
+4153 Swirl flap actuator, activation
+4160 Delivery pump relay, activation
+4161 Delivery pump relay, activation
+4162 Delivery pump relay, activation
+4165 Particulate filter system
+4166 Particulate filter system
+416F Neutral position, adjustment
+4175 Exhaust temperature sensor before particulate filter, signal
+4176 Exhaust temperature sensor before particulate filter, signal
+4180 Boost actuator, activation
+4185 Exhaust temperature sensor before catalytic converter, signal
+4186 Exhaust temperature sensor before catalytic converter, signal
+4187 DFC_Layer_SPA_HS
+4191 Boost actuator, activation
+41A2 Boost actuator, activation
+41A3 Boost actuator, activation
+41B0 EGR actuator, activation
+41D1 EGR actuator, activation
+41D7 Lambda sensor, Nernst voltage signal
+41E2 EGR actuator, activation
+41E3 EGR actuator, activation
+41E7 Lambda sensor, pump current signal
+41ED DDE control unit, internal (cyclic authentication)
+41F0 Electric fan, activation
+41F1 Electric fan, activation
+41F2 Electric fan, activation
+41F3 Electric fan, activation
+41F7 Lambda sensor, virtual ground signal
+41FA DFC_HegnAbrtSlfDiagB1S2
+41FB DFC_HegnAbrtSlfDiagB1S1
+41FC Exhaust temperature sensor after auxiliary EGR cooler, range
+41FD DDE control unit, internal (cyclic authentication)
+41FE Exhaust temperature sensor after auxiliary EGR cooler, range
+41FF Coolant temperature sensor before EGR cooler, range
+4200 Coolant temperature sensor before EGR cooler, range
+4201 Coolant temperature sensor before EGR cooler, plausibility
+4202 Injection quantity monitoring (FMO), discrete
+4205 Lambda sensor, heater activation
+4206 Lambda sensor, heater activation
+4207 Lambda sensor, heater activation
+4208 Lambda sensor, heater activation
+420A Injection quantity monitoring (FMO), discrete
+420C DDE control unit, internal (rMaxStackConsAppl)
+420D DDE control unit, internal (rMaxStackCons)
+4210 DDE control unit, internal (AccPedSailMOErr)
+4215 DFC_HegnUshtB1S2
+4216 DFC_HegnUshtB1S1
+4217 Lambda sensor
+4218 DFC_HegnSnsrSigRdnB1S2
+421A DFC_HegnSnsrSigRdnB1S1
+421C NOx sensor after DeNOx converter, plausibility lambda
+421D NOx sensor before DeNOx converter, plausibility lambda
+4220 NOx sensor after DeNOx converter, plausibility lambda
+4225 Lambda sensor
+4226 Lambda sensor
+4227 NOx sensor before DeNOx converter, plausibility lambda
+4228 NOx sensor after DeNOx converter, plausibility lambda
+422B NOx sensor before DeNOx converter, plausibility lambda
+422C NOx sensor after DeNOx converter, plausibility lambda
+422D NOx sensor before DeNOx converter, plausibility lambda
+422E NOx sensor after DeNOx converter, plausibility lambda
+422F NOx sensor before DeNOx converter, plausibility lambda
+4230 NOx sensor after DeNOx converter, plausibility lambda
+4235 DDE control unit, internal (LSU calibration)
+4236 DDE control unit, internal (LSU calibration)
+4237 NOx sensor before DeNOx converter, plausibility lambda
+4238 NOx sensor after DeNOx converter, plausibility NOx
+423B NOx sensor before DeNOx converter, plausibility NOx
+423C NOx sensor after DeNOx converter, plausibility NOx
+423D NOx sensor before DeNOx converter, plausibility NOx
+4240 NOx sensor after DeNOx converter, plausibility NOx
+4245 DDE control unit, internal (LSU reference resistor)
+4246 DDE control unit, internal (LSU reference resistor)
+4247 NOx sensor before DeNOx converter, plausibility NOx
+4248 NOx sensor after DeNOx converter, plausibility NOx
+424B NOx sensor before DeNOx converter, plausibility NOx
+424C DFC_HegnNoxDynChkLowB1S1
+4250 DFC_HegnNoxDynChkHighB1S1
+4255 NOx sensor after DeNOx converter, NOx signal
+4256 NOx sensor before DeNOx converter, NOx signal
+4257 DFC_HegnHtrRdnB1S2
+4258 DDE control unit, internal (LSU SPI)
+425A DFC_HegnHtrRdnB1S1
+425B DFC_HegnHtrAvlB1S2
+425C DFC_HegnHtrAvlB1S1
+425D Accelerator pedal module, plausibility
+425E NOx sensor after DeNOx converter, NOx signal, binary lambda, linear lambda or heater
+425F NOx sensor before DeNOx converter, NOx signal, binary lambda, linear lambda or heater
+4260 NOx sensor after DeNOx converter, range, linear lambda
+4264 NOx sensor before DeNOx converter, range, linear lambda
+4265 NOx sensor after DeNOx converter, range, linear lambda
+4266 NOx sensor before DeNOx converter, range, linear lambda
+4267 Lambda sensor, shunt detection
+4268 NOx sensor after DeNOx converter, range, binary lambda
+4269 NOx sensor before DeNOx converter, range, binary lambda
+426B NOx sensor after DeNOx converter, range, binary lambda
+426C NOx sensor before DeNOx converter, range, binary lambda
+426D NOx sensor after DeNOx converter, NOx signal, binary lambda, linear lambda or heater
+426F NOx sensor before DeNOx converter, NOx signal, binary lambda, linear lambda or heater
+4270 NOx sensor after DeNOx converter, NOx range
+4274 NOx sensor before DeNOx converter, NOx range
+4275 Lambda sensor, heater
+4276 Lambda sensor, heater
+4277 NOx sensor after DeNOx converter, NOx range
+4278 NOx sensor before DeNOx converter, NOx range
+4279 Oil pressure system
+427B Fuel delivery pump FPC, diagnosis feedback
+427C Fuel delivery pump FPC, diagnosis feedback
+427D Fuel delivery pump FPC, diagnosis feedback
+427F Fuel delivery pump FPC, diagnosis feedback
+4280 Fuel delivery pump FPC, diagnosis feedback
+4284 Fuel delivery pump FPC, diagnosis feedback
+4285 Fuel delivery pump FPC, diagnosis feedback
+4286 Fuel delivery pump FPC, diagnosis feedback
+4289 Fuel delivery pump FPC, diagnosis feedback
+428A NOx sensor after DeNOx converter, Supply voltage
+428B Boost control, low-pressure stage, control deviation
+428C NOx sensor before DeNOx converter, Supply voltage
+428D Catalytic converter heating, plausibility
+428F Catalytic converter heating, plausibility
+4290 NOx sensor after DeNOx converter, plausibility
+4291 NOx sensor before DeNOx converter, plausibility
+4292 Auxiliary coolant pump emergency relay, activation
+4293 DDE control unit, internal (Recovery locked)
+4294 Auxiliary coolant pump emergency relay, activation
+4295 Auxiliary coolant pump emergency relay, activation
+4297 Auxiliary coolant pump emergency relay, activation
+4299 Coolant circuit changeover valve for low-temperature EGR, plausibility
+429A Boost control, low-pressure stage, control deviation
+429B Coasting mode, function
+429C Lambda sensor after catalytic converter, plausibility
+429D Lambda sensor, plausibility
+429F Reducing agent transfer pump unit, plausibility
+42A4 Exhaust temperature sensor before SCR converter, signal
+42A5 Exhaust temperature sensor before SCR converter, signal
+42A8 Exhaust temperature sensor before SCR converter, plausibility
+42A9 Boost actuator (VNT), plausibility
+42AB Boost actuator (VNT), plausibility
+42AC Boost actuator (VNT), position control
+42AD Boost actuator (VNT), position control
+42AF Boost actuator, plausibility
+42B0 Boost actuator, plausibility
+42B3 Boost actuator, position control
+42B4 Boost actuator, position control
+42B5 Engine speed monitoring
+42B6 Exhaust temperature sensor before particulate filter, signal
+42B7 Exhaust temperature sensor before particulate filter, signal
+42B8 Exhaust temperature sensor before particulate filter, plausibility
+42B9 Particulate sensor, plausibility
+42BB Particulate sensor, plausibility
+42BC Particulate sensor, diagnosis feedback
+42BD Particulate sensor, plausibility
+42BF xDFC_PPDsSnsrSWIdNPL, Particulate sensor
+42C4 Message (EGSPM_Sig, 0x250, sensor CAN)
+42C5 Particulate sensor, plausibility
+42C6 Particulate sensor, diagnosis feedback
+42C8 Particulate sensor, diagnosis feedback
+42C9 Particulate sensor, diagnosis feedback
+42CF Particulate sensor, diagnosis feedback
+42D4 Particulate sensor, diagnosis feedback
+42D9 Particulate sensor, diagnosis feedback
+42DD Particulate sensor, diagnosis feedback
+42DF Particulate sensor, diagnosis feedback
+42E0 Message (EGSPM_Diag, 0x249, sensor CAN)
+42E1 Particulate sensor, diagnosis feedback
+42E2 Rail pressure control changeover PCV
+42E3 Particulate filter system, plausibility with particulate sensor
+42F0 Message (EGSPM_SIG, 0x250, sensor CAN)
+42F1 Message (EGSPM_DIAG, 0x249, sensor CAN)
+42F2 Rail pressure control changeover MeUn
+42F3 Reducing agent metering valve, plausibility
+42F9 Reducing agent metering valve, plausibility
+42FC DeNOx system, efficiency (active level monitoring)
+42FD Coolant thermostat, plausibility
+42FE Coolant expansion tank shut-off valve, activation
+42FF EGR control, function
+4300 Fuel metering valve, activation
+4301 EGR control, function
+4304 DDE control unit, internal (rMaxUsrStackCons)
+4309 DDE control unit, internal (rMaxCSACons)
+430E Message (FAHRZEUGTYP, 0x388)
+4310 Fuel metering valve, activation
+4311 Fuel injection quantity, plausibility
+4312 Fuel injection quantity, plausibility
+4313 EGR rate control, control deviation
+4314 EGR control, control deviation
+4319 Reducing agent metering, long-term adaptation
+431D Reducing agent metering, long-term adaptation
+4320 Fuel metering valve, activation
+4322 NOx sensor before DeNOx converter, plausibility Nox
+4323 NOx sensor before DeNOx converter, plausibility Nox
+4324 Cooling air flap system
+4329 Cooling air flap system
+432A Ambient pressure sensor (inside the control unit), range
+432B Ambient pressure sensor (inside the control unit), range
+432C Oil pressure system
+432D Oil pressure sensor, plausibility
+432E Oil pressure sensor, plausibility
+432F Cooling air flap system
+4330 Rail pressure control valve, activation
+4331 Oil pressure sensor, plausibility
+4334 Cooling air flap system
+4339 Oil pressure control, static control deviation
+433A Boost pressure sensor, range
+433B Boost pressure sensor, range
+433C Oil pressure control, static control deviation
+433D Oil pressure control valve, plausibility
+433E Oil pressure control valve, plausibility
+433F Oil pressure control valve, plausibility
+4340 Rail pressure control valve, activation
+4341 CC message (ID 212)
+4342 CC message (ID 427)
+4343 Oil pressure control, dynamic control deviation
+4344 Cooling air flap system, activation
+4346 Controlled oil pump, plausibility
+4347 Controlled oil pump, plausibility
+4348 Message (ST_RESO_SCRA, 0x8A, sensor CAN)
+4349 Cooling air flap system, activation
+434A Coolant temperature sensor, range
+434B Coolant temperature sensor, range
+434C Message (ST_RESO_SCRA, 0x8A, sensor CAN)
+434D Message (ST_FFLV_SCRA, 0x40B, sensor CAN)
+434E Cooling air flap system, activation
+434F Cooling air flap system, activation
+4350 Rail pressure control valve, activation
+4352 Message (ST_FFLV_SCRA, 0x40B, sensor CAN)
+4353 Message (DIAG_OBD_SCR, 0x3EE, sensor CAN)
+4354 Message (DIAG_OBD_SCR, 0x3EE, sensor CAN)
+4356 Auxiliary EGR cooling, plausibility
+4357 Lambda sensor, function
+4358 Lambda sensor, function
+4359 Injection quantity monitoring (FMO), function
+435A Fuel temperature sensor, range
+435B Fuel temperature sensor, range
+435C Boost pressure sensor after low-pressure compressor, signal
+435D Boost pressure sensor after low-pressure compressor, signal
+435E Boost pressure sensor after low-pressure compressor, signal
+4360 Current control for rail pressure control valve (SRCmin)
+4361 Current control for rail pressure control valve (SRCmax)
+4363 Boost pressure sensor after low-pressure compressor, range
+4364 Boost pressure sensor after low-pressure compressor, range
+4366 Boost pressure after low-pressure compressor, control deviation
+4367 Boost pressure after low-pressure compressor, control deviation
+436A Charge air temperature sensor, range
+436B Charge air temperature sensor, range
+4371 NOx sensor after DeNOx converter, plausibility
+4372 NOx sensor before DeNOx converter, plausibility
+4375 Low-pressure EGR cooler, plausibility
+4376 Auxiliary EGR cooler, plausibility
+4377 Auxiliary EGR cooler, plausibility
+437A Zero quantity adaptation, function
+437B Exhaust temperature sensor after auxiliary EGR cooler, signal
+437C Exhaust temperature sensor after auxiliary EGR cooler, signal
+437D DCC torque monitoring
+4380 Auxiliary coolant pump for low-temperature EGR, activation
+4381 Auxiliary EGR cooler bypass flap, activation
+4383 Coolant circuit changeover valve for low-temperature EGR, activation
+4384 Coolant temperature sensor before EGR cooler, signal
+4386 Coolant temperature sensor before EGR cooler, signal
+4387 Auxiliary coolant pump for low-temperature EGR, activation
+4388 Auxiliary coolant pump for low-temperature EGR, activation
+4389 Auxiliary coolant pump for low-temperature EGR, activation
+438E Auxiliary EGR cooler bypass flap, activation
+4390 Charge air temperature sensor, signal
+4391 Charge air temperature sensor, signal
+4393 Auxiliary EGR cooler bypass flap, activation
+4394 Auxiliary EGR cooler bypass flap, activation
+4395 Coolant circuit changeover valve for low-temperature EGR, activation
+4396 Coolant circuit changeover valve for low-temperature EGR, activation
+4398 Coolant circuit changeover valve for low-temperature EGR, activation
+4399 Crankshaft sensor, signal
+439B Combustion chamber pressure sensor cylinder 4, group entry
+439D Combustion chamber pressure sensor cylinder 2, group entry
+439E Combustion chamber pressure sensor cylinder 6, group entry
+439F Neutral sensor, plausibility
+43A0 Start release line to CAS, activation
+43A1 Start release line to CAS, activation
+43A2 Start release line to CAS, activation
+43A3 Start release line to CAS, activation
+43A6 Combustion chamber pressure sensor cylinder 3, group entry
+43A7 Combustion chamber pressure sensor cylinder 5, group entry
+43A8 Combustion chamber pressure sensor cylinder 1, group entry
+43A9 Combustion chamber pressure sensors, group entry
+43AA Coolant expansion tank shut-off valve, activation
+43AB Combustion chamber pressure sensor cylinder 4, top dead centre check
+43AC Combustion chamber pressure sensor cylinder 2, top dead centre check
+43AE Combustion chamber pressure sensor cylinder 6, top dead centre check
+43AF Combustion chamber pressure sensor cylinder 3, top dead centre check
+43B6 Combustion chamber pressure sensor cylinder 5, top dead centre check
+43B7 Combustion chamber pressure sensor cylinder 1, top dead centre check
+43B8 Combustion chamber pressure sensor cylinder 4, sensitivity check
+43BA Combustion chamber pressure sensor cylinder 2, sensitivity check
+43BB Combustion chamber pressure sensor cylinder 6, sensitivity check
+43BC Combustion chamber pressure sensor cylinder 3, sensitivity check
+43BF Combustion chamber pressure sensor cylinder 5, sensitivity check
+43C0 Throttle valve actuator, activation
+43C1 Combustion chamber pressure sensor cylinder 1, sensitivity check
+43C2 Combustion chamber pressure sensor cylinder 4, plausibility
+43C3 Combustion chamber pressure sensor cylinder 2, plausibility
+43C6 Combustion chamber pressure sensor cylinder 6, plausibility
+43C7 Combustion chamber pressure sensor cylinder 3, plausibility
+43C8 Combustion chamber pressure sensor cylinder 5, plausibility
+43CA Combustion chamber pressure sensor cylinder 1, plausibility
+43CB Combustion chamber pressure sensor cylinder 4, range
+43CD Combustion chamber pressure sensor cylinder 2, range
+43CF Combustion chamber pressure sensor cylinder 6, range
+43D0 Combustion chamber pressure sensor cylinder 3, range
+43D1 Throttle valve actuator, activation
+43D2 Combustion chamber pressure sensor cylinder 5, range
+43D3 Combustion chamber pressure sensor cylinder 1, range
+43D4 Combustion chamber pressure sensor cylinder 4, range
+43D6 Combustion chamber pressure sensor cylinder 2, range
+43D7 Combustion chamber pressure sensor cylinder 6, range
+43D8 Combustion chamber pressure sensor cylinder 3, range
+43D9 Combustion chamber pressure sensor cylinder 5, range
+43DE Combustion chamber pressure sensor cylinder 1, range
+43E0 Combustion chamber pressure sensor cylinder 4, signal
+43E1 Combustion chamber pressure sensor cylinder 2, signal
+43E2 Throttle valve actuator, activation
+43E3 Throttle valve actuator, activation
+43E4 Combustion chamber pressure sensor cylinder 6, signal
+43E6 Combustion chamber pressure sensor cylinder 3, signal
+43E7 Combustion chamber pressure sensor cylinder 5, signal
+43E8 Combustion chamber pressure sensor cylinder 1, signal
+43E9 Combustion chamber pressure sensor cylinder 4, signal
+43EC Combustion chamber pressure sensor cylinder 2, signal
+43EE Combustion chamber pressure sensor cylinder 6, signal
+43F0 Electric auxiliary heater, activation
+43F1 Electric auxiliary heater, activation
+43F2 Electric auxiliary heater, activation
+43F3 Electric auxiliary heater, activation
+43F4 Combustion chamber pressure sensor cylinder 3, signal
+43F6 Combustion chamber pressure sensor cylinder 5, signal
+43F7 Combustion chamber pressure sensor cylinder 1, signal
+43F8 Combustion chamber pressure, signal acquisition
+43F9 Combustion chamber pressure sensor cylinder 4, hysteresis check
+43FA Combustion chamber pressure sensor cylinder 2, hysteresis check
+43FB Combustion chamber pressure sensor cylinder 6, hysteresis check
+43FC Combustion chamber pressure sensor cylinder 3, hysteresis check
+43FD Lambda sensor
+43FE Combustion chamber pressure sensor cylinder 5, hysteresis check
+4400 Combustion chamber pressure sensor cylinder 1, hysteresis check
+4401 Combustion chamber pressure sensor cylinder 4, fault check
+4402 Combustion chamber pressure sensor cylinder 2, fault check
+4403 DDE control unit, internal (Recovery suppressed)
+4404 Combustion chamber pressure sensor cylinder 6, fault check
+4406 Combustion chamber pressure sensor cylinder 3, fault check
+4407 Combustion chamber pressure sensor cylinder 5, fault check
+4408 Combustion chamber pressure sensor cylinder 1, fault check
+4409 Coolant expansion tank shut-off valve, activation
+440A Lambda sensor
+440B Lambda sensor
+440C Coolant expansion tank shut-off valve, activation
+440D Coolant expansion tank shut-off valve, activation
+4413 Injector cylinder 1, activation
+4415 Exhaust temperature sensor after auxiliary EGR cooler, plausibility
+4416 Combustion position control cylinder 4, control deviation
+4418 Combustion position control cylinder 2, control deviation
+441C Injector cylinder 1, activation
+4423 Injector cylinder 2, activation
+4425 Combustion position control cylinder 6, control deviation
+4426 Combustion position control cylinder 3, control deviation
+442C Injector cylinder 2, activation
+4433 Injector cylinder 3, activation
+4435 Combustion position control cylinder 5, control deviation
+4436 Combustion position control cylinder 1, control deviation
+443C Injector cylinder 3, activation
+4443 Injector cylinder 4, activation
+4445 Message (DREHMOMENT_ANF_AFS, 0xB9)
+4446 Message (DREHMOMENT_ANF_AFS, 0xB9)
+4447 Message (DREHMOMENT_ANF_AFS, 0xB9)
+4448 Message (DREHMOMENT_ANF_AFS, 0xB9)
+444C Injector cylinder 4, activation
+4453 Injector cylinder 5, activation
+4455 Combustion position control cylinder 4, control deviation
+4456 Combustion position control cylinder 2, control deviation
+4457 Message (LENKRADWINKEL, 0xC4)
+4458 Message (LENKRADWINKEL, 0xC4)
+445C Injector cylinder 5, activation
+4463 Injector cylinder 6, activation
+446C Injector cylinder 6, activation
+4470 Combustion position control cylinder 6, control deviation
+4471 Combustion position control cylinder 3, control deviation
+4472 Combustion position control cylinder 5, control deviation
+4473 DDE control unit, internal (Recovery visible)
+4476 Combustion position control cylinder 1, control deviation
+4477 Intelligent battery sensor
+447A Lambda sensor
+447B Lambda sensor
+447C Reducing agent transfer pump unit
+4481 Reducing agent changeover valve, activation
+4482 Reducing agent active tank, delivery cup heater, activation
+4483 Rail pressure sensor offset test
+4486 Rail pressure sensor offset test
+448A Lambda sensor
+448B Lambda sensor
+448C Assembly mode active
+448D Gearbox control unit, status message
+4490 Engine protection, Safety concept
+4492 Automatic engine start-stop MSA (Layer_MSASTARTERREFLEX), Starter
+4493 Automatic engine start-stop MSA (Layer_MSASTARTERTOTAL), Starter
+4494 Intelligent starter-generator cluster (Layer_ISGCOMP)
+4499 Transmission oil cooler lines, automatic gearbox (Layer_GRBX_RP_OT_DMG)
+449A Boost actuator, position sensor or status line
+449B Boost actuator, position sensor or status line
+44B9 Transmission oil cooler lines, automatic gearbox (Layer_GRBX_RP_OT)
+44BE Message (BEDIENUNG_HDC, 0x31A)
+44BF Message (BEDIENUNG_HDC, 0x31A)
+44C0 Number of requested injections limited
+44C1 Number of requested injections limited
+44C2 Number of requested injections limited
+44C3 Number of requested injections limited
+44C4 Low-pressure EGR valve, plausibility
+44C9 Low-pressure EGR valve, plausibility
+44CA EGR valve, plausibility
+44CB EGR valve, plausibility
+44CC Boost actuator
+44CD Swirl flap actuator, activation
+44CE Throttle valve actuator, activation
+44CF Particulate filter system
+44D1 EGR control, control deviation
+44DA EGR rate control, control deviation
+44DB EGR control, control deviation
+44DC Boost actuator
+44DD EGR rate control, control deviation
+44E0 Swirl flap actuator
+44E1 Swirl flap actuator
+44EA Swirl flap actuator
+44EB Swirl flap actuator
+44EC Boost actuator, activation
+44ED Swirl flap actuator
+44F1 Throttle valve actuator
+44F2 Throttle valve actuator
+44F3 Throttle valve actuator
+44FA Throttle valve actuator
+44FB Rail pressure plausibility, group entry
+44FC Boost actuator
+44FD Rail pressure plausibility, group entry
+4500 Rail pressure plausibility
+4501 EGR control, control deviation
+4502 Rail pressure plausibility
+4503 Message (STAT_SOLL_MOM_UMSETZUNG, 0xBC)
+4505 Message (STAT_SOLL_MOM_UMSETZUNG, 0xBC)
+4507 EGR control, control deviation
+4508 Auxiliary coolant pump, plausibility
+450C Oil pressure, plausibility
+450D Oil pressure, plausibility
+4511 DDE programming, plausibility
+451C Clutch temperature, CC message (Layer_CLUTCH_TEMP2)
+451D Clutch temperature, CC message (Layer_CLUTCH_TEMP1)
+451E Electric fan, voltage feedback measurement
+451F Electric fan, stage 2, activation
+4520 Glow control unit, diagnosis feedback
+4521 Boost control, control deviation
+4522 Glow control unit, diagnosis feedback
+4523 VSU voltage stabiliser for the vehicle electrical system, activation
+452A Info - particulate filter system
+452B VSU voltage stabiliser for the vehicle electrical system, activation
+452C VSU voltage stabiliser for the vehicle electrical system, activation
+452D VSU voltage stabiliser for the vehicle electrical system, activation
+452E Gearbox torque intervention, plausibility
+452F Thermal oil level sensor, plausibility
+4530 Boost control, control deviation
+4531 Thermal oil level sensor, signal
+4532 Thermal oil level sensor, signal
+4533 Thermal oil level sensor, plausibility
+453E Message (ST_GSG_LIN, 0x18, LIN)
+453F Message (VRS_AUWP_LIN, 0x3A, LIN)
+4540 Message (ST_AUWP_LIN, 0x38, LIN)
+4542 Message (ST_GEN_LIN, 0x15, LIN)
+4543 Message (IDENT_GEN_LIN, 0x12, LIN)
+454E Alternator, diagnosis feedback
+454F Electric fan, stage 1, activation
+4551 Switching time
+4552 Automatic engine start-stop MSA (Layer_MSA_KUPP_PLAUS)
+4553 Rear axle ratio, plausibility
+4556 Message (IDENT_GEN_LIN, 0x12, LIN)
+4560 Rail pressure plausibility, quantity-controlled
+4563 Rail pressure plausibility, quantity-controlled
+4565 LIN bus, communication
+4566 Message (ANZEIGE_ACC_DCC, 0x193)
+456C Switchable piston cooling, activation
+456D Switchable piston cooling, activation
+456E Switchable piston cooling, activation
+456F Switchable piston cooling, activation
+4570 Rail pressure plausibility, quantity-controlled
+4571 Message (ANZEIGE_ACC_DCC, 0x193)
+4572 Message (ANZEIGE_ACC_DCC, 0x193)
+4573 Message (ANZEIGE_ACC_DCC, 0x193)
+4577 Message (CTR_CRASH_SWO_EKP, 0x135)
+4578 Message (CTR_CRASH_SWO_EKP, 0x135)
+457A Exhaust temperature before catalytic converter, plausibility
+457B Message (ST_GEN_LIN, 0x15, LIN)
+457D Exhaust temperature before catalytic converter, plausibility
+457E Reducing agent active tank temperature sensor, range
+457F Reducing agent active tank temperature sensor, range
+4580 Rail pressure plausibility, quantity-controlled
+4581 Reducing agent pressure line heater, activation
+4582 Reducing agent active tank heater, activation
+4583 Message (CALId-CVN of NOx sensor after DeNOx converter, 0x35B, sensor CAN)
+4585 Message (CALId-CVN of NOx sensor before DeNOx converter, 0x362, sensor CAN)
+4586 DDE control unit, internal (AccMonAccPedErr)
+4588 Message (STAT_DS_VRFD_BN2000, 0x1E1)
+458A Exhaust temperature before catalytic converter during regeneration, plausibility
+458B Message (STAT_DS_VRFD_BN2000, 0x1E1)
+458C Message (STAT_DS_VRFD_BN2000, 0x1E1)
+458D Message (STAT_DS_VRFD_BN2000, 0x1E1)
+458E Automatic engine start-stop MSA (Layer_STARTTIMEOUT)
+458F Automatic engine start-stop MSA (Layer_MSASTARTVERZ)
+4590 Rail pressure plausibility, quantity-controlled
+4591 Smooth-running controller, function
+4592 Smooth-running controller cylinder 4
+4593 Smooth-running controller cylinder 2
+4595 Smooth-running controller cylinder 6
+4596 Smooth-running controller cylinder 3
+459A Exhaust temperature before particulate filter, plausibility
+459B Smooth-running controller cylinder 5
+459C Smooth-running controller cylinder 1
+459D Exhaust temperature before particulate filter, plausibility
+45A0 Rail pressure plausibility, quantity-controlled
+45A1 Glow control unit, Production mode active
+45A2 Coolant temperature sensor after low-pressure intercooler, signal
+45A3 Coolant temperature sensor after low-pressure intercooler, signal
+45A8 Coolant temperature sensor after low-pressure intercooler, signal
+45AA Exhaust temperature before particulate filter during regeneration, plausibility
+45B1 Coolant temperature sensor after low-pressure intercooler, plausibility
+45B2 Coolant temperature sensor after low-pressure intercooler, range
+45B6 Coolant temperature sensor after low-pressure intercooler, range
+45B7 EGR rate control, dynamics
+45B8 EGR rate control, dynamics
+45BC EGR control, dynamics
+45BD EGR control, dynamics
+45C1 Post-injection, plausibility
+45C2 NOx sensor after DeNOx converter, plausibility
+45C3 NOx sensor before DeNOx converter, plausibility
+45C6 NOx sensor after DeNOx converter, plausibility lambda
+45C7 NOx sensor before DeNOx converter, plausibility lambda
+45C8 NOx sensor after DeNOx converter, plausibility lambda
+45D1 NOx sensor before DeNOx converter, plausibility lambda
+45D2 NOx sensor after DeNOx converter, plausibility lambda
+45D3 NOx sensor before DeNOx converter, plausibility lambda
+45D6 NOx sensor after DeNOx converter, plausibility lambda
+45D7 NOx sensor before DeNOx converter, plausibility lambda
+45D8 NOx sensor after DeNOx converter, plausibility lambda
+45E1 NOx sensor before DeNOx converter, plausibility lambda
+45E2 NOx sensor after DeNOx converter, plausibility lambda
+45E6 NOx sensor before DeNOx converter, plausibility lambda
+45E7 NOx sensor after DeNOx converter, plausibility lambda
+45E8 NOx sensor before DeNOx converter, plausibility lambda
+45F1 Reducing agent delivery module heater, activation
+4600 Rail pressure plausibility, pressure-controlled
+4601 Reducing agent delivery module heater, activation
+4602 Reducing agent pressure line heater, activation
+4603 Reducing agent pressure line heater, activation
+4604 Reducing agent active tank level sensor, plausibility
+4607 Air mass meter, drift compensation
+4608 Air mass meter, drift compensation
+4609 Reducing agent heater, plausibility
+460E Reducing agent active tank temperature, plausibility
+4610 Rail pressure plausibility, pressure-controlled
+4611 Air mass meter supply voltage
+4612 Lambda control, plausibility
+4613 Lambda control, plausibility
+4618 Ambient pressure sensor (inside the control unit)
+4620 Rail pressure plausibility, pressure-controlled
+4621 Lambda control, plausibility
+4622 LIN bus, communication
+4628 Particulate filter system
+462A Auxiliary coolant pump, diagnosis feedback
+462B Auxiliary coolant pump, diagnosis feedback
+4630 Rail pressure plausibility, pressure-controlled
+4631 Auxiliary coolant pump, diagnosis feedback
+4633 Auxiliary coolant pump, diagnosis feedback
+4634 Particulate filter system
+4635 Auxiliary coolant pump, diagnosis feedback
+4636 Auxiliary coolant pump, diagnosis feedback
+4638 Message (SERVICES consumer status, 0x580-0x5FF)
+4639 Particulate filter system
+463E Reducing agent pressure sensor, plausibility
+4640 Rail pressure plausibility, pressure-controlled
+4642 Auxiliary coolant pump, diagnosis feedback
+4644 Message (VERZOEGERUNG_ANF_EMF, 0xAE)
+4649 Message (VERZOEGERUNG_ANF_EMF, 0xAE)
+464A Throttle valve, position control
+464B Throttle valve, position control
+464C Message (VRS_AUWP_LIN, 0x3A, LIN)
+464D Message (ST_AUWP_LIN, 0x38, LIN)
+464E Message (VERZOEGERUNG_ANF_EMF, 0xAE)
+464F Message (VERZOEGERUNG_ANF_EMF, 0xAE)
+4654 DDE control unit, internal (MoCSOPPSIniTimeOut)
+4656 DDE control unit, internal (LSU SPI)
+4659 DDE control unit, internal (MoCSOPOSTimeOut)
+465B Message (GETRIEBEDATEN_4, 0x10A)
+465C Message (GETRIEBEDATEN_4, 0x10A)
+465D Message (GETRIEBEDATEN_4, 0x10A)
+465E DDE control unit, internal (MoCSOPErrSPI)
+465F DDE control unit, internal (MoCSOPErrRespTime)
+4660 Supply voltage
+4661 Supply voltage
+4662 Message (GETRIEBEDATEN_4, 0x10A)
+4663 Low-pressure compressor bypass flap, activation
+4664 DDE control unit, internal (MoCSOPErrMMRespByte)
+4665 Particulate filter system
+4666 Particulate filter system
+4667 Particulate filter system
+4668 Boost actuator, high-pressure compressor 2 (VNT 2)
+4669 DDE control unit, internal (IVHFreeInjPlcErr)
+466C Boost actuator, high-pressure compressor 2 (VNT 2), activation
+466D Boost actuator, high-pressure compressor 2 (VNT 2)
+4670 Supply voltage 1
+4672 Boost actuator, high-pressure compressor 2 (VNT 2), status line
+4673 Boost actuator, high-pressure compressor 2 (VNT 2), status line
+4674 Injection quantity monitoring (FMO)
+4675 Boost actuator, high-pressure compressor 2 (VNT 2)
+4676 Boost actuator, high-pressure compressor 2 (VNT 2), activation
+4677 Throttle valve actuator
+4678 Battery state detection (Layer_BZETE)
+4679 Injection quantity monitoring (FMO)
+467C Intelligent battery sensor (Layer_IBSNPL)
+467D Dummy fault 2
+4680 Supply voltage 2
+4682 Intelligent starter-generator cluster
+4683 Intelligent battery sensor (Layer_IBSWUSC)
+4684 Swirl flap actuator, position control
+4685 Intelligent battery sensor (Layer_IBSWUOP)
+4686 Alternator (Layer_ISGGENBUS)
+4687 Throttle valve actuator
+4688 Alternator (Layer_ISGGENEL)
+4689 Swirl flap actuator, position control
+468C Alternator (Layer_ISGGENHT)
+468D Alternator (Layer_ISGGENELB)
+4690 Supply voltage 3
+4692 Alternator (Layer_ISGGENUP)
+4693 Alternator (Layer_ISGGENSUL)
+4695 Alternator (Layer_ISGGENME)
+4696 Belt starter-generator (Layer_ISGSGRBUS)
+4697 Throttle valve actuator
+4698 Belt starter-generator (Layer_ISGSGRELB)
+469A Belt starter-generator (Layer_ISGSGREL)
+469B Belt starter-generator (Layer_ISGSGRME)
+469C Belt starter-generator (Layer_ISGSGRHT)
+46A4 NOx sensor after DeNOx converter, plausibility NOx
+46A5 Belt starter-generator (Layer_ISGSGRMSAHWL)
+46A6 Belt starter-generator (Layer_ISGSGRMSAPD)
+46A7 Swirl flap actuator
+46A8 Belt starter-generator (Layer_ISGSGRMSATD)
+46A9 NOx sensor after DeNOx converter, plausibility NOx
+46AA Throttle valve actuator position, long-term drift
+46AB Belt starter-generator (Layer_ISGSGRUP)
+46AC Belt starter-generator (Layer_ISGSGRSUL)
+46AD Belt starter-generator (Layer_ISGSGRSENS)
+46AE NOx sensor after DeNOx converter, plausibility NOx
+46AF Reducing agent changeover valve, activation
+46B4 NOx sensor before DeNOx converter, plausibility NOx
+46B5 Automatic engine start-stop MSA, Safety concept (Layer_MSASIKO)
+46B6 High-pressure compressor recirculation flap 2, activation
+46B7 Swirl flap actuator
+46B8 High-pressure compressor recirculation flap 2, activation
+46B9 NOx sensor before DeNOx converter, plausibility NOx
+46BA Throttle valve actuator position, short-term drift
+46BB Low-pressure compressor bypass flap, activation
+46BC High-pressure compressor recirculation flap 2, activation
+46BD High-pressure compressor recirculation flap 2, activation
+46BE NOx sensor before DeNOx converter, plausibility NOx
+46BF Reducing agent changeover valve, activation
+46C0 DDE control unit, internal (MoCComErrCnt)
+46C1 DDE control unit, internal (MoCComSPI)
+46C3 Low-pressure compressor bypass flap, activation
+46C4 Reducing agent pressure line heater, activation
+46C5 Low-pressure compressor bypass flap, activation
+46C6 Boost actuator, high-pressure compressor 2 (VNT 2), activation
+46C7 Swirl flap actuator
+46C8 Boost actuator, high-pressure compressor 2 (VNT 2), activation
+46C9 Reducing agent pressure line heater, activation
+46CE Reducing agent pressure line heater, activation
+46CF Reducing agent changeover valve, activation
+46D4 Reducing agent active tank heater diagnosis, signal
+46D5 Compressor bypass flap, activation
+46D6 Compressor bypass flap, activation
+46D7 Compressor bypass flap, activation
+46D8 Compressor bypass flap, activation
+46D9 Reducing agent active tank heater diagnosis, signal
+46DE Reducing agent pressure line heater diagnosis, signal
+46DF Reducing agent pressure line heater diagnosis, signal
+46E1 Dummy fault (DFC_INVALID)
+46E2 Boost actuator, high-pressure compressor 2 (VNT 2), activation
+46E4 Reducing agent active tank heater, activation
+46E5 Wastegate valve, activation
+46E6 Post-injection quantity 1, plausibility
+46E7 Post-injection quantity 2, plausibility
+46E8 DeNOx system, efficiency
+46E9 Reducing agent active tank heater, activation
+46EB Reducing agent transfer pump unit
+46EE Reducing agent active tank heater, activation
+46F2 DeNOx system, function
+46F3 Reducing agent passive tank level
+46F4 Reducing agent active tank temperature sensor, signal
+46F6 Wastegate valve, activation
+46F9 Reducing agent active tank temperature sensor, signal
+46FE xDFC_UTnkTSig
+4702 Intelligent battery sensor (Layer_IBSU)
+4704 Reducing agent pressure sensor, signal
+4706 Intelligent battery sensor (Layer_IBST)
+4707 Wastegate valve, activation
+4708 Wastegate valve, activation
+4709 Reducing agent pressure sensor, signal
+470B Intelligent battery sensor (Layer_IBSSYS)
+470C Intelligent battery sensor (Layer_IBSI)
+470E xDFC_SigUPmpP
+4711 DDE control unit, internal (MoCSOPMM)
+4712 DDE control unit, internal (MoCSOPUpLi)
+4713 DDE control unit, internal (MoCSOPLoLi)
+4714 Exhaust temperature sensor before SCR converter, signal
+4716 Dummy fault 1
+4719 Exhaust temperature sensor before SCR converter, signal
+471C Intelligent battery sensor (Layer_IBSELIN)
+4722 Power management (Layer_AEPVERBRED)
+4724 NOx sensor after DeNOx converter, plausibility lambda
+4729 NOx sensor after DeNOx converter, plausibility lambda
+472C Power management (Layer_AEPUSPG)
+472D Power management (Layer_AEPUESPG)
+472E NOx sensor after DeNOx converter, NOx range
+472F NOx sensor after DeNOx converter, NOx range
+4730 Fuel metering valve, current control
+4731 Fuel metering valve, current control
+4733 Power management, Battery monitoring (Layer_AEPTIEFENTL)
+4737 Power management, Closed-circuit current monitoring (Layer_AEPRUHVERL)
+4738 Power management (Layer_AEPBNS)
+4740 DDE control unit, internal (MoFOvR)
+4741 Delivery pump relay, activation
+4742 Lambda sensor, plausibility
+4743 Lambda sensor after catalytic converter, plausibility
+4744 NOx sensor after DeNOx converter, NOx signal, binary lambda, linear lambda or heater
+4746 DeNOx system, Warning and switch-off scenario
+4748 DeNOx system, Warning and switch-off scenario
+4749 NOx sensor after DeNOx converter, NOx signal, binary lambda, linear lambda or heater
+474C DeNOx system, Warning and switch-off scenario
+474D Intercooler, plausibility
+474E NOx sensor after DeNOx converter, plausibility
+474F NOx sensor before DeNOx converter, plausibility
+4751 Boost actuator position, short-term drift
+4752 Boost actuator, position control
+4754 NOx sensor before DeNOx converter, NOx range
+4755 Boost actuator, position control
+4756 Boost actuator, plausibility
+4758 Boost actuator position, long-term drift
+4759 NOx sensor before DeNOx converter, NOx range
+475C DDE control unit, internal (TECUSPIErr)
+475D Neutral sensor, plausibility (Layer_NGPLAUS)
+475E NOx sensor before DeNOx converter, NOx signal, binary lambda, linear lambda or heater
+475F NOx sensor before DeNOx converter, NOx signal, binary lambda, linear lambda or heater
+4760 Oil level (Layer_MOELNIV)
+4764 NOx sensor before DeNOx converter, range, linear lambda
+4769 NOx sensor before DeNOx converter, range, linear lambda
+476E NOx sensor before DeNOx converter, plausibility lambda
+476F NOx sensor before DeNOx converter, plausibility lambda
+4774 Low-pressure EGR actuator position, long-term drift
+4779 Low-pressure EGR actuator position, short-term drift
+477E NOx sensor before DeNOx converter, range, binary lambda
+477F NOx sensor before DeNOx converter, range, binary lambda
+4780 DDE control unit, internal (MoCADCTst)
+4784 Low-pressure EGR actuator position sensor, signal
+4789 Low-pressure EGR actuator position sensor, signal
+478E Low-pressure EGR valve, plausibility
+478F Low-pressure EGR valve, plausibility
+4794 Low-pressure EGR actuator, activation
+4799 Low-pressure EGR actuator, activation
+479E Low-pressure EGR actuator, activation
+479F Low-pressure EGR valve, plausibility
+47A4 Low-pressure EGR actuator output 2 (DC-), activation
+47A9 Low-pressure EGR actuator, activation
+47AE Low-pressure EGR actuator, activation
+47AF Low-pressure EGR actuator, activation
+47B4 Low-pressure EGR actuator, activation
+47B9 Low-pressure EGR actuator output 1 (DC+), activation
+47BE Low-pressure EGR actuator output 2 (DC-), activation
+47BF Low-pressure EGR actuator output 1 (DC+), activation
+47C4 Low-pressure EGR actuator position control
+47C9 Low-pressure EGR actuator position control
+47CE Low-pressure EGR actuator, activation
+47CF Low-pressure EGR actuator, activation
+47E4 Reducing agent delivery pump, activation
+47E9 Reducing agent delivery pump, activation
+47EE Reducing agent delivery pump, activation
+47EF Reducing agent delivery pump, activation
+47F4 Reducing agent metering valve, activation
+47F9 Reducing agent metering valve, activation
+47FE Reducing agent metering valve, activation
+47FF Reducing agent metering valve, activation
+4804 Reducing agent pressure build-up, plausibility
+4809 Reducing agent pressure reduction, plausibility
+480A Particulate filter system
+480B TD engine speed signal, activation
+480C Boost actuator, activation
+480D Boost actuator, activation
+480F Message (NOx sensor after DeNOx converter, 0x130, sensor CAN)
+4811 Boost actuator, activation
+4812 Boost actuator output 2 (DC-), activation
+4813 Boost actuator output 1 (DC-), activation
+4814 DDE control unit, internal (R2S2_MscComm1)
+4815 Boost actuator output 2 (DC+), activation
+4817 Boost actuator output 1 (DC+), activation
+4818 Boost actuator, activation
+4819 DDE control unit, internal (R2S2_MscComm2)
+481A Particulate filter system
+481B Boost actuator, activation
+481C Boost actuator, activation
+481D Boost actuator (VNT), status line
+481F Message (NOx sensor before DeNOx converter, 0x135, sensor CAN)
+4820 A/C power output, activation
+4821 A/C power output, activation
+4822 A/C power output, activation
+4823 A/C power output, activation
+4824 Message (ANF_RADMOM_PT, 0xBF)
+4825 Boost actuator (VNT), status line
+4827 Boost actuator (VNT)
+4828 Boost actuator (VNT), activation
+4829 Message (ANF_RADMOM_PT, 0xBF)
+482A Energy saving mode active
+482B Energy saving mode active
+482C Energy saving mode active
+482D Boost actuator (VNT)
+482E Message (ANF_RADMOM_PT, 0xBF)
+482F Message (ANF_RADMOM_PT, 0xBF)
+4830 Intake air temperature sensor
+4831 Intake air temperature sensor
+4833 Boost actuator (VNT)
+4834 Message (DREHMOMENT_ANF_DKG, 0xB8)
+4835 Boost actuator, status line
+4837 Boost actuator, status line
+4838 Boost actuator
+4839 Message (DREHMOMENT_ANF_DKG, 0xB8)
+483A Boost actuator, activation
+483B Boost actuator
+483C Boost actuator
+483D Throttle valve actuator
+483E Message (DREHMOMENT_ANF_DKG, 0xB8)
+483F Message (DREHMOMENT_ANF_DKG, 0xB8)
+4840 Boost actuator
+4842 Boost actuator, activation
+4843 Boost actuator
+4844 Message (GETRIEBEDATEN_3, 0x3B1)
+4845 Boost actuator
+4847 DDE control unit, internal (MonUMinSupply2)
+4848 DDE control unit, internal (MonUMaxSupply2)
+4849 Message (GETRIEBEDATEN_3, 0x3B1)
+484B NOx sensor before DeNOx converter, plausibility NOx
+484C NOx sensor before DeNOx converter, plausibility NOx
+484D Swirl flap actuator
+484E Message (GETRIEBEDATEN_3, 0x3B1)
+484F Message (GETRIEBEDATEN_3, 0x3B1)
+4851 EGR cooler, plausibility
+4852 A/C pressure sensor, signal
+4853 A/C pressure sensor, signal
+4854 Engine process values
+4855 Electric fan 2, activation
+4858 Electric fan 2, activation
+485A EGR cooler bypass flap, activation
+485B EGR cooler bypass flap, activation
+485C EGR cooler bypass flap, activation
+485D EGR cooler bypass flap, activation
+4860 Electric fan 2, activation
+4861 Electric fan 2, activation
+4862 Air system, air to EGR mass flow plausibility
+4865 Air system, air to EGR mass flow plausibility
+4868 Air system, air to EGR mass flow plausibility
+486A Air system, air to EGR mass flow plausibility
+486B NOx sensor before DeNOx converter, plausibility
+486C NOx sensor after DeNOx converter, plausibility
+4871 NOx sensor before DeNOx converter, plausibility
+4872 NOx sensor after DeNOx converter, plausibility
+4873 EGR cooling, plausibility
+487E EGR valve, plausibility
+4894 TD engine speed signal, activation
+4899 TD engine speed signal, activation
+489E TD engine speed signal, activation
+48A0 Boost actuator (VNT) position, short-term drift
+48A1 Boost actuator (VNT), position control
+48A5 Message (VEH_MOD, 0x315)
+48A6 Message (VEH_MOD, 0x315)
+48A7 Message (VEH_MOD, 0x315)
+48A8 Message (VEH_MOD, 0x315)
+48A9 Rail pressure sensor, plausibility
+48B0 Boost actuator (VNT), position control
+48B1 Boost actuator (VNT), plausibility
+48B4 Brake vacuum sensor, plausibility
+48B8 Boost actuator (VNT) position, long-term drift
+48BA Boost actuator (VNT), activation
+48BB Boost actuator (VNT), activation
+48BD Boost actuator (VNT), activation
+48BF Low-pressure EGR valve, plausibility
+48C0 Boost actuator (VNT) output 2 (DC-), activation
+48C1 Boost actuator (VNT) output 1 (DC-), activation
+48C8 Boost actuator (VNT) output 2 (DC+), activation
+48CC Boost actuator (VNT) output 1 (DC+), activation
+48CD Boost actuator (VNT), activation
+48D0 Exhaust pressure sensor before turbine, plausibility
+48D1 Exhaust pressure sensor before turbine, plausibility
+48D8 Boost actuator (VNT), activation
+48DC Boost pressure sensor, plausibility
+48DD Boost pressure sensor, plausibility
+48E0 Ambient pressure sensor (inside the control unit), plausibility
+48E1 Ambient pressure sensor (inside the control unit), plausibility
+48E4 DDE control unit, internal (MoCADCNTP)
+48E8 Boost actuator (VNT), activation
+48EC Pressure sensors, plausibility
+48ED Intake air temperature sensor, plausibility
+48EF NOx sensors, request mode
+48F1 Boost actuator (VNT)
+48F2 DDE control unit, internal (Powertrain CAN bus)
+48F5 Boost actuator (VNT), activation
+48F6 Boost actuator (VNT)
+48F8 Boost actuator (VNT)
+48FA Boost actuator (VNT)
+48FB Boost actuator (VNT), position sensor or status line
+48FC Boost actuator (VNT), position sensor or status line
+48FE Intake air temperature sensor, plausibility
+4901 Boost actuator (VNT)
+4902 Boost actuator (VNT)
+4903 Boost actuator (VNT), activation
+4905 Rail pressure control mode, plausibility
+4906 Gearbox speed sensor, plausibility
+4908 Reducing agent tank level
+4909 Reset quantity drift compensation
+490A Oil condition sensor, plausibility
+490C Oil condition sensor, signal
+490D Oil condition sensor, plausibility
+4910 CAN bus B
+4911 Oil condition sensor, signal
+4914 DDE control unit, internal (MoFDCS)
+4915 Oil condition sensor, plausibility
+4916 Oil condition sensor, signal
+4917 Injectors, bank 1, charging switch
+4918 Oil temperature sensor, plausibility
+491A Oil temperature sensor, signal
+491B Oil level sensor, plausibility
+491D Oil level sensor, plausibility
+491F Injector cylinder 6, activation
+4921 Oil level sensor, signal
+4922 NOx sensor before DeNOx converter, heater plausibility
+4923 NOx sensor before DeNOx converter, plausibility
+4924 Injector cylinder 5, activation
+4926 NOx sensor after DeNOx converter, heater plausibility
+4927 NOx sensor after DeNOx converter, plausibility NOx
+4928 NOx sensor after DeNOx converter, plausibility NOx
+4929 Injector cylinder 4, activation
+492C Reducing agent active tank temperature sensor, plausibility
+492D Reducing agent active tank temperature sensor, signal
+492E Injector cylinder 3, activation
+492F Injector cylinder 2, activation
+4931 Reducing agent transfer pump unit
+4934 Injector cylinder 1, activation
+493B Message (SERVICES ID2=8 power management of standby consumers, 0x580-0x5FF)
+493F Delivery pressure sensor, signal
+4941 DDE control unit, internal (MoCSOPErrNoChk)
+4944 Delivery pressure sensor, signal
+4945 Message (SERVICES ID2=19 MSA function request, 0x580-0x5FF)
+4946 Message (SERVICES ID2=21 request for electric fan stage, 0x580-0x5FF)
+4949 Glow control unit, diagnosis feedback
+494A Glow control unit, diagnosis feedback
+4951 Reducing agent metering, release
+4952 Reducing agent pressure control, plausibility
+4953 Reducing agent delivery pump
+4954 DDE control unit, internal (IVPSplyDCDCOff_0)
+4955 NOx sensor after DeNOx converter, plausibility NOx
+4956 NOx sensor after DeNOx converter, plausibility NOx
+4958 Reducing agent active tank, delivery cup heater diagnosis, signal
+4959 DDE control unit, internal (IVPSplyDCDCOff_1)
+495C Reducing agent active tank, delivery cup heater diagnosis, signal
+495D Reducing agent active tank, delivery cup heater, activation
+4961 Reducing agent active tank, delivery cup heater, activation
+4962 Reducing agent active tank, delivery cup heater, activation
+4963 Reducing agent active tank, delivery cup heater
+4965 Reducing agent active tank, delivery cup heater
+4966 Reducing agent active tank, delivery cup heater
+4968 Reducing agent pressure line heater
+496B NOx sensor after DeNOx converter, plausibility NOx
+496C NOx sensor after DeNOx converter, plausibility NOx
+496D NOx sensor before DeNOx converter, plausibility NOx
+4976 NOx sensor before DeNOx converter, plausibility NOx
+4977 Reducing agent active tank, delivery cup heater
+4979 Release line to CAS, activation
+497B Message (OBDSensDiag, 0x580-0x5FF ID2=140)
+497C Boost pressure sensor, plausibility
+497D Exhaust pressure sensor before turbine, plausibility
+497E Message (STAT_GANG_RUECKWAERTS, 0x3B0)
+497F Message (STAT_GANG_RUECKWAERTS, 0x3B0)
+4986 Exhaust temperature sensor before catalytic converter, signal
+4987 Exhaust temperature sensor before catalytic converter, signal
+4988 Exhaust temperature sensor before catalytic converter, plausibility
+498B Exhaust temperature sensor after low-pressure EGR cooler, range
+498C Exhaust temperature sensor after low-pressure EGR cooler, range
+4990 Exhaust pressure sensor before turbine, plausibility
+4991 Message (STAT_KOMBI, 0x1B4)
+4992 Message (STAT_KOMBI, 0x1B4)
+4993 Message (STAT_KOMBI, 0x1B4)
+4995 Gearbox speed sensor, plausibility
+4996 Gearbox speed sensor, signal
+4998 Gearbox speed sensor, signal
+499B Lambda sensor after catalytic converter
+499C Lambda sensor
+49A2 Message (A_TEMP_RELATIVZEIT, 0x310)
+49A3 Message (A_TEMP_RELATIVZEIT, 0x310)
+49A5 LIN bus, communication
+49A6 LIN bus, communication
+49AB Clutch, plausibility (Layer_CLTPRTS3)
+49B7 Message (STAT_EKP, 0x335)
+49B8 Message (STAT_EKP, 0x335)
+49BE Swirl flap, plausibility
+49C9 DDE control unit, internal (MoCROMErrXPg)
+49CD Fuel level sensor 2, signal
+49D0 Fuel level sensor 2, signal
+49D1 Fuel level sensor 1, signal
+49D4 Rail pressure control valve, activation
+49D5 Fuel level sensor 1, signal
+49D9 Exhaust back pressure after turbine, plausibility
+49DC Reducing agent active tank heater
+49DD Reducing agent active tank heater
+49E1 Reducing agent active tank heater
+49E2 Reducing agent pressure line heater
+49E4 Lambda sensor, pump current signal, Nernst voltage or virtual ground
+49E5 Reducing agent pressure line heater
+49E6 Fuel level sensor 2, range
+49E7 Throttle valve actuator
+49E8 Fuel level sensor 2, range
+49EB Fuel level sensor 1, range
+49EC Fuel level sensor 1, range
+49ED Reducing agent active tank heater
+49EF Lambda sensor, pump current signal, Nernst voltage or virtual ground
+49F0 CAN bus C
+49F1 Sensor CAN bus
+49F2 Message (GESCHWINDIGKEIT_RAD, 0xCE)
+49F3 Message (GESCHWINDIGKEIT_RAD, 0xCE)
+49F5 DDE control unit, internal (LSU after catalytic converter SPI)
+49F6 Lambda sensor after catalytic converter, shunt detection
+49F7 Swirl flap actuator
+49F9 DDE control unit, internal (MonUMinSupply1)
+49FC DDE control unit, internal (LSU after catalytic converter reference resistor)
+49FD DDE control unit, internal (LSU after catalytic converter reference resistor)
+49FE DDE control unit, internal (MonUMaxSupply1)
+49FF Glow control unit, diagnosis feedback
+4A00 Lambda sensor after catalytic converter, pressure compensation
+4A01 Lambda sensor after catalytic converter, pressure compensation
+4A02 Wake-up line
+4A03 Wake-up line
+4A04 Glow control unit, diagnosis feedback
+4A09 Glow control unit, diagnosis feedback
+4A0B Lambda sensor after catalytic converter
+4A0C Lambda sensor after catalytic converter
+4A0D Lambda sensor after catalytic converter
+4A0E Glow control unit, diagnosis feedback
+4A0F Glow control unit, diagnosis feedback
+4A10 Bit-serial data interface BSD
+4A11 Lambda sensor after catalytic converter
+4A12 Lambda sensor after catalytic converter
+4A14 Glow plug cylinder 6, activation
+4A19 Glow plug cylinder 6, activation
+4A1B Lambda sensor after catalytic converter
+4A1C DDE control unit, internal (LSU after catalytic converter calibration)
+4A1D DDE control unit, internal (LSU after catalytic converter calibration)
+4A1E Glow plug cylinder 6, activation
+4A1F Glow control unit
+4A21 Lambda sensor after catalytic converter
+4A24 Glow plug cylinder 5, activation
+4A29 Glow plug cylinder 5, activation
+4A2A Lambda sensor after catalytic converter, pump current signal, Nernst voltage or virtual ground
+4A2B Lambda sensor after catalytic converter, pump current signal, Nernst voltage or virtual ground
+4A2D DDE control unit, internal (LSU after catalytic converter SPI)
+4A2E Glow plug cylinder 5, activation
+4A2F Glow control unit
+4A34 Glow plug cylinder 4, activation
+4A39 Glow plug cylinder 4, activation
+4A3B Lambda sensor after catalytic converter
+4A3C Lambda sensor after catalytic converter
+4A3D Lambda sensor after catalytic converter, virtual ground signal
+4A3E Glow plug cylinder 4, activation
+4A3F Glow control unit
+4A44 Glow plug cylinder 3, activation
+4A49 Glow plug cylinder 3, activation
+4A4B Lambda sensor after catalytic converter, pump current signal
+4A4C Lambda sensor after catalytic converter, Nernst voltage signal
+4A4D Lambda sensor after catalytic converter, heater
+4A4E Glow plug cylinder 3, activation
+4A4F Glow control unit
+4A52 Lambda sensor after catalytic converter, heater
+4A53 Lambda sensor after catalytic converter, heater activation
+4A54 Glow plug cylinder 2, activation
+4A59 Glow plug cylinder 2, activation
+4A5B Lambda sensor after catalytic converter, heater activation
+4A5C Lambda sensor after catalytic converter, heater activation
+4A5D Lambda sensor after catalytic converter, heater activation
+4A5E Glow plug cylinder 2, activation
+4A5F Glow control unit
+4A64 Glow plug cylinder 1, activation
+4A69 Glow plug cylinder 1, activation
+4A6B Lambda sensor after catalytic converter
+4A6D DDE control unit, internal (IVPSplyStopDCDC_1)
+4A6E Glow plug cylinder 1, activation
+4A6F Glow control unit
+4A70 Maps PhyMod_trq2qBasX_MAP calibrated incorrectly
+4A71 DDE control unit, internal (IVPSplyStopDCDC_0)
+4A72 Engine speed limit with the car standing
+4A74 Message (ST_GSG_LIN, 0x18, LIN)
+4A79 Message (ERR_ST_GSG_LIN, 0x17, LIN)
+4A7D DCC torque monitoring
+4A7E Glow control unit, diagnosis feedback
+4A7F Glow control unit, diagnosis feedback
+4A89 Message (GETRIEBEDATEN, 0xBA)
+4A8E DDE control unit, internal (Injector cylinder 1, discharge time control)
+4A8F DDE control unit, internal (Injector cylinder 2, discharge time control)
+4A91 Clutch, plausibility (Layer_CLTPRTS2)
+4A94 DDE control unit, internal (Injector cylinder 3, discharge time control)
+4A95 Clutch, plausibility (Layer_CLTPRTS1)
+4A99 DDE control unit, internal (Injector cylinder 4, discharge time control)
+4A9C Alternator
+4A9E DDE control unit, internal (Injector cylinder 5, discharge time control)
+4A9F DDE control unit, internal (Injector cylinder 6, discharge time control)
+4AA4 DDE control unit, internal (Injector cylinder 1, voltage control)
+4AA6 DDE control unit, internal (MoFVSS)
+4AA7 Message (STAT_ANHAENGER, 0x2E4)
+4AA8 Message (STAT_ANHAENGER, 0x2E4)
+4AA9 DDE control unit, internal (Injector cylinder 2, voltage control)
+4AAA Exhaust temperature sensor 6, plausibility
+4AAB Exhaust temperature sensor 5, plausibility
+4AAD Exhaust temperature sensor before SCR converter, plausibility
+4AAE DDE control unit, internal (Injector cylinder 3, voltage control)
+4AAF DDE control unit, internal (Injector cylinder 4, voltage control)
+4AB1 Exhaust temperature sensors, plausibility
+4AB2 Electric auxiliary heater
+4AB3 Exhaust temperature sensor 6, plausibility
+4AB4 DDE control unit, internal (Injector cylinder 5, voltage control)
+4AB5 Exhaust temperature sensor 5, plausibility
+4AB6 Exhaust temperature sensor 4, plausibility
+4AB7 Message (UHRZEIT_DATUM, 0x2F8)
+4AB8 Message (UHRZEIT_DATUM, 0x2F8)
+4AB9 DDE control unit, internal (Injector cylinder 6, voltage control)
+4ABA Exhaust temperature sensor before SCR converter, plausibility
+4ABB Exhaust temperature sensor before particulate filter, plausibility
+4ABC Oil condition sensor
+4ABD Exhaust temperature sensor before catalytic converter, plausibility
+4ABE DDE control unit, internal (Injector cylinder 1, activation voltage)
+4ABF DDE control unit, internal (Injector cylinder 2, activation voltage)
+4AC1 xDFC_EnhSRCMinT6ExhTMon
+4AC2 Electric auxiliary heater 2 (nv)
+4AC3 xDFC_EnhSRCMinT5ExhTMon
+4AC4 DDE control unit, internal (Injector cylinder 3, activation voltage)
+4AC5 Oil condition sensor
+4AC9 DDE control unit, internal (Injector cylinder 4, activation voltage)
+4ACA xDFC_EnhSRCMinT4ExhTMon
+4ACB xDFC_EnhSRCMaxT6ExhTMon
+4ACD xDFC_EnhSRCMaxT5ExhTMon
+4ACE DDE control unit, internal (Injector cylinder 5, activation voltage)
+4ACF DDE control unit, internal (Injector cylinder 6, activation voltage)
+4AD1 xDFC_EnhSRCMaxT4ExhTMon
+4AD2 Electric auxiliary heater 3 (nv)
+4AD4 DDE control unit, internal (MoCSOPHwNoRdy)
+4AD5 Zero quantity adaptation Injector cylinder 1
+4AD6 Zero quantity adaptation Injector cylinder 1
+4ADA Rail pressure control valve, activation
+4ADB Fuel metering valve, activation
+4ADC NOx storage converter, plausibility
+4ADE Swirl flap, plausibility
+4AE0 E-box fan, activation
+4AE1 E-box fan, activation
+4AE2 E-box fan, activation
+4AE3 E-box fan, activation
+4AE4 Swirl flap actuator, activation
+4AE5 Zero quantity adaptation Injector cylinder 2
+4AE6 Zero quantity adaptation Injector cylinder 2
+4AE9 DDE control unit, internal (EEP)
+4AEB NOx storage converter, plausibility
+4AEC xDFC_NSCNOxStkRM
+4AED xDFC_NSCNOxSlipMax
+4AEE DDE control unit, internal (EEP)
+4AEF Message (GETRIEBEDATEN, 0xBA)
+4AF2 xDFC_NSCNOxDyn
+4AF4 Swirl flap actuator output 1 (DC-), activation
+4AF5 Zero quantity adaptation Injector cylinder 3
+4AF6 Zero quantity adaptation Injector cylinder 3
+4AF9 Swirl flap actuator output 2 (DC-), activation
+4AFA Brake vacuum sensor, signal
+4AFB Brake vacuum sensor, signal
+4AFE Swirl flap actuator, activation
+4AFF Swirl flap actuator, activation
+4B00 Control unit temperature
+4B04 Swirl flap actuator, activation
+4B05 Zero quantity adaptation Injector cylinder 4
+4B06 Zero quantity adaptation Injector cylinder 4
+4B09 Swirl flap actuator, activation
+4B0E Swirl flap actuator output 1 (DC+), activation
+4B0F Swirl flap actuator output 2 (DC+), activation
+4B12 Message (GESCHWINDIGKEIT, 0x1A0)
+4B13 Message (GESCHWINDIGKEIT, 0x1A0)
+4B14 Swirl flap actuator, activation
+4B15 Zero quantity adaptation Injector cylinder 5
+4B16 Zero quantity adaptation Injector cylinder 5
+4B19 EGR actuator, activation
+4B1A Fuel filter heater, activation
+4B1B Fuel filter heater, activation
+4B1C Fuel filter heater, activation
+4B1D Fuel filter heater, activation
+4B1E EGR actuator, activation
+4B1F EGR actuator, activation
+4B22 Electric fan
+4B24 EGR actuator output 1 (DC+), activation
+4B25 Zero quantity adaptation Injector cylinder 6
+4B26 Zero quantity adaptation Injector cylinder 6
+4B29 EGR actuator output 2 (DC-), activation
+4B2C Message (BEDIENUNG_MSA, 0x195)
+4B2D Message (BEDIENUNG_MSA, 0x195)
+4B2E EGR actuator output 1 (DC+), activation
+4B2F EGR actuator output 2 (DC-), activation
+4B31 Reducing agent delivery pump
+4B32 Electric fan
+4B39 EGR actuator, activation
+4B3A NOx sensor after DeNOx converter, linear lambda signal
+4B3B NOx sensor after DeNOx converter, linear lambda signal
+4B3E EGR actuator, activation
+4B3F EGR actuator, activation
+4B41 NOx sensor after DeNOx converter, binary lambda signal
+4B42 Electric fan
+4B43 NOx sensor after DeNOx converter, binary lambda signal
+4B4A Message (DREHMOMENT_ANF_STE, 0xB1)
+4B4B Message (DREHMOMENT_ANF_STE, 0xB1)
+4B4C Message (DREHMOMENT_ANF_STE, 0xB1)
+4B4D Message (DREHMOMENT_ANF_STE, 0xB1)
+4B50 DDE control unit, internal (quantity adjustment)
+4B51 Reducing agent heater relay, activation
+4B52 Reducing agent heater relay, activation
+4B53 Reducing agent heater relay, activation
+4B60 DDE control unit, internal (quantity drift compensation)
+4B61 Reducing agent heater relay, activation
+4B62 Reducing agent passive tank level sensor, plausibility
+4B63 Reducing agent active tank level
+4B64 Engine oil, critical oil mass
+4B69 Engine oil, critical oil mass
+4B6A NOx sensor before DeNOx converter, plausibility
+4B6B Exhaust temperature sensor before DeNOx converter, plausibility
+4B6C Crankcase ventilation heater, activation
+4B6E Engine oil, condition
+4B70 Crankcase ventilation heater, activation
+4B72 Crankcase ventilation heater, activation
+4B73 Crankcase ventilation heater, activation
+4B74 Engine oil, critical oil viscosity
+4B79 Engine oil, critical oil viscosity
+4B7C Supply voltage
+4B7D Supply voltage
+4B7E Exhaust pressure sensor before turbine, signal
+4B7F Exhaust pressure sensor before turbine, signal
+4B81 EGR rate control, control deviation
+4B82 EGR rate control, control deviation
+4B83 Message (NACHTANKMENGE, 0x311)
+4B8C EGR control, function
+4B8D Low-pressure EGR control
+4B90 Rail pressure monitoring at engine start
+4B91 Oxidation catalytic converter, plausibility
+4B92 Exhaust temperature sensor after low-pressure EGR cooler, plausibility
+4B93 Particulate filter system
+4B94 Injectors, bank 1, activation
+4B99 Injectors, bank 2, activation
+4B9C Particulate filter system, plausibility
+4B9D Injector cylinder 4, injector quantity adjustment
+4BA0 Intake air temperature sensor, signal
+4BA1 Intake air temperature sensor, signal
+4BA2 Injector cylinder 2, injector quantity adjustment
+4BA3 Injector cylinder 6, injector quantity adjustment
+4BA4 Injectors, voltage measurement
+4BA5 Injector cylinder 3, injector quantity adjustment
+4BA6 Injector cylinder 5, injector quantity adjustment
+4BA8 Injector cylinder 1, injector quantity adjustment
+4BA9 Injectors, voltage measurement
+4BAB Reducing agent active tank level sensor, signal
+4BAC Reducing agent active tank level sensor, signal
+4BAD Reducing agent active tank level sensor, plausibility
+4BAE Injector cylinder 1, activation
+4BAF Injector cylinder 2, activation
+4BB2 NOx sensor before DeNOx converter, plausibility Nox
+4BB3 NOx sensor before DeNOx converter, plausibility Nox
+4BB4 Injector cylinder 3, activation
+4BB9 Injector cylinder 4, activation
+4BBA Particulate filter system
+4BBC NOx sensor after DeNOx converter, plausibility Nox
+4BBD NOx sensor after DeNOx converter, plausibility Nox
+4BBE Injector cylinder 5, activation
+4BBF Injector cylinder 6, activation
+4BC0 Air mass meter
+4BC1 Air mass meter
+4BC2 Air mass meter
+4BC3 Exhaust temperature controller, plausibility
+4BC4 Injector cylinder 1, activation
+4BC5 Intake air temperature sensor (reference signal for air mass meter)
+4BC6 Intake air temperature sensor (reference signal for air mass meter)
+4BC8 Exhaust temperature controller, plausibility
+4BC9 Injector cylinder 2, activation
+4BCA Diagnosis mode, compression test
+4BCB Reducing agent passive tank level sensor, signal
+4BCC Reducing agent passive tank level sensor, signal
+4BCD Reducing agent passive tank level sensor, plausibility
+4BCE Injector cylinder 3, activation
+4BCF Injector cylinder 4, activation
+4BD3 Reducing agent, plausibility
+4BD4 Injector cylinder 5, activation
+4BD5 Engine mount, activation
+4BD6 Engine mount, activation
+4BD7 Engine mount, activation
+4BD8 Engine mount, activation
+4BD9 Injector cylinder 6, activation
+4BDA Fuel delivery pressure control (Layer_NDR1)
+4BDB Fuel delivery pressure control (Layer_NDR1)
+4BDC Fuel delivery pressure control (Layer_NDR1)
+4BDD Fuel delivery pressure control (Layer_NDR1)
+4BDE DDE control unit, internal (EEP)
+4BDF Message (CODIERUNG_PM, 0x395)
+4BE2 Message (GETRIEBEDATEN, 0xBA)
+4BE3 Message (GETRIEBEDATEN, 0xBA)
+4BE4 Overspeed detection
+4BE5 Message (GETRIEBEDATEN_2, 0x1A2)
+4BE6 Message (GETRIEBEDATEN_2, 0x1A2)
+4BE7 Message (GETRIEBEDATEN_2, 0x1A2)
+4BE8 Message (GETRIEBEDATEN_2, 0x1A2)
+4BEB Fuel delivery pressure control (Layer_NDR2)
+4BED Fuel delivery pressure control (Layer_NDR2)
+4BEE xDFC_EnhSRCMaxT3ExhTMon
+4BF0 NOx sensor after DeNOx converter, NOx signal
+4BF1 NOx sensor after DeNOx converter, Supply voltage
+4BF2 Message (WAERMESTROM_KLIMA, 0x1B5)
+4BF3 Message (WAERMESTROM_KLIMA, 0x1B5)
+4BF4 Exhaust differential pressure sensor, particulate filter, signal
+4BF5 NOx sensor before DeNOx converter, NOx signal
+4BF6 NOx sensor before DeNOx converter, Supply voltage
+4BF7 Message (KILOMETERSTAND, 0x330)
+4BF8 Message (KILOMETERSTAND, 0x330)
+4BF9 Exhaust differential pressure sensor, particulate filter, signal
+4BFC xDFC_ExhFlpLPSRCMin
+4BFD xDFC_ExhFlpLPSRCMax
+4BFE xDFC_EnhSRCMinT3ExhTMon
+4C00 Message (BEDIENUNG_TEMPOMAT, 0x194)
+4C01 Message (BEDIENUNG_TEMPOMAT, 0x194)
+4C02 Message (BEDIENUNG_TEMPOMAT, 0x194)
+4C03 Message (BEDIENUNG_TEMPOMAT, 0x194)
+4C04 Exhaust temperature sensor before catalytic converter, plausibility
+4C06 Message (STAT_ARS, 0x1AC)
+4C07 Message (STAT_ARS, 0x1AC)
+4C08 Message (STAT_ARS, 0x1AC)
+4C09 Exhaust temperature sensor before particulate filter, plausibility
+4C0B xDFC_ExhFlpLPSCG
+4C0C xDFC_ExhFlpLPSCB
+4C0D xDFC_ExhFlpLPOL
+4C0E Exhaust temperature sensor before SCR converter, plausibility
+4C0F DDE control unit, internal (IVDiaChp_0)
+4C10 xDFC_ExhFlpLPGovDvtMin
+4C11 xDFC_ExhFlpLPGovDvtMax
+4C12 Message (STAT_DSC, 0x19E)
+4C13 Message (STAT_DSC, 0x19E)
+4C15 Message (KLEMMENSTATUS, 0x130)
+4C16 Message (KLEMMENSTATUS, 0x130)
+4C17 Message (KLEMMENSTATUS, 0x130)
+4C18 Message (KLEMMENSTATUS, 0x130)
+4C1B Outside temperature sensor, range
+4C1C Outside temperature sensor, range
+4C1D EGR actuator position sensor, range
+4C20 Message (DREHMOMENT_ANF_DSC, 0xB6)
+4C21 Message (DREHMOMENT_ANF_DSC, 0xB6)
+4C22 Message (DREHMOMENT_ANF_DSC, 0xB6)
+4C23 Message (DREHMOMENT_ANF_DSC, 0xB6)
+4C25 EGR actuator position sensor, range
+4C26 Low-pressure EGR actuator position sensor, range
+4C27 Message (GESCHWINDIGKEIT, 0x1A0)
+4C28 Message (GESCHWINDIGKEIT, 0x1A0)
+4C2A Injectors, activation
+4C2B Low-pressure EGR actuator position sensor, range
+4C2C Air mass meter, range
+4C2D Air mass meter, range
+4C3C Message (SOLL_MOM_ANF, 0xBB)
+4C3D Message (SOLL_MOM_ANF, 0xBB)
+4C4D Reducing agent transfer pump unit, activation
+4C4E Rail pressure control valve, adaptation
+4C4F Rail pressure control valve, adaptation
+4C50 Exhaust temperature sensor after low-pressure EGR cooler, plausibility
+4C51 Exhaust temperature sensor after EGR cooler, plausibility
+4C52 Charge air temperature sensor, plausibility
+4C59 Injectors, bank 2, charging switch
+4C5B Outside temperature sensor, plausibility
+4C5E Particulate filter system
+4C63 Particulate filter system
+4C6B Exhaust temperature controller, control deviation
+4C6C Exhaust temperature controller, control deviation
+4C6D Exhaust temperature controller, control deviation
+4C70 Exhaust temperature controller, control deviation
+4C72 Reducing agent pressure line heater
+4C77 Message (boost actuator diagnosis feedback, 0xXX)
+4C78 Message (boost actuator diagnosis feedback, 0xXX)
+4C7B Reducing agent metering valve, activation
+4C7C Reducing agent metering valve, activation
+4C7D Temperature sensors, plausibility
+4C81 Exhaust pressure before turbine, plausibility
+4C82 Message (OBDSensDiag, 0xXX)
+4C83 Exhaust pressure before turbine, plausibility
+4C87 Low-pressure EGR cooler, plausibility
+4C88 EGR cooler, plausibility
+4C89 Coolant thermostat, plausibility
+4C8B Exhaust pressure before turbine, plausibility
+4C8C Exhaust pressure before turbine, plausibility
+4C8D xDFC_ASModPIndVolDvtMinLP
+4C8F DDE control unit, internal (CY320)
+4C91 xDFC_ASModPIndVolDvtMin
+4C92 xDFC_ASModPIndVolDvtMaxLP
+4C93 xDFC_ASModPIndVolDvtMax
+4C94 EGR cooler bypass flap position sensor, signal
+4C97 Message (ST_DVRG driver detection, 0x2F1)
+4C98 Message (ST_DVRG driver detection, 0x2F1)
+4C99 EGR cooler bypass flap position sensor, signal
+4C9B Message (ST_DVRG driver detection, 0x2F1)
+4C9C Message (ST_DVRG driver detection, 0x2F1)
+4C9E EGR valve, plausibility
+4C9F EGR valve, plausibility
+4CA0 Oil pressure switch, plausibility
+4CA1 Engine protection
+4CA4 EGR valve, plausibility
+4CA7 Fuel temperature sensor, plausibility
+4CA8 Delivery pressure sensor, offset test
+4CA9 EGR actuator position sensor, signal
+4CAE EGR actuator position sensor, signal
+4CAF DDE control unit, internal (EngICO)
+4CB0 Message (Status_Klemmenanforderung, 0x365)
+4CB1 Message (Status_Klemmenanforderung, 0x365)
+4CB4 Release line to CAS, activation
+4CB7 Clutch switch, plausibility
+4CB8 Message (ANZEIGE_GETRIEBE, 0x1D2)
+4CB9 Release line to CAS, activation
+4CBE Release line to CAS, activation
+4CD7 DDE control unit, internal (MoFVehAccET)
+4CD8 DDE control unit, internal (MoFVehAccErrDiff)
+4CD9 Electric fan
+4CE0 Particulate filter system
+4CE1 Misfire detection cylinder 1
+4CE2 Misfire detection cylinder 5
+4CE3 Misfire detection cylinder 3
+4CE4 Rail pressure, plausibility
+4CE6 Misfire detection cylinder 6
+4CE7 Misfire detection cylinder 2
+4CE8 Misfire detection cylinder 4
+4CE9 Injector cylinder 1, injector quantity adjustment
+4CEE Injector cylinder 2, injector quantity adjustment
+4CEF Injector cylinder 3, injector quantity adjustment
+4CF0 Misfire detected in several cylinders
+4CF1 Coolant temperature sensor, plausibility
+4CF2 Coolant temperature sensor, plausibility
+4CF3 Exhaust back-pressure sensor, signal
+4CF4 Injector cylinder 4, injector quantity adjustment
+4CF6 Fuel temperature sensor, plausibility
+4CF9 Injector cylinder 5, injector quantity adjustment
+4CFE Injector cylinder 6, injector quantity adjustment
+4D00 Exhaust back-pressure sensor, signal
+4D01 Exhaust back-pressure sensor
+4D02 Reducing agent pressure control, plausibility
+4D03 Exhaust back-pressure sensor
+4D08 DeNOx system, Warning and switch-off scenario
+4D10 Reducing agent active tank heater, plausibility
+4D11 Reducing agent metering, long-term adaptation
+4D12 Reducing agent metering, long-term adaptation
+4D13 Particulate filter system
+4D16 DeNOx system, efficiency
+4D17 DeNOx system, efficiency
+4D18 DeNOx system, efficiency
+4D20 Reducing agent changeover valve, plausibility
+4D21 Reducing agent active tank level sensor, range
+4D22 Reducing agent active tank level sensor, range
+4D2A Message (STATUS_EMF, 0x201)
+4D2B Message (STATUS_EMF, 0x201)
+4D2C Message (STATUS_EMF, 0x201)
+4D2D Message (STATUS_EMF, 0x201)
+4D32 Reducing agent active tank temperature sensor, plausibility
+4D33 Reducing agent active tank temperature sensor, plausibility
+4D35 Reducing agent metering valve, plausibility
+4D36 Reducing agent pressure sensor, plausibility
+4D37 Reducing agent pressure sensor, plausibility
+4D3A Message (STELLANF_EMF, 0x1A7)
+4D3B Message (STELLANF_EMF, 0x1A7)
+4D3C Message (STELLANF_EMF, 0x1A7)
+4D3D Message (STELLANF_EMF, 0x1A7)
+4D40 Particulate filter system
+4D41 Reducing agent transfer pump unit, activation
+4D42 Reducing agent transfer pump unit, activation
+4D43 Reducing agent transfer pump unit, activation
+4D44 Lambda sensors, plausibility
+4D4A Particulate filter system
+4D4C Lambda sensor, pressure compensation
+4D4D Lambda sensor, pressure compensation
+4D51 Reducing agent pressure sensor, range
+4D52 Reducing agent pressure sensor, range
+4D57 Reducing agent passive tank level sensor, range
+4D58 Reducing agent passive tank level sensor, range
+4D5C Exhaust temperature sensor before SCR converter, range
+4D5D Exhaust temperature sensor before SCR converter, range
+4D5F DDE control unit, internal (MoCADCVltgRatio)
+4D62 EGR cooler, plausibility
+4D64 DDE control unit, internal (MoCSOPTimeOut)
+4D66 Low-pressure EGR cooler, plausibility
+4D69 Functional control unit monitoring, Accelerator pedal module
+4D6C Exhaust temperature sensor before particulate filter, range
+4D6D Exhaust temperature sensor before particulate filter, range
+4D6E DDE control unit, internal (MoFESpd)
+4D6F DDE control unit, internal (MoFInjDatPhi)
+4D70 Throttle valve, plausibility
+4D71 Exhaust temperature sensor before catalytic converter, range
+4D72 Exhaust temperature sensor before catalytic converter, range
+4D76 Charge air temperature sensor, plausibility
+4D80 Exhaust temperature sensor after EGR cooler, plausibility
+4D82 Exhaust temperature sensor after low-pressure EGR cooler, signal
+4D83 Exhaust temperature sensor after low-pressure EGR cooler, signal
+4D84 Exhaust differential pressure sensor, particulate filter, plausibility
+4D86 Reducing agent metering valve
+4D87 Exhaust temperature sensor after EGR cooler, signal
+4D88 Exhaust temperature sensor after EGR cooler, signal
+4D8C Control unit temperature sensor, range
+4D8D Control unit temperature sensor, range
+4D8F Exhaust temperature sensor before particulate filter, plausibility
+4D90 Exhaust temperature sensor after EGR cooler, range
+4D91 Exhaust temperature sensor after EGR cooler, range
+4D95 Outside temperature sensor, plausibility
+4D96 Exhaust pressure sensor before turbine, range
+4D97 Exhaust pressure sensor before turbine, range
+4D99 Particulate filter system
+4D9C Exhaust back-pressure sensor before particulate filter, range
+4D9D Exhaust back-pressure sensor before particulate filter, range
+4DA0 Exhaust differential pressure sensor, particulate filter, plausibility
+4DA1 EGR cooler bypass flap position sensor, range
+4DA2 EGR cooler bypass flap position sensor, range
+4DA7 Low-pressure EGR actuator, activation
+4DA9 Particulate filter system, plausibility
+4DAC Throttle valve actuator, activation
+4DAD Throttle valve actuator, activation
+4DAE Particulate filter system, plausibility
+4DAF Particulate filter system
+4DB1 Boost actuator (VNT), activation
+4DB2 Boost actuator (VNT), activation
+4DB3 Boost actuator (VNT), activation
+4DB4 EWS tamper protection
+4DB5 Boost actuator (VNT), activation
+4DB6 Throttle valve actuator output 2 (DC-), activation
+4DB7 Throttle valve actuator output 1 (DC-), activation
+4DBC Throttle valve actuator output 2 (DC+), activation
+4DBD Throttle valve actuator output 1 (DC+), activation
+4DBF EWS tamper protection
+4DC0 Throttle valve actuator, activation
+4DC2 Throttle valve actuator, activation
+4DC3 Throttle valve actuator, activation
+4DC5 Throttle valve actuator, activation
+4DDC Message (ANZEIGE_GETRIEBE, 0x1D2)
+4DDD Message (ANZEIGE_GETRIEBE, 0x1D2)
+4DE4 EWS-DDE message faulty
+4DEC Idle speed, plausibility
+4DED Idle speed, plausibility
+4DEE EWS-DDE message faulty
+4DF0 Message (DREHMOMENT_ANF_EGS, 0xB5)
+4DF1 Message (DREHMOMENT_ANF_EGS, 0xB5)
+4DF2 Message (DREHMOMENT_ANF_EGS, 0xB5)
+4DF3 Message (DREHMOMENT_ANF_EGS, 0xB5)
+4DF7 DDE control unit, internal (CoVMErrL2)
+4DF9 Throttle valve actuator position sensor, signal
+4DFB Engine-off time
+4DFC Message (SSM_Reply, 0xE8)
+4DFD Message (SSM_Reply, 0xE8)
+4DFE Throttle valve actuator position sensor, signal
+4DFF Swirl flap actuator, position control
+4E04 Swirl flap actuator, position control
+4E09 Swirl flap, plausibility
+4E0E Swirl flap actuator position, long-term drift
+4E0F Swirl flap, plausibility
+4E14 Swirl flap actuator position, short-term drift
+4E19 Swirl flap actuator position sensor, signal
+4E1E Swirl flap actuator position sensor, signal
+4E1F Electric auxiliary heater 4 (nv)
+CD87 Powertrain CAN bus

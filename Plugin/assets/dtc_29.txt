@@ -1,0 +1,704 @@
+5D8C - Rueckfoerderpumpe: Error FEEDBACK from Spannungsueberwachung: But RFP TO expects: OFF. - Gutpruefung to defe
+5D8D - Rueckfoerderpumpe: RFP stands. Error FEEDBACK from Spannungsueberwachung: RFP OFF but expected: AN - Gutprue
+5D8E - Rueckfoerderpumpe: Overrun too short - Gutpruefung to defect has been corrected required!
+5D8F - Info entry: Rueckfoerderpumpe: Release of pump start-up cycle. No error - Gutpruefung to defect has been cor
+5D90 - valve relay: VR open. Errors caused by too many recognized single valve failure - defective fuse?
+5D91 - valve relay: VR open. Relay does not close during Startup test - fuse defective?
+5D92 - valve relay: VR control information via SP interface has no effect.
+5D93 identified middle or high-resistance short circuit of Spannungsversorgung_VR or valve to earth about Startup t
+5D94 - valve relay: VR is in the closed position. Relay does not switch during off Startup test.
+5D95 - valve relay: VR open Spannungsversorgung_VR during startup test too low (compared with Uz Versorgungsspannun
+5D96 - valve relay: determined short to Uz Versorgungsspannung_Klemme_15 in cyclic valve relay test.
+5D97 registered medium- or high-resistance short circuit of Spannungsversorgung_VR or valve to ground during cyclic
+5D98 - inlet valve (EV) Front Left: Error zyklischerm valve and relay test.
+5D99 - inlet valve (EV) Front Left: General error.
+5D9A - angular rate sensor DRS sends signal DrsAX1 = Init Failed status. (DRS-type MM 3.x).
+5D9B - inlet valve (EV) Front left: valve voltage defective (drift error) - line connection or stage defective?
+5D9C - rotation rate sensor: DRS sends signal DrsAY1 = Init state error (DRS-type MM 3.x).
+5D9D - outlet valve (AV) Front Left: Error cyclic valve and relay test.
+5D9E - outlet valve (AV) Front Left: General error.
+5D9F - rotation rate sensor: DRS sends signal DrsAY2 = Init state error (DRS-type MM 3.x).
+5DA0 - rotation rate sensor: DRS sends signal DrsPSIP1 = Init state error (DRS-type MM 3.x).
+5DA1 - inlet valve (EV) Front Right: Error cyclic valve and relay test.
+5DA2 - inlet valve (EV) Front Right: General error.
+5DA3 - rotation rate sensor: DRS sends signal DrsPSIP2 = INIT state error (DRS-type MM 3.x).
+5DA4 - angular rate sensor DRS sends signal DrsAX1 = signal errors. Resertierbar (DRS-type MM 3.x).
+5DA5 - angular rate sensor DRS sends signal DrsAY1 = signal errors. Resertierbar (DRS-type MM 3.x).
+5DA6 - outlet valve (AV) Front Right: Error cyclic valve and relay test.
+5DA7 - outlet valve (AV) Front Right: General error.
+5DA8 - angular rate sensor DRS sends signal DrsAY2 = signal errors. Resertierbar (DRS-type MM 3.x).
+5DA9 - angular rate sensor DRS sends signal DrsPSIP1 = signal errors. Resertierbar (DRS-type MM 3.x).
+5DAA - inlet valve (EV) Rear Left: Error cyclic valve and relay test.
+5DAB - inlet valve (EV) Rear Left: General error.
+5DAC - angular rate sensor DRS sends signal DrsPSIP2 = signal errors. Resertierbar (DRS-type MM 3.x).
+5DAD - inlet valve (EV) Rear Left: valve voltage defective (drift error) - line connection or stage defective?
+5DAE - rotation rate sensor: DRS sends signal AX1 = invalid (DRS-type MM 3.x).
+5DAF - outlet valve (AV) Rear Left: Error cyclic valve and relay test.
+5DB0 - outlet valve (AV) Rear Left: General error.
+5DB1 - rotation rate sensor: DRS sends signal AY1 = invalid (DRS-type MM 3.x).
+5DB2 - rotation rate sensor: DRS sends signal AY2 = invalid (DRS-type MM 3.x).
+5DB3 - inlet valve (EV) Back Right: Error cyclic valve and relay test.
+5DB4 - inlet valve (EV) Back Right: General error.
+5DB5 - angular rate sensor DRS sends signal PSIP = invalid (DRS-type MM 3.x!).
+5DB6 - rotation rate sensor: DRS sends signal PSIP2 = ungeltig (DRS-type MM 3.x).
+5DB7 - rotation rate sensor: DRS sends signal PSIPP = invalid (DRS-type MM 3.x).
+5DB8 - outlet valve (AV) Back Right: Error cyclic valve and relay test.
+5DB9 - outlet valve (AV) Back Right: General error.
+5DBA 5 dBA - angular rate sensor: Internal error Ax1SensNotAvailable (DRS-type MM3.x).
+5DBB - angular rate sensor: Internal error Ay1SensNotAvailable (DRS-type MM3.x).
+5DBC - valve (UPS1): Error cyclic valve and relay test.
+5DBD - valve (UPS1): General error.
+5DBE - angular rate sensor: Internal error Ay2SensNotAvailable (DRS-type MM3.x)
+5DBF - valve (UPS1): valve voltage defective (drift error) - line connection or stage defective?
+5DC0 - angular rate sensor: Internal error PSIP1SensNotAvailable (DRS-type MM3.x).
+5DC1 - valve (USV2): Error cyclic valve and relay test.
+5DC2 - valve (USV2): General error.
+5DC3 - angular rate sensor: Internal error PSIP2SensNotAvailable (DRS-type MM3.x)
+5DC4 - angular rate sensor: Internal error PSIPPSensNotAvailable (DRS TypMM 3.x). DRS MM 3.x (R): DRS - PSIPPSensNo
+5DC6 - valve (HSV1): Error cyclic valve and relay test.
+5DC7 - valve (HSV1): General error.
+5DC8 - valve (HSV1): detected mass shorting.
+5DC9 - valve (HSV1): Not assignable errors.
+5DCA - valve (HSV2): Error cyclic valve and relay test.
+5DCB - valve (HSV2): General error.
+5DCC - valve (HSV2): detected mass shorting.
+5DCD - valve (HSV2): Not assignable errors.
+5DCE - Uz Versorgungsspannung_Klemme_15 error: slight undervoltage (voltage too low).
+5DCF - Uz Versorgungsspannung_Klemme_15 error: severe undervoltage (voltage too low).
+5DD0 - Uz Versorgungsspannung_Klemme_15 Error: overvoltage (voltage too high).
+5DD1 - Uz Versorgungsspannung_Klemme_15 error: short-circuit of a wheel speed sensor-voltage line on UBatt. (Curren
+5DD2 - Uz Versorgungsspannung_Klemme_15 error: voltage spike on Uz.
+5DD3 - DSC-ECU: ECU-internal: Measured Uz Versorgungsspannung_Klemme_15 too low (voltage divider error).
+5DD4 - DSC-ECU: ECU-internal: wheel speed sensor driver chip: Error supply voltage / ground. Reset response test fa
+5DD5 - DSC ECU: ECU internally: Enable line can not be switched on (Startup Test Enable high).
+5DD6 - DSC-ECU: ECU-internal: Enable line can not be turned off (Startup test Enable low).
+5DD8 - DSC-ECU: ECU-internal: System Startup synchronization timeout occurred.
+5DD9 - DSC-ECU: ECU Internal: SP Interface: Hard Warf Ehler recognized.
+5DDA - inlet valve (EV) Front Left: detected mass short.
+5DDB - inlet valve (EV) Front Left: Not assignable errors.
+5DDC - DSC-ECU: ECU-internal: Het-SP interface sends error message does not carry over correctly.
+5DDD - DSC-ECU: ECU-internal: access translation table of the Het-SP interface is not possible.
+5DDE - DSC-ECU: ECU-internal: watchdog monitoring reports: data error occurred.
+5DDF 5D8C - Rueckfoerderpumpe: Error FEEDBACK from Spannungsueberwachung: But RFP TO expects: OFF. - Gutpruefung to
+5DE0 5D8D - Rueckfoerderpumpe: RFP stands. Error FEEDBACK from Spannungsueberwachung: RFP OFF but expected: AN - Gu
+5DE1 5D8E - Rueckfoerderpumpe: Overrun too short - Gutpruefung to defect has been corrected required!
+5DE2 5D8F - Info entry: Rueckfoerderpumpe: Release of pump start-up cycle. No error - Gutpruefung to defect has bee
+5DE3 5D90 - valve relay: VR open. Errors caused by too many recognized single valve failure - defective fuse?
+5DE4 5D91 - valve relay: VR open. Relay does not close during Startup test - fuse defective?
+5DE5 5D92 - valve relay: VR control information via SP interface has no effect.
+5DE6 identified middle or high-resistance short circuit of Spannungsversorgung_VR or valve to earth about Startup t
+5DE7 5D94 - valve relay: VR is in the closed position. Relay does not switch during off Startup test.
+5DE8 5D95 - valve relay: VR open Spannungsversorgung_VR during startup test too low (compared with Uz Versorgungssp
+5DE9 5D96 - valve relay: determined short to Uz Versorgungsspannung_Klemme_15 in cyclic valve relay test.
+5DEA registered medium- or high-resistance short circuit of Spannungsversorgung_VR or valve to ground during cyclic
+5DEC 5D98 - inlet valve (EV) Front Left: Error zyklischerm valve and relay test.
+5DEE 5D99 - inlet valve (EV) Front Left: General error.
+5DEF 5D9A - angular rate sensor DRS sends signal DrsAX1 = Init Failed status. (DRS-type MM 3.x).
+5DF0 5D9B - inlet valve (EV) Front left: valve voltage defective (drift error) - line connection or stage defective
+5DF1 5D9C - rotation rate sensor: DRS sends signal DrsAY1 = Init state error (DRS-type MM 3.x).
+5DF2 5D9D - outlet valve (AV) Front Left: Error cyclic valve and relay test.
+5DF3 5D9E - outlet valve (AV) Front Left: General error.
+5DF4 5D9F - rotation rate sensor: DRS sends signal DrsAY2 = Init state error (DRS-type MM 3.x).
+5DF5 5DA0 - rotation rate sensor: DRS sends signal DrsPSIP1 = Init state error (DRS-type MM 3.x).
+5DF6 5DA1 - inlet valve (EV) Front Right: Error cyclic valve and relay test.
+5DF7 5DA2 - inlet valve (EV) Front Right: General error.
+5DF8 5DA3 - rotation rate sensor: DRS sends signal DrsPSIP2 = INIT state error (DRS-type MM 3.x).
+5DF9 5DA4 - angular rate sensor DRS sends signal DrsAX1 = signal errors. Resertierbar (DRS-type MM 3.x).
+5DFA 5DA5 - angular rate sensor DRS sends signal DrsAY1 = signal errors. Resertierbar (DRS-type MM 3.x).
+5DFB 5DA6 - outlet valve (AV) Front Right: Error cyclic valve and relay test.
+5DFC 5DA7 - outlet valve (AV) Front Right: General error.
+5DFD 5DA8 - angular rate sensor DRS sends signal DrsAY2 = signal errors. Resertierbar (DRS-type MM 3.x).
+5DFE 5DA9 - angular rate sensor DRS sends signal DrsPSIP1 = signal errors. Resertierbar (DRS-type MM 3.x).
+5DFF 5DAA - inlet valve (EV) Rear Left: Error cyclic valve and relay test.
+5E00 5DAB - inlet valve (EV) Rear Left: General error.
+5E01 5DAC - angular rate sensor DRS sends signal DrsPSIP2 = signal errors. Resertierbar (DRS-type MM 3.x).
+5E02 5DAD - inlet valve (EV) Rear Left: valve voltage defective (drift error) - line connection or stage defective?
+5E03 5DAE - rotation rate sensor: DRS sends signal AX1 = invalid (DRS-type MM 3.x).
+5E04 5DAF - outlet valve (AV) Rear Left: Error cyclic valve and relay test.
+5E05 5DB0 - outlet valve (AV) Rear Left: General error.
+5E06 5DB1 - rotation rate sensor: DRS sends signal AY1 = invalid (DRS-type MM 3.x).
+5E07 5DB2 - rotation rate sensor: DRS sends signal AY2 = invalid (DRS-type MM 3.x).
+5E08 5DB3 - inlet valve (EV) Back Right: Error cyclic valve and relay test.
+5E09 5DB4 - inlet valve (EV) Back Right: General error.
+5E0A 5DB5 - angular rate sensor DRS sends signal PSIP = invalid (DRS-type MM 3.x!).
+5E0B 5DB6 - rotation rate sensor: DRS sends signal PSIP2 = ungeltig (DRS-type MM 3.x).
+5E0C 5DB7 - rotation rate sensor: DRS sends signal PSIPP = invalid (DRS-type MM 3.x).
+5E0D 5DB8 - outlet valve (AV) Back Right: Error cyclic valve and relay test.
+5E0E 5DB9 - outlet valve (AV) Back Right: General error.
+5E0F 5 dBA - angular rate sensor: Internal error Ax1SensNotAvailable (DRS-type MM3.x).
+5E10 5DBB - angular rate sensor: Internal error Ay1SensNotAvailable (DRS-type MM3.x).
+5E11 5DBC - valve (UPS1): Error cyclic valve and relay test.
+5E12 5dBd - valve (UPS1): General error.
+5E13 5DBE - angular rate sensor: Internal error Ay2SensNotAvailable (DRS-type MM3.x)
+5E14 5DBF - valve (UPS1): valve voltage defective (drift error) - line connection or stage defective?
+5E15 5DC0 - angular rate sensor: Internal error PSIP1SensNotAvailable (DRS-type MM3.x).
+5E16 5DC1 - valve (USV2): Error cyclic valve and relay test.
+5E17 5DC2 - valve (USV2): General error.
+5E18 5DC3 - angular rate sensor: Internal error PSIP2SensNotAvailable (DRS-type MM3.x)
+5E19 5DC4 - angular rate sensor: Internal error PSIPPSensNotAvailable (DRS TypMM 3.x). DRS MM 3.x (R): DRS - PSIPPS
+5E1A 5DC6 - valve (HSV1): Error cyclic valve and relay test.
+5E1B 5DC7 - valve (HSV1): General error.
+5E1C 5DC8 - valve (HSV1): detected mass shorting.
+5E1D 5DC9 - valve (HSV1): Not assignable errors.
+5E1E 5DCA - valve (HSV2): Error cyclic valve and relay test.
+5E1F 5DCB - valve (HSV2): General error.
+5E20 5DCC - valve (HSV2): detected mass shorting.
+5E21 5DCD - valve (HSV2): Not assignable errors.
+5E22 5DCE - Uz Versorgungsspannung_Klemme_15 error: slight undervoltage (voltage too low).
+5E23 5DCF - Uz Versorgungsspannung_Klemme_15 error: severe undervoltage (voltage too low).
+5E24 5DD0 - Uz Versorgungsspannung_Klemme_15 Error: overvoltage (voltage too high).
+5E25 5DD1 - Uz Versorgungsspannung_Klemme_15 error: short-circuit of a wheel speed sensor-voltage line on UBatt. (C
+5E26 5DD2 - Uz Versorgungsspannung_Klemme_15 error: voltage spike on Uz.
+5E27 5DD3 - DSC-ECU: ECU-internal: Measured Uz Versorgungsspannung_Klemme_15 too low (voltage divider error).
+5E28 5DD4 - DSC-ECU: ECU-internal: wheel speed sensor driver chip: Error supply voltage / ground. Reset response te
+5E29 5DD5 - DSC ECU: ECU internally: Enable line can not be switched on (Startup Test Enable high).
+5E2A 5DD6 - DSC-ECU: ECU-internal: Enable line can not be turned off (Startup test Enable low).
+5E2B 5DD8 - DSC-ECU: ECU-internal: System Startup synchronization timeout occurred.
+5E2C 5DD9 - DSC-ECU: ECU Internal: SP Interface: Hard Warf Ehler recognized.
+5E2D 5DDA - inlet valve (EV) Front Left: detected mass short.
+5E2E 5DDB - inlet valve (EV) Front Left: Not assignable errors.
+5E2F 5DDC - DSC-ECU: ECU-internal: Het-SP interface sends error message does not carry over correctly.
+5E30 5DDD - DSC-ECU: ECU-internal: access translation table of the Het-SP interface is not possible.
+5E31 5DDE - DSC-ECU: ECU-internal: watchdog monitoring reports: data error occurred.
+5E32 5DDF - DSC-ECU: ECU-internal: watchdog monitoring reports: Status incorrect.
+5E33 5DE0 - DSC-ECU: ECU-internal: plausibility of VASP U_Bit related to Uz Versorgungsspannung_Klemme_15.
+5E34 5DE1 - DSC-ECU: ECU Internal: Clock status of the SP interface is missing watch.
+5E35 5DE2 - DSC-ECU: ECU-internal: DePwm Status: software / hardware configurations do not match (DF11i / s).
+5E36 5DE3 - DSC-ECU: ECU-internal: Status_Raddrehzahlfuehlerausgang the SP interface does not match the configurati
+5E37 5DE4 - DSC-ECU: ECU-internal: Boot Block ROM checksum test failed.
+5E38 5DE5 - outlet valve (AV) Front Left: detected mass short.
+5E39 5DE6 - outlet valve (AV) Front Left: Not assignable errors.
+5E3A 5DE7 - Transfer ECU: ECU VG reports: Funktionspruefung not Ok
+5E3B 5DE8 - Transfer ECU: Coupling about diagnosis disabled
+5E3C 5DE9 - Info entry: distributor transmission ECU: VG VG ECU notifies uncomfortable clutch control (PT-CAN, 0xBC
+5E3D 5DEA - Info entry: Distribution transmission ECU: reducing torque feedforward control due to friction work in 
+5E3E 5DEC - distributor transmission ECU: coupling temporarily (temporary) decommissioned
+5E3F 5DEE - DSC-ECU: ECU-internal: error detection system error in Status / Transfer: SP interface errors in Algori
+5E40 5DEF - DSC-ECU: ECU-internal: ROM checksum test failed.
+5E41 5DF0 - DSC-ECU: ECU-internal: RAM addressing test failed.
+5E42 5DF1 - DSC-ECU: ECU-internal: RAM check pattern test error.
+5E43 5DF2 - DSC-ECU: ECU-internal: HET RAM addressing test failed.
+5E44 5DF3 - DSC-ECU: ECU-internal: HET RAM check pattern test error.
+5E45 5DF4 - DSC-ECU: ECU internal ADC calibration error.
+5E46 5DF5 - DSC-ECU: ECU-internal: Can RAM check pattern test error.
+5E47 5DF6 - DSC-ECU: ECU-internal: operating system processing cycle time too high - wrong calculation cycle (task)
+5E48 5DF7 - DSC-ECU: ECU internally: Operating System: Low Background computing cycle (task) activity - system over
+5E49 5DF8 - DSC-ECU: ECU-internal: operating system exception.
+5E4A 5DF9 - DSC-ECU: ECU-internal: Operating system: computing cycle (task) is missing or not enabled.
+5E4B 5DFA - DSC-ECU: ECU-internal: Undefined fast interrupt request (FIQ) occurred.
+5E4C 5DFB - DSC-ECU: ECU-internal: data break -> Microcontroller mode: Daboard.
+5E4D 5DFC - DSC-ECU: ECU-internal: program abortion -> Microcontroller mode: Paboard.
+5E4E 5DFD - DSC-ECU: ECU-internal: Illegal opcode found -> Microcontroller mode: undefined.
+5E4F 5DFE - DSC-ECU: ECU-internal: ROM checksum test failed.
+5E50 5DFF - DSC-ECU: ECU-internal: RAM addressing test failed.
+5E51 5E00 - DSC-ECU: ECU-internal: RAM check pattern test error.
+5E52 5E01 - DSC-ECU: ECU-internal: HET RAM addressing test failed.
+5E53 5E02 - DSC-ECU: ECU-internal: HET RAM check pattern test error.
+5E54 5E03 - DSC-ECU: ECU-internal: General failure of the valve driver status or -antriebes registered by cyclical 
+5E55 5E04 - DSC ECU: ECU internally: Error the permanent Leitungsueberwachung enable (Enable is low after start-up 
+5E56 5E05 - DSC-ECU: ECU-internal: to plan not possible SP interface transfer.
+5E57 5E06 - DSC-ECU: ECU-internal: Scheduled data transmission not available.
+5E58 5E07 - DSC ECU: ECU internally: Datenuebertragungsfehler (response of SP interface dealer).
+5E59 5E08 - DSC-ECU: ECU-internal: Scheduled build-in-self-test (BIST) incorrect (BIST continuity).
+5E5A 5E09 - DSC ECU: ECU internally: Build-in-self-test (BIST) signatures different, CPU errors in Algorithm- or sy
+5E5B 5E0A - DSC-ECU: ECU-internal: General control devices error.
+5E5C 5E0B - DSC-ECU: ECU-internal: FPS errors and status transfer: first-in-first-out overflow occurred in the syst
+5E5D 5E0C - DSC ECU: ECU internally: Build-in-self-test (BIST) signatures different. CPU errors in Algorithm- or sy
+5E5E 5E0D - DSC-ECU: ECU internally: timeout of the build-in-self-test (BIST). Answer by Algorithm server.
+5E5F 5E0E - DSC-ECU: ECU-internal: operating system processing cycle time too high - wrong calculation cycle (task)
+5E60 5E0F - DSC-ECU: ECU-internal: missing operating system computing cycle (task) or not selected.
+5E61 5E10 - DSC-ECU: ECU-internal: operating system low background calculation cycle (task) activity - system overl
+5E62 5E11 - DSC-ECU: ECU-internal: Undefined fast interrupt request (FIQ) occurred.
+5E63 5E12 - DSC-ECU: ECU-internal: Illegal opcode found -> Microcontroller mode: undefined.
+5E65 5E13 - DSC-ECU: ECU-internal: program abortion -> Microcontroller mode: Paboard.
+5E66 5E14 - DSC-ECU: ECU-internal: data break -> Microcontroller mode: Daboard.
+5E67 5E15 - DSC-ECU: ECU-internal: FPS status transfer: SP interface timeout in the system server.
+5E68 5E16 - DSC-ECU: ECU-internal: FPS Error transfer: SP interface timeout in the system server.
+5E69 5E17 - DSC-ECU: ECU-internal: FPS status transfer: SP interface errors in the system server.
+5E6A 5E18 - DSC ECU: ECU internally: data set for peripheral SP interface via proceeds Bufferlaenge.
+5E6B 5E19 - DSC-ECU: ECU-internal: Serial Peripheral Interface (SPI): ID request not accepted.
+5E6C 5E1A - DSC ECU: ECU internally: Serial Peripheral Interface (SPI): translation error multi IC.
+5E6D 5E1B - DSC ECU: ECU internally: Serial Peripheral Interface (SPI): translation error in the EEPROM.
+5E6E 5E1C - DSC ECU: ECU internally: Bandluecken voltage outside a valid range.
+5E6F 5E1D - DSC-ECU: ECU-internal: ADC conversion start error.
+5E71 5E1E - DSC-ECU: ECU-internal: Flash Reprogrammierungszyklus failed (cells not reprogrammed).
+5E72 5E1F - Info entry: DSC-ECU: Flash Reprogrammierungszyklus successfully executed (information).
+5E73 5E20 - DSC-ECU: General control devices error.
+5E74 5E21 - DSC-ECU: ECU-internal: operating system exception.
+5E75 5E22 - wheel speed sensor Front left: Leitungsstoerung or short circuit.
+5E76 5E23 - wheel speed sensor Front left: Long term (. Mehere sec) existing suspected error resulted in failure mo
+5E77 5E24 - wheel speed sensor Front left: signal edge is missing (RDF type 11i).
+5E78 5E25 - wheel speed sensor Front left: wrong message length (> 2 ms) - installed Correct RDF type?
+5E79 5E26 - wheel speed sensor Front left: Air gap too large.
+5E7A 5E27 - wheel speed sensor Front left: Dynamic signal loss registered - Gutpuefung to defect has been corrected
+5E7B 5E28 - wheel speed sensor Front Left: Error-monitoring Signaleinsteuungs (Noise Monitor) - Gutpuefung required
+5E7C 5E29 - inlet valve (EV) Front Right: detected mass short.
+5E7D 5E2A - inlet valve (EV) Front Right: Not assignable errors.
+5E7E 5E2B - outlet valve (AV) Front Right: detected mass short.
+5E7F 5E2C - rotation rate sensor: CAN bus received DRS-Type does not match the configuration (DRS-type MM 3.x).
+5E80 5E2D - wheel speed sensor Front left: Missing tooth wheel VL - Gutpuefung to defect has been corrected require
+5E81 5E2E - wheel speed sensor Front left: Radschlupfueberwachung wheel VL - Gutpuefung to defect has been correcte
+5E82 5E2F - wheel speed sensor Front left: Error detecting starting wheel VL (RDF signal value invalid) - required 
+5E83 5E30 - wheel speed sensor Rear Left: Leitungsstoerung or short circuit.
+5E84 5E31 - wheel speed sensor Rear Left: Long term (. Mehere sec) existing suspected error resulted in failure mod
+5E85 5E32 - wheel speed sensor Rear Left: signal edge is missing (RDF type 11i).
+5E86 5E33 - wheel speed sensor Rear Left: wrong message length (> 2 ms) - Correct RDF type installed?
+5E87 5E34 - wheel speed sensor Rear Left: Air gap too large.
+5E88 5E35 - wheel speed sensor Rear Left: Dynamic signal loss registered - Gutpuefung to defect has been corrected 
+5E89 5E36 - wheel speed sensor Rear Left: Error-monitoring Signaleinsteuungs (Noise Monitor) - Gutpuefung required 
+5E8A 5E37 - angular rate sensor DRS-type false or CluType-ID7 not allowed (DRS-type MM 3.x).
+5E8B 5E38 - angular rate sensor DRS reports check timeout. DrsVARCheckTimeout (DRS-type MM 3.x).
+5E8C 5E39 - angular rate sensor: Internal error. SensDetectedCRC (DRS-type MM 3.x).
+5E8D 5E3A - angular rate sensor: Internal error. Overvoltage detected.
+5E8E 5E3B - wheel speed sensor Rear Left: Missing tooth wheel HL - Gutpuefung to defect has been corrected required
+5E8F 5E3C - wheel speed sensor Rear Left: Radschlupfueberwachung wheel HL - Gutpuefung to defect has been corrected
+5E90 5E3D - wheel speed sensor Rear Left: detecting starting errors wheel HL (RDF signal value invalid) - required 
+5E91 5E3E - wheel speed sensors Back Right: Leitungsstoerung or short circuit.
+5E92 5E3F - wheel speed sensors Back Right: Long term (. Mehere sec) existing suspected error resulted in failure m
+5E93 5E40 - wheel speed sensors Back Right: signal edge is missing (RDF type 11i).
+5E94 5E41 ??- wheel speed sensors Back Right: wrong message length (> 2 ms) - Correct RDF type installed?
+5E95 5E42 - wheel speed sensors Back Right: Air gap too large.
+5E96 5E43 - wheel speed sensors Back Right: Dynamic signal loss registered - Gutpuefung to defect has been correcte
+5E97 5E44 - wheel speed sensors Back Right: Error Signaleinsteuungs-monitoring (Noise Monitor) - Gutpuefung to defe
+5E98 5E45 - angular rate sensor: Internal error (DRS-type MM 3.x).
+5E99 5E46 - F-CAN: Embassy SYNC (ID 0x80, synchronization sensor cluster) could not be sent (sent by DSC SG).
+5E9A 5E47 - inlet valve (EV) Rear Left: detected mass short.
+5E9B 5E48 - inlet valve (EV) Rear Left: Not assignable errors.
+5E9C 5E49 - wheel speed sensors Back Right: Missing tooth wheel HR - Gutpuefung required to defect has been correct
+5E9D 5E4A - wheel speed sensors Back Right: Radschlupfueberwachung HR - Gutpuefung required to defect has been corr
+5E9E 5E4B - wheel speed sensors Back Right: Error detecting starting wheel HR (RDF signal value invalid) - required
+5E9F 5E4C - wheel speed sensor Front Right: Leitungsstoerung or short circuit.
+5EA0 5E4D - wheel speed sensor Front Right: Long term (. Mehere sec) existing suspected error resulted in failure m
+5EA1 5E4E - wheel speed sensor Front Right: signal edge is missing (RDF type 11i).
+5EA2 5E4F - wheel speed sensor Front Right: Wrong signal width (> 2 ms) Correct RDF type installed?
+5EA3 5E50 - wheel speed sensor Front Right: Air gap too large.
+5EA4 5E51 - wheel speed sensor Front Right: Dynamic signal loss registered - Gutpuefung to defect has been correcte
+5EA5 5E52 - wheel speed sensor Front Right: Error Signaleinsteuungs-monitoring (Noise Monitor) - Gutpuefung to defe
+5EA6 5E53 - Info entry: Hydraulic Fading Control: HFC is longer than 500ms active and Bremsscheibentemp. above limi
+5EA7 5E54 - Info entry: Hydraulic Fading Control: HFC is active and brake disc temperature above 700 degrees limit
+5EA8 5E55 - CAN Error: message invalid LDM_Anforderung_Radmoment_Sollwert
+5EA9 5E56 - CAN Error: message G237 LDM_Anforderung_Radmoment_Sollwertverteilung (front / rear) invalid.
+5EAA 5E57 - wheel speed sensor Front Right: Missing tooth wheel VR - Gutpuefung to defect has been corrected requir
+5EAB 5E58 - wheel speed sensor Front Right: Radschlupfueberwachung wheel VR - Gutpuefung required after been correc
+5EAC 5E59 - wheel speed sensor Front Right: Error detecting starting wheel VR (RDF signal value invalid) - required
+5EAD 5E5A - wheel speed sensors in general: long-term (. Several seconds) existing suspected error of 2 RDF resulte
+5EAE 5E5B - wheel speed sensors in general: long-term (. Several Sec) existing suspected error of 3-4 RDF resulted 
+5EAF 5E5C - wheel speed sensors in general: plausibility rotation.
+5EB0 5E5D - wheel speed sensors in general: implausibility in ABS control.
+5EB1 5E5E - wheel speed sensors in general: General. Error in Schlupfueberwachung (lambda).
+5EB2 5E5F - wheel speed sensors in general: short-term (a few sec.) Of existing suspected error of 2-3 RDF. Tempora
+5EB3 5E60 - Bremslichschalter: plausibility of the BLS signal against Reported BS signal DME - line short circuit?
+5EB4 5E61 - lateral acceleration sensor: Controller Release System (CRS) - suspected error gradient.
+5EB5 5E62 - Bremslichschalter: Monitoring BLS permanently high. (ECU looks permanently kicked brake pedal) - Open c
+5EB6 5E63 - Bremslichschalter: Monitoring BLS permanently high. (ECU looks permanently kicked brake pedal) - Gutpru
+5EBA 5E65 - Combination: OP_PUBU_DSC signal invalid (embassy BEDIENUNG_TASTER_DSC, ID 0x316)
+5EBB 5E66 - wheel speed sensors in general: Swapped wheel speed sensors on the front axle.
+5EBC 5E67 - wheel speed sensors in general: Swapped wheel speed sensor on the rear axle.
+5EBD 5E68 - wheel speed sensors in general: Swapped wheel speed sensor on front axle - Gutpruefung to defect has be
+5EBE 5E69 - wheel speed sensors in general: Swapped wheel speed sensor on rear axle - by Gutpruefung been corrected
+5EBF 5E6A - PT-CAN: Embassy DREHMOMENT_ANF_DSC (ID 0x0B6) could not be sent (sent by DSC SG).
+5EC0 5E6B - PT-Can: Embassy STEERING WHEEL ANGLE (ID 0x0C4) could not be sent (sent by DSC SG).
+5EC1 5E6C - PT-CAN: Embassy SOLL_MOM_ANF (0xBB) could not be sent (sent by DSC SG).
+5EC2 5E6D - F-CAN: Embassy SYNC (ID 0x080) could not be sent (sent by DSC SG).
+5EC3 5E6E - outlet valve (AV) Rear Left: detected mass short.
+5EC4 5E6F - outlet valve (AV) Rear Left: Not assignable errors.
+5EC5 5E71 - inlet valve (EV) Back Right: detected mass short.
+5EC6 5E72 - PT-Can: Embassy GESCHWINDIGKEIT_RAD (ID 0x0CE) could not be sent (sent by DSC SG).
+5EC7 5E73 - inlet valve (EV) Back Right: Not assignable errors.
+5EC8 5E74 - PT-Can: Embassy STAT_DSC (ID 0x19E, status DSC) could not be sent (sent by DSC SG).
+5EC9 5E75 - PT-Can: Embassy SPEED (ID 0x1A0) could not be sent (sent by DSC SG).
+5ECA 5E76 - PT-Can: Embassy DISTANCE (ID 0x1A6) could not be sent (sent by DSC SG).
+5ECB 5E77 - PT-Can: Embassy STAT_RPA (ID 0x31D Tire Defect Indicator) could not be sent (sent by DSC SG).
+5ECC 5E78 - outlet valve (AV) Front Right: Not assignable errors.
+5ECD 5E7E - PT-CAN: Embassy RAD_TOLERANZ (ID 0x374, Radtoleranzabgleich) could not be sent (sent by DSC SG).
+5ECE 5E7A - PT-Can: Embassy BREMSDRUCK_RAD (ID 0x2B2) could not be sent (sent by DSC SG).
+5ECF 5E7B - PT-Can: Embassy RADMOM_BREMSE (0xE1) could not be sent (sent by DSC SG).
+5ED0 5E7F - outlet valve (AV) Back Right: detected mass short.
+5ED1 5E7D - outlet valve (AV) Back Right: Not assignable errors.
+5ED2 5E7E - PT-Can: Embassy RAD_TOLERANZ (ID 0x374Radtoleranzabgleich) could not be sent (sent by DSC SG).
+5ED3 5E7F - valve (UPS1): detected mass shorting.
+5ED4 5E80 - valve (UPS1): Not assignable errors.
+5ED5 5E81 - valve (USV2): detected mass shorting.
+5ED6 5E82 - valve (USV2): Not assignable errors.
+5ED7 5E83 - PT-Can: Embassy Netzwerkmanagement_DSC (ID 0x5A9) could not be sent (sent by DSC SG).
+5ED8 5E84 - PT-Can: Embassy BOS_MELDUNG_DSC (ID 0x5A9, brake lining wear) could not be sent (sent by DSC SG).
+5ED9 5E85 - CAN Error: message YAW_REQUEST (ID 0xC5) was not sent!
+5EDA 5E86 - Internal pressure sensor Mc1: error in the power supply (circuit 1).
+5EDB 5E87 - pressure sensor Ci1: error in the power supply (circuit 1).
+5EDC 5E88 - pressure sensor Ci2: error in the power supply (circuit 2).
+5EDD 5E89 - CAN Error: message YAW_REQUEST_2 (ID 0xCA) was not sent!
+5EDE 5E8A - F-CAN: Embassy REGELEINGRIFF_DSC_AFS (ID 0x11E) could not be sent (sent by DSC SG).
+5EDF 5E8B - F-CAN: Embassy GESCHWINDIGKEIT_RAD (ID 0x0CE) could not be sent (sent by DSC SG).
+5EE1 5E8C - PT-CAN: Embassy STATUS_ANHAENGER (ID 0x2E4) not received (DSC SG received). [Channel: AHM]
+5EE2 5E8D - Laengsbeschleunigungs sensor: long-term offset value outside of value range.
+5EE3 5E8E - lateral acceleration sensor: Measuring range exceeded.
+5EE4 5E8F - Laengsbeschleunigungs sensor: Error in Plausibilitaetsueberwachung.
+5EE5 5E90 - lateral acceleration sensor: long-term offset by proceeds limit.
+5EE6 5E91 - lateral acceleration sensor: value during standstill too large.
+5EE7 5E92 - lateral acceleration sensor: Plausibilitaetsfehler although Modellgueltigkeit given.
+5EE8 5E93 - lateral acceleration sensor: Plausibilitaetsfehler during signal monitoring (Modellgueltigkeit no longe
+5EE9 5E94 - inlet valve (EV) Front Right: valve voltage defective (drift error) - line connection or stage defectiv
+5EEA 5E95 - lateral acceleration sensor: Controller Release System (CRS) - suspected error signal gradient.
+5EEB 5E96 - lateral acceleration sensor: platform software (PSW) - suspected error.
+5EEC 5E97 - lateral acceleration sensor: Controller Release System (CRS) - suspected error in measuring range trans
+5EED 5E98 - lateral acceleration sensor: Internal transverse acceleration value outside the measuring range (DrsERR
+5EEE 5E99 - lateral acceleration sensor: internal self-test failed (DrsERRN04).
+5EEF 5E9A - angular rate sensor: sign error - Gutpruefung to defect has been corrected required.
+5EF0 5E9B - angular rate sensor: Intended Signalstoerung (Static Bite) is faulty.
+5EF1 5E9C - angular rate sensor: Plausibilitaetsfehler in relation to steering angle sensor.
+5EF2 5E9D - angular rate sensor: exceeded measurement range.
+5EF3 5E9E - angular rate sensor: sign error.
+5EF4 5E9F - angular rate sensor: offset by proceeds limit during standstill.
+5EF5 5EA0 - angular rate sensor: signal gradient DRS.
+5EF6 5EA1 - angular rate sensor: Intended Signalstoerung (Dynamic Bite) is faulty.
+5EF7 5EA2 - angular rate sensor: offset by proceeds limit during fast compensation.
+5EF8 5EA3 - rotation rate sensor: sensitivity (gain) by proceeds limit.
+5EF9 5EA4 - angular rate sensor: offset by proceeds limit during slow compensation.
+5EFA 5EA5 - angular rate sensor: Plausibilitaetsfehler although Modellgueltigkeit given.
+5EFB 5EA6 - angular rate sensor: Plausibilitaetsfehler during signal monitoring (Modellgueltigkeit no longer availa
+5EFC 5EA7 - angular rate sensor: redundancy errors.
+5EFD 5EA8 - angular rate sensor: Controller Release System (CRS) - suspected error in measuring range DRS.
+5EFE 5EA9 - rotation rate sensor: Controller Release System (CRS) - suspected error for intended Signalstoerung (St
+5EFF 5EAA - rotation rate sensor: Controller Release System (CRS) - suspected error for intended Signalstoerung (Dy
+5F00 5EAB - rotation rate sensor: Controller Release System (CRS) - suspected error for intended Sinalstoerung (Dyn
+5F01 5EAC - angular rate sensor: platform software (PSW) - suspected error DRS.
+5F02 5EAD - angular rate sensor: Drs ID does not match the requested ID.
+5F03 5EAE - angular rate sensor: check sum of the received DRS message wrong.
+5F04 5EAF - angular rate sensor: failure of the ERR or TERR bits. No additional information (ERRNO = 0).
+5F05 5EB0 - rotation rate sensor: Internal yaw rate value is outside the value range (DrsERRNO1).
+5F06 5EB1 - rotation rate sensor: Internal reference variable out of range (DrsERRNO3).
+5F07 5EB2 - angular rate sensor: Received message too early (DrsERRNO5).
+5F08 5EB3 - rotation rate sensor: Power supply too low (DrsERRNO6).
+5F09 5EB4 - rotation rate sensor: Power supply too high (DrsERRNO7).
+5F0D 5EB5 - angular rate sensor: Sensor at initialization (DrsERRNO8).
+5F0E 5EB6 - Laengsbeschleunigungs sensor: Value range exceeded.
+5F10 5EBA - steering angle sensor: Status error. Steering angle signal invalid or steering angle signal only relati
+5F11 5EBB - steering angle sensor: Signal fault - Gutpruefung required after been corrected defect.
+5F12 5EBC - steering angle sensor: sign error.
+5F13 5EBD - steering angle sensor: signal remains at constant value.
+5F14 5EBE - steering angle sensor: Measuring range LWS.
+5F15 5EBF - steering angle sensor: signal gradient LWS.
+5F16 5EC0 - steering angle sensor: long-term offset value exceeds the limit.
+5F17 5EC1 - steering angle sensor: Plausibilitaetsfehler with respect to angular rate sensor.
+5F18 5EC2 - wrong DSC Steuergeraet installed (2WD DSC in the 4WD vehicle)
+5F1A 5EC3 - Combination: OP_PUBU_TPCT signal invalid (embassy BEDIENUNG_TASTER_RDC, ID 0x319)
+5F1B 5EC4 - pressure sensor: Test pulse error.
+5F1C 5EC5 - steering angle sensor: CAN Botschaftszaehler reports errors.
+5F1E 5EC6 - steering angle sensor: Signal not OK.
+5F1F 5EC7 - steering angle sensor: serial number invalid.
+5F20 5EC8 - steering angle sensor: Signal STWA_TOP = invalid received.
+5F21 5EC9 - steering angle sensor: The stored in the DXC LWS serial number is wrong.
+5F22 5ECA - steering angle sensor: not synchronize reading the stored LWS serial number moeglich.Lenkwinkelsensor n
+5F23 5ECB - steering angle sensor: Signal STWA_TOP_COMP in F-CAN message LENKRADWINKEL_OBEN (ID C9h) invalid.
+5F25 5ECC - Hill Descent Control: MASK / CCC sends Operation_HDC = invalid. (PT-CAN, Bedienung_Fahrwerk ID 398H, si
+5F26 5ECD - Hill Descent Control: MASK / CCC sends signal = invalid. (PT-CAN, Bedienung_Sonderfunktion ID 228h, sig
+5F27 5ECE - Hill Descent Control: SZL sends Signal_Checksumme or Signal_Alive = invalid. (Bedienung_Tempomat ID 194
+5F28 5ECF - Hill Descent Control: SZL sends Signal_OpPUshButtonAcc = invalid. (Bedienung_Tempomat ID 194h, signal O
+5F29 5ED0 - Hill Descent Control: SZL sends Signal_OpGapcAcc = invalid. (Bedienung_Tempomat ID 194h, signal OpGapcA
+5F2A 5ED1 - Hill Descent Control: SZL sends Signal_OpModChoCcca = invalid. (Bedienung_Tempomat ID 194h, signal OpMo
+5F2B 5ED2 - brake disc wiper: RLS sends invalid signals Embassy REGENSENSOR_WISCHERGESCHWINDIGKEIT (PT-CAN, ID 0x22
+5F2C 5ED3 - brake disc wiper: SZL sends signal OP_WISW = invalid (F-CAN, ID 0x2a6, signal OP_WISW)
+5F2D 5ED4 - Implausible DSC control: implausibility with yaw rate control (FZR-controlling).
+5F2E 5ED5 - Implausible DSC control: emergency brake triggered (Because implausible control: locking the wheels is 
+5F2F 5ED6 - Info entry: long-term balance: lumbar, DRS and ay-sensor long-term comparisons disabled.
+5F30 5ED7 - Rueckwaertsgangschalter: Monitoring reports: permantent switch Backward
+5F31 5ED8 - Rueckwaertsgangschalter: Monitoring reports: switch permantent Fwd
+5F32 5ED9 - PT-CAN: Signal STATUS_GEAR_BACKWARDS in Embassy STATUS_GANG_RUECKWAERTS (ID 3B0h) invalid (used for hil
+5F33 5EDA - variant coding: encoding value in EEPROM not allowed.
+5F34 5EDB - variant coding: encoding value outside value range.
+5F35 5EDC - variant coding: encoding value not released in this project. sent by CAS variant is not accepted
+5F36 5EDD - Internal pressure sensor c1: Error Power On Self Test.
+5F37 5EDE - Internal pressure sensor c1: line fault channel first
+5F39 5EDF - Internal pressure sensor c1: line fault channel. 2
+5F3A 5EE1 - Internal pressure sensor c1: Plausibilitaetsfehler.
+5F3B 5EE2 - pressure sensor: plausibility Drucksensor_Signalleitungen. (DS-Type 5 + DSLine DSLine2 = 5V).
+5F3C 5EE3 - pressure sensor Ci1: Error power-on self-test.
+5F3D 5EE4 - pressure sensor: Error in power supply.
+5F3E 5EE5 - pressure sensor: line fault.
+5F3F 5EE6 - pressure sensor: line fault. Signal inverted.
+5F41 5EE7 - pressure sensor: Error Power Up Self Test (POS).
+5F44 5EE8 - pressure sensor Ci1: Channel 1 cable fault.
+5F45 5EE9 - pressure sensor Ci1: Channel 2 line fault.
+5F46 5EEA - pressure sensor Ci1: Plausibilitaetsfehler.
+5F47 5EEB - pressure sensor Ci2: Error power-on self-test.
+5F48 5EEC - pressure sensor Ci2: Channel 1 cable fault.
+5F49 5EED - Pressure Sensor: DS-offset invalid.
+5F4A 5EEE - Bremslichschalter: plausibility 1: plausibility pressure sensor against BLS (lower brake pressure regio
+5F4B 5EEF - Bremslichschalter: plausibility 2: plausibility pressure sensor against BLS (average brake pressure are
+5F4D 5EF0 - Bremslichschalter: plausibility 3: plausibility pressure sensor against BLS (high brake pressure area).
+5F4E 5EF1 - pressure sensor Ci2: Channel 2 line fault.
+5F4F 5EF2 - Drucksensor_ACC_vorne: offset error.
+5F50 5EF3 - Drucksensor_ACC_hinten: offset error.
+5F51 5EF4 - Drucksensor_ACC_vorne: Plausibility error.
+5F52 5EF5 - Drucksensor_ACC_hinten: Plausibility error.
+5F53 5EF6 - Drucksensor_ACC_vorne: line fault (DS2Add1).
+5F54 5EF7 - Drucksensor_ACC_hinten: Power failure.
+5F55 5EF8 - Drucksensor_ACC_vorne: Power failure.
+5F56 5EF9 - DSC Software: ECU internally: timeout in software startup phase.
+5F57 5EFA - DSC Software: ECU-internal: Asynchronous processing cycle (task) -Counter in software.
+5F58 5EFB - variant coding: Variant switch could not be read from EEPROM.
+5F59 5EFC - variant coding: No vehicle type receive data.
+5F5C 5EFD - Info entry: variant coding: New variant encoding value set.
+5F5D 5EFE - wheel speed sensor Front left: wheel VL max. Period of implausible sensor value (InplRad) exceeded.
+5F5E 5EFF - wheel speed sensor Rear Left: HL wheel max. Period of implausible sensor value (InplRad) exceeded.
+5F5F 5F00 - wheel speed sensors Back Right: Wheel HR max. Period of implausible sensor value (InplRad) exceeded.
+5F60 5F01 - wheel speed sensor Front Right: wheel VR max. Period of implausible sensor value (InplRad) exceeded.
+5F61 5F02 - wheel speed sensors in general: max. exceeded number of implausible sensor values ??(InplRad).
+5F62 5F03 - DSC ECU: ECU internally: error in reading the EEPROM values: EEPROM cell defective.
+5F63 5F04 - DSC-ECU: ECU-internal: reading the EEPROM values ??takes too long.
+5F64 5F05 - DSC-ECU: ECU-internal: test pin line interruption recognized by Valve drift check for U467.
+5F65 5F06 - DSC ECU: ECU internally: Incorrect access valve driving output.
+5F66 5F07 - DSC-ACC interface: Timeout messages for upon receipt of the CAN ACC.
+5F67 5F08 - DSC-Acc interface (ECD): ACC ACC sends not alive (PT-CAN, ID 0xAD, signal ALIV_DCRN_BRP_ACC).
+5F68 5F09 - DSC-Acc interface (ECD): ACC sends Gueltigkeitscheck the set value failed (PT-CAN, ID 0xAD, signal ST_D
+5F69 5F0D - steering angle sensor: Segment-finding algorithm was wrong segment.
+5F6A 5F0E - steering angle sensor: SFA took no segment and Fahrzeuggeschw. > 25 km / h - temporary error.
+5F6B 5F10 - Lining Wear: Front Sensor check failed. - staked BBV Fuehler?
+5F6C 5F11 - Lining Wear: Rear Axle Sensor check failed. - staked BBV Fuehler?
+5F6D 5F12 - Lining Wear: wear limit Front achieved.
+5F6E 5F13 - Lining Wear: achieved rear axle wear limit.
+5F6F 5F14 - Lining Wear: Plausibilitaetsfehler. Wear of the BBV Vorderachsefuehlers does not match the calculated w
+5F70 5F15 - Lining Wear: Plausibilitaetsfehler. Wear of the BBV Hinterachsefuehlers does not match the calculated w
+5F71 5F16 - DSC-ECU: ECU-internal: wheel speed of the main processor and coprocessor do not match.
+5F72 5F17 - DSC-ECU: ECU Internal: high-end timer (HET) - error.
+5F73 5F18 - variant encoding: EEPROM configuration FZR: Trailers-rolling-Logik_Wert in EEPROM invalid.
+5F74 5F1A - Info entry: driving power reduction active by DSC command.
+5F75 5F1B - Info entry: driving power reduction off by DSC command.
+5F76 5F1C - Info entry: Active braking intervention at overheated brake discs.
+5F77 5F1E - Info entry: Variant Coding: Trailers stabilizing logic disabled by EEPROM.
+5F78 5F1F - ARS ECU: ARS reports status invalid (Message ID 0x1AC, signal ST_ARS).
+5F79 5F20 - DSC Software: ECU-internal: Software requests complete shutdown of the system.
+5F7A 5F21 - DSC Software: ECU-internal: software only requests EBV function.
+5F7B 5F22 - DSC Software: ECU-internal: software only requests ABS function.
+5F7C 5F23 - variant encoding: EEPROM configuration ACB Hba Value in EEPROM not valid.
+5F7D 5F25 - ARS-ECU: Timeout during reception of CAN messages (temporary curable error).
+5F7E 5F26 - ARS ECU: ARS alive error (message ID 0x1AC, signal ALIV_COU_ARS).
+5F7F 5F27 - pressure sensor Ci2: Plausibilitaetsfehler.
+5F80 5F28 - pressure sensor: line fault of the temperature signal. - Short circuit to + 12V, mass?
+5F81 5F29 - Pressure Sensor: temperature signal error. Parity failure, transmission error (Ds type DS5).
+5F82 5F2A - Pressure sensor: temperature signal out of range (DS-type DS5).
+5F83 5F2B - PT-Can: Embassy ANZEIGE_HDC (ID 0x32D) could not be sent (DSC SG sent)
+5F84 5F2C - variant encoding: EEPROM content is not valid.
+5F85 5F2D - DSC-Acc interface (ECD): ACC sends checksum of the received message ACC false (PT-CAN, ID 0xAD, signal 
+5F86 5F2E - EGS error: EGS sends EGS_not_alive or checksum is invalid (PT-CAN, ID 0xBA, signal ALIV_GRB, CHKSM_GRB)
+60AC 5F2F - EGS error: EGS sends Getriebe_Status = invalid or shifter = invalid or Getriebe_negativelift = invalid 
+60AD 5F30 - DME fault: DME sends engine speed = invalid.
+60AE 5F31 - DME fault: DME sends Mittleres_Effektivdrehmoment = invalid.
+60AF 5F32 - DME fault: DME sends Unbearbeitetes_Gaspedal = invalid.
+60B0 5F33 - DME fault: FEEDBACK from angefordetem DME control intervention (ASR, MSR) is zero.
+6D95 5F34 - DME fault: checksum or a timeout error of the message TORQUE_1.
+6D97 5F35 - DME fault: checksum or a timeout error of the message TORQUE_2.
+6DC0 5F36 - DME fault: checksum or a timeout error of the message TORQUE_3.
+6DC1 5F37 - Bremslichschalter: DME reports invalid status of the signal BRAKE SWITCH.
+6DC2 5F39 - Transfer ECU: VG-Fault - clutch position unknown
+6DC3 5F3A - Transfer ECU: VG-Fault - clutch is in the open position - rear-wheel drive!
+6DC4 5F3B - Info entry: Distribution transmission ECU: ECU VG reports losses in the positioning accuracy. Uncomfort
+6DC5 5F3C - set torque specification unsatisfactory to
+6DC6 5F3D - distributor transmission ECU: VG coupling passes no drive torque to VA. Target specification is not exe
+6DC7 5F3E - Transfer ECU Embassy ST_WEAR_DISK (ID 0x376h): Signal_Lamelle sends error code
+6DC8 5F3F - Transfer ECU Embassy ST_WEAR_DISK (ID 0x376h): Signal_Kette sends error code
+6DC9 5F41 - Info entry: Distribution transmission ECU: Notregelung the Verteiergetriebkupplung active. VG will take
+6DCA 5F44 - Clutch: never pressured clutch switch
+6DCB 5F45 - Bremsfluessigkeitniveau too low.
+6DCF 5F46 - Coupling: coupling switching permanently pressed
+6DD0 5F47 - Combination: Combination Alive error.
+6DD1 5F48 - Combined Combined sends time or temperature = invalid (PT-CAN, ID 0x310, signal TEMP_EX, T_SEC_COU_REL)
+6DD2 5F49 - Combined Combined sends Mileage = invalid (PT-CAN, ID 0x330, signal MILE_KM)
+6DD3 5F4A - Combination: Combination sends Bremsbelagverschleiss_vorne_oder_hinten = invalid
+6DD4 5F4B - Combined Combined sends Status_Handbremslichtschalter = invalid (PT-CAN, ID 0x1B4, signal ST_IDLI_HABR)
+6DD5 5F4D - variant encoding: ASWVARCON read not possible.
+6DD6 5F4E - Hill Descent Control: MASK / CCC sends Signal_Taster_HDC = invalid. (PT-CAN, Bedienung_Taster_HDC ID 31
+6DD7 5F4F - valve (USV2): valve voltage defective (drift error) - line connection or stage defective?
+6DD8 5F50 - Valves in general: overtemperature fault.
+6DD9 5F51 - Hydraulic Brake Assist: EEPROM entry invalid (HPS, HVV)
+6DF1 5F52 - CCC / MASK error: CCC reports Bedienung_Reifendruckkontrolle invalid
+6DF2 5F53 - Hill Descent Control: HDC EEPROM invalid entry
+6DF3 5F54 - CAS: chassis invalid NR
+6DF4 5F55 - CAS: Engine type invalid
+6DF5 5F56 - CAS: CAS sends signal KL_15 invalid or signal KL_R invalid or implausibility between signal KL_15 and W
+6DF6 5F57 - CAN: CAN General Fault Time-Out all CAS messages (ID 0x130h), (ID 0x380h), (ID 0x388h)
+6DF7 5F58 - rotation rate sensor: Controller Release System (CRS) - suspected error for intended Signalstoerung (Dy
+6DF8 5F59 - angular rate sensor: Controller Release System (CRS) - suspected error in signal gradient.
+6DFF 5F5C - CAN message / combination: Trailers stabilizing logic due to missing CAN message INSTR3 (ID 0x615) disa
+6E0D 5F5D - electron. Brake prefill: EEPROM entry of EVB function invalid
+6E0F 5F5E - brake disc wiper: EEPROM invalid entry
+6E11 5F5F - Mountain-start assist: EEPROM invalid entry
+6E12 5F60 - Variant coding value does not match the vehicle.
+6E13 5F61 - AFS: AFS reports status invalid (Message ID 0x1FC, signal ST_FN_AFS)
+6E14 5F62 - AFS: AFS signal exchange DSC invalid
+6E15 5F63 - steering angle sensor: LWS not balanced (LWS type: Lws4, RWDT_STEA_WHL).
+6E16 5F64 - Querbeschleunigungssensor2: Internal value is outside the measuring range (Drs2ERRN02).
+6E17 5F65 - Querbeschleunigungssensor2: Internal self-test failed (Drs2ERRN04).
+6E18 5F66 - Drehratensensor2: DRS2 ID does not match the requested ID.
+6E19 5F67 - Drehratensensor2: check sum of the received DRS messages incorrectly.
+6E1B 5F68 - Drehratensensor2: error ERR or TERR bits. No additional information (ERRNO = 0).
+6E1C 5F69 - Drehratensensor2: Internal yaw rate value is outside the value range (DrsERRNO1).
+6E1D 5F6A - Drehratensensor2: Internal reference variable out of range (DrsERRNO3).
+6E1E 5F6B - Drehratensensor2: Received message too early (DrsERRNO5).
+6E1F 5F6C - Drehratensensor2: Power supply too low (DrsERRNO6).
+6E20 5F6D - Drehratensensor2: Power supply too high (DrsERRNO7).
+6E21 5F6E - Drehratensensor2: sensor initialization (DrsERRNO8).
+6E22 5F6F - DME error: DME sends Drehmoment_aktueller_Wert = invalid (PT-CAN, ID 0xA8, signal TORQ_AVL).
+6E23 5F70 - DME fault: DME sends status Clutch switch = invalid (PT-CAN, ID 0xA8, signal ST_SW_CLT).
+6E24 5F71 - DME error: DME sends Drehmoment_aktuelles_Minimum = invalid (PT-CAN, ID 0xA9, signal TORQ_AVL_MIN).
+6E25 5F72 - DME error: DME sends Drehmoment_aktuelles_Maximum = invalid (PT-CAN, ID 0xA9, signal TORQ_AVL_MAX).
+6E26 5F73 - DME error: DME transmits torque value = invalid (PT-CAN, ID 0xA9, signal TORQ_AVL_SPAR_POS).
+6E30 5F74 - DME error: DME sends accelerator angle = invalid (PT-CAN, ID 0xAA signal ANG_ACPD).
+6E31 5F75 - DME error: DME sends Drehmoment_Fahrer_Wahl = invalid (PT-CAN, ID 0xAA signal TORQ_DVCH).
+6E32 5F76 - DME error: DME sends speed value = invalid (PT-CAN ID 0x0AA, signal RPM_ENG).
+6E33 5F77 - DME error: DME transmits torque value = invalid (PT-CAN, ID 0xA8, signal ST_RCPT_ENG_DSC).
+6E49 5F78 - DME error: DME engine sends status = invalid (PT-CAN, ID 0xA8, signal ST_RCPT_ENG_DSC).
+6E4A 5F79 - Anhaengermodul: Trailers signal invalid
+6E52 5F7A - angular rate sensor DRS error DRS_1 assigned to.
+6E53 5F7B - angular rate sensor DRS error associated with the DRS_2.
+6E54 5F7C - DSC ECU: ECU internally: VAFS processor: VAFS-SP interface transmission error of the controller VAFS
+6E58 5F7D - DSC ECU: ECU internally: VAFS processor: Wrong memory access to the controller VAFS
+6E59 5F7E - DSC ECU: ECU internally: VAFS processor: ADC calibration of the controller VAFS
+6E60 5F7F - DSC ECU: ECU internally: VAFS processor: ADC conversion start failure of the controller VAFS
+6E78 5F80 - DSC ECU: ECU internally: VAFS processor: ADC transmission error of the controller VAFS
+6E79 5F81 - DSC ECU: ECU internally: VAFS processor: Softwareuebertragungsfehler (ASW-PSW)
+6E7B 5F82 - DSC ECU: ECU internally: VAFS processor: Allg. HSW error of VAFS controller
+6E80 5F83 - DSC ECU: ECU internally: VAFS processor: CAN hardware failure of the controller VAFS
+6E81 5F84 - DSC ECU: ECU internally: VAFS processor: CAN Embassy timeout VAFS controller
+6E82 5F85 - DSC ECU: ECU internally: VAFS processor: CAN signal error of the controller VAFS
+6E84 5F86 - DSC ECU: ECU internally: VAFS processor: Allg. VAFS error of VAFS controller
+6E92 60AC - Run Flat Indicator: RPA coding implausible
+6E9B 60AD - Run Flat Indicator: RPA Standartisierungsdaten implausible
+6E9E 60AE - Run Flat Indicator: RPA-FASTA data implausible
+6E9F 60AF - Run Flat Indicator: RPA inactive due to excessive air spring height difference at the front axle
+6EA0 60B0 - Run Flat Indicator: RPA inactive due to excessive air spring height difference at the rear axle
+6EA1 6D95 - DSC-ECU: ECU-internal: analog to digital converter: Self-test error
+6EA2 6D97 - DSC-ECU: ECU-internal: System IC timing faulty
+6EA3 6DC0 - rotation rate sensor: offset-calibration is not possible, as outside Laengsbeschleungingswert value ran
+6EA6 6DC1 - angular rate sensor: Error during EEPROM access occurred (DRS-type MM3X).
+6EA7 6DC2 - angular rate sensor: too many invalid Laengsbeschleunigungswerte during Laengsbeschleunigungs calibrati
+6EA8 6DC3 - angular rate sensor: New DRS sensor detected. Stored serial number does not match received Ser. Readjus
+6EB3 6DC4 - variant encoding: Variant code invalid.
+6EC2 6DC5 - variant encoding: SSL Codierbyte not exist, by lead DXC coding.
+6EC3 6DC6 - steering angle sensor: SSL coding timeout
+6EC4 6DC7 - steering angle sensor: not coded SSL
+6EC5 6DC8 - steering angle sensor: signal ALIV_COU_STWA_TOP in F-CAN message LENKRADWINKEL_OBEN2 (0xC9 ID) received
+6EC6 6DC9 - Info entry: Distribution transmission ECU: End-of-line test runs - Expected end after 30 seconds
+6ECC 6DCA - Transfer ECU: End-of-line test failed. VG-clutch not ready!
+6ED7 6DCB - electron. Brake prefill: Signal ST_CLCTR_V in PT-CAN message TORQUE_3 (ID 0xAA) invalid
+6ED9 6DCF - CAN message / air spring: Signal HGLV_RH_AISP invalid in CAN message HOEHENSTAND_LUFTFEDER.
+6EDA 6DD0 - CAN message / air spring: Signal ALIV_AISP invalid in CAN message HOEHENSTAND_LUFTFEDER.
+6EDC 6DD1 - ECU: invalid Durchfuehrungsgeschwindigkeit from High End Timer (HET eg caused by mismatched prescaled f
+6EE0 6DD2 - ECU: of invalid duty cycle from High End Timer (HET HetPin 14 was tested with an operating test.
+6EE2 6DD3 - wheel speed sensor front left: Error comparison between speed Wheel speed front left (MonCTM) and the s
+6EE3 6DD4 - wheel speed sensor rear left: Error comparison between speed wheel speed sensor rear left (MonCTM) and 
+6EE4 6DD5 - Wheel speed rear right: Error comparison between speed Wheel speed rear right (MonCTM) and the second p
+6EE6 6DD6 - wheel speed sensor front right: Error comparison between speed Wheel speed front right (MonCTM) and the
+6EE7 6DD7 - Transmission: signal ST_RSTA in CAN Bostchaft TRANSMISSION DATA invalid.
+6F4B 6DD8 - Combined error: Signal FRC_INTM_WAY_BOS_RSTG_2_F in CAN message BOS_RUECKSTELLUNG invalid.
+6F51 6DD9 - Combined error: Signal FRC_INTM_WAY_BOS_RSTG_2_R in CAN message BOS_RUECKSTELLUNG invalid.
+6F52 6DF1 - variants encoding EEPROM configuration vch invalid
+6F56 6DF2 - Transmission error: Signal ST_MOD_GRB in CAN message transmission data implausible
+6F57 6DF3 - ECU internal: VAFS (Value Added Function Server) versions incompatible
+6F63 6DF4 - ECU internal: VAFS (Value Added Function Server) Transfer Timeout
+6F65 6DF5 - ECU internal: VAFS (Value Added Function Server) Data Checksum Error
+6F70 6DF6 - ECU internal: VAFS (Value Added Function Server) general Spi error
+6F71 6DF7 - PT-Can: Embassy BESCHL_DATEN (ID 0x2B3) could not be sent (DSC SG sent)
+6F72 6DF8 - LDM error: Freigabeueberwachung, LDM braking request without approval
+6F73 6DFF- DSC ECU: ECU internally: RAM-Buffer for invalid parameters
+6F74 6E0D - Internal pressure sensor Mc1: temperature from the pressure sensor to the master cylinder 1 outside the
+6F75 6E0F - DCC: Error in the interface to the instrument cluster
+6F82 6E11 - DCC: acceleration during control too big
+6F8F 6E12 - DCC: Delay during regulation too big
+94B0 6E13 - DCC: currently not allowed braking request
+94B1 6E14 - DCC: currently not allowed acceleration request
+94B2 6E15 - DCC: Controller did not respond to a shutdown condition
+94B3 6E16 - DCC: Parameter error
+94B4 6E17 - DCC: plausibility check failed (Phz against BLS during DCC acceleration)
+94B5 6E18 - DCC: plausibility check failed (accelerator pedal angle during DCC braking)
+94B6 6E19 - DCC: not await release
+94B7 6E1B - PT-CAN: Embassy ANF_RADMOM_PT (ID 0xBF) could not be sent (sent by DSC SG).
+94B8 6E1C - PT-CAN: Embassy ANZEIGE_ACC_DCC (ID 0x193) could not be sent (sent by DSC SG).
+94B9 6E1D - DME fault: alive counter of DME received message RADMOM_PT_1 (PT-CAN, ID 0xB4) wrong.
+94BA 6E1E - DME fault: check sum of the received DME Embassy RADMOM_PT_1 (PT-CAN, ID 0xB4) wrong.
+94BB 6E1F - DME fault: alive counter of DME received message RADMOM_PT_2 (PT-CAN, ID 0xAC) wrong.
+94BC 6E20 - DME fault: check sum of the received DME Embassy RADMOM_PT_2 (PT-CAN, ID 0xAC) wrong.
+94BD 6E21 - DME fault: DME sends ST_INTF_PT = invalid (PT-CAN, RADMOM_PT_1, ID 0xB4).
+94BE 6E22 - DME fault: DME sends ST_PENG = invalid (PT-CAN, RADMOM_PT_1, ID 0xB4).
+94BF 6E23 - DME fault: DME sends WMOM_PT_AVL = invalid (PT-CAN, RADMOM_PT_1, ID 0xB4).
+94C0 6E24 - DME fault: DME sends ANG_ACPED_REAL = invalid (PT-CAN, RADMOM_PT_1, ID 0xB4).
+94C1 6E25 - DME fault: DME sends WMOM_PT_MAX = invalid (PT-CAN, RADMOM_PT_2, ID 0xAC).
+94C2 6E26 - DME fault: DME sends WMOM_PT_MIN_LOW = invalid (PT-CAN, RADMOM_PT_2, ID0xAC).
+94C3 6E30 - Internal pressure sensor c1: Plauisibilitaet a pressure sensor against BLS wrong.
+94C4 6E31 - Internal pressure sensor c1: Plauisibilitaet of three pressure sensors against BLS wrong.
+94C5 6E32 - Internal pressure sensor c1: offset error.
+94C6 6E33 - Internal pressure sensor c1: Test pulse error.
+94C7 6E49 - RDC - Signal StatusBreakDownTyre invalid
+94C8 6E4A - valve relay: VR not out, while watchdog suppressed (FSA)
+94C9 6E52 - DCC: Level 2 shutdown (no reaction to Level 1 shutdown)
+94E0 6E53 - F-Can: invalid signals Embassy BEDIENUNG_TEMPOMAT (0x194)
+9500 6E54 - variant encoding: causes of invalid version value timeout the parameter exchange
+9501 6E58 - angular rate sensor: info block is not received in full. (DRS type MM 3.x)
+9510 6E59 - LDM error: Fahrpedalueberwachung, LDM braking request opposite accelerator implausible
+9511 6E60 - CAN Error: message LDM_Anforderung_Radmoment_Bremse signal WmomEcbaEnb invalid
+9512 6E78 - SW reset during VROFF or Eloff -Klemmenwechsel.
+9518 8E79 - DSC-ECU: FSA -Voltage too low to valve relay test embalm
+9519 6E7B - DSC-ECU: ADC self test failure in VAFS controller
+951A 6E80 - brake overheated during ECBA- control
+9520 6E81 - brake pad sensor Front: line fault
+C987 6E82 - brake pad sensor Rear: line fault
+C994 6E84 - DCC: Error reading DCC EEPROM (EEPROM error)
+C995 6E92 - coding error: However Embassy D5 received ECU encoded on DCC
+C996 6E9B - variant coding error
+C997 6E9E - EMF: CRC error SafgRqWmomEmf (RQ_WMOM_EMF QU_RQ_WMOM_EMF)
+C998 6E9F - EMF: RQ_WMOM_EMF QU_RQ_WMOM_EMF permanently inconsistent
+C99A 6EA0 - EMF: RQ_WMOM_EMF QU_RQ_WMOM_EMFtemporaer flawed
+C99B 6EA1 - PT-CAN: Embassy VEH_MOD (0x315) signal ADJU_MOD_VEH invalid
+C99C 6EA2 - EEPROM: configuration SW_Sperre in EEPROM invalid
+D347 6EA3 - EMF: Signal ST_ACT_EMF invalid
+D34B 6EA6 - PT-CAN: Embassy MSA (ID 0x308) signal ST_MSA_FN invalid
+D34C 6EA7 - PT-CAN: Embassy MSA (ID 0x308) signal ANO_ENG_STA_STOP_MSA invalid
+D34D 6EA8 - PT-CAN: Embassy MSA (ID 0x308) signal RQ_ENG_STA_MSA invalid
+D354 6EB3 - DME error: DME sends Status_Motor_Laeuft = invalid (PT-CAN, ID 0x1D0, signal ST_ENG_RUN)
+D355 6EC2 - EEPROM configuration REF is invalid, that is supported by Ax-signal
+D356 6EC3 - steering angle sensor: signal invalid, Status Error
+D357 6EC4 - steering angle sensor: steering angle signal only relative. Center position unknown. Learning Quadrant 
+D358 6EC5 - variant coding faulty vehicle variant 0x00 invalid
+D359 6EC6 - variant coding error VIN unreadable
+D35A 6ECC - variant coding variant Monitoring disabled by EEPROM entry
+D35C 6ED7 - DME error: DME sends Status_MSA_Motorstop = invalid (PT-CAN, ID 0x308, signal ST_MSA_ENGSTP)
+D35D 6ED9 - PT-CAN: Embassy MSA (ID 0x308) signal ST_MSA_2 invalid
+D35E 6EDA - undervoltage reset despite external Spannungsstuetzung: defective DCDC converter
+D35F 6EDC - EEPROM: configuration Ueberwachung_DCDC converter in EEPROM invalid
+D360 6EE0 - Rueckfoerderpumpe-monitoring with expanded ties
+D361 6EE2 - PT-CAN: Embassy STATUS_ELUP (ID 0x8D) not received or wrong Botschaftslaenge (DLC). [Channel: EDME]
+D362 6EE3 - PT-CAN: Embassy STATUS_ELUP (ID 0x8D) wrong checksum or Alive-Counter error [Sender: Edme]
+D363 6EE4 - Edme sends signal LOWP_ELUP invalid (PT-Can, Embassy STATUS_ELUP, ID 0xD8)
+D364 6EE6 - ELUP reports to slight negative pressure in the brake booster, the brake booster limited
+D365 6EE7 - ELUP reports to slight negative pressure in the brake booster, failed brake booster
+D366 6F4B - LDM error: error Alive
+D367 6F51 - PT-Can: Embassy HOEHENSTAND_LUFTFEDER (ID 0x212) not received or wrong Botschaftslaenge
+D368 6F52 - CAN Error: message LENKRADWINKEL_OBEN_2 (0xC9h) is missing or incorrect Botschaftslaenge (DLC).
+D369 6F56 - PT-CAN: RADMOM_PT_1 message (ID (0xB4) not received [Channel: DME]
+D36A 6F57 - PT-CAN: RADMOM_PT_2 message (ID (0xAC) not received [Channel: DME]
+D36B 6F63 - DRC: not received wrong or DLC Embassy Embassy STAT_RDC
+D36C 6F65 - PT-CAN: Embassy STAT_KOMBI (ID 0x1B4) wrong checksum or Alive-Counter Error
+D36D 6F70 - EMF: Embassy ST_RQ_EMF (0x1FD) not received wrong or DLC message
+D36E 6F71 - EMF: Embassy ST_RQ_EMF (0x1F1) wrong checksum or Alive-Counter Error
+D36F 6F72 - JBBF Embassy VEH_MOD (0x315) does not receive wrong or DLC message
+D370 6F73 - JBBF Embassy VEH_MOD (0x315) wrong checksum or Alive-Counter Error
+D371 6F74 - PT-CAN: Embassy MSA (ID 0x308) Timeout
+D372 6F75 - PT-CAN: Embassy MSA (ID 0x308) wrong checksum or Alive-Counter Error
+D373 6F82 - PT-CAN: Embassy MOTOR DATA (ID 0x1D0) not received or wrong Botschaftslaenge (DLC). [Channel: DME]
+D374 6F8F - PT-CAN: Embassy BEDIENUNG_TASTER_HDC (ID 0x31A) not received or wrong Botschaftslaenge (DLC). [Channel:
+D375 94B0 - SSL: Error entry for SSL: LWS error: Synchronization with sub impossible
+D376 94b1 - SSL: Error entry for SSL: LWS error: Connection test failed to PDA
+D377 94b2 - SSL: Error entry for SSL: LWS Error: ambient brightness too high
+D378 94B3 - SSL: Error entry for SSL: LWS error: No reference track found
+D379 94B4 - SSL: Error entry for SSL: LWS error: sensor fault reference track pitch outside the tolerance band
+D37A 94B5 - SSL: Error entry for SSL: LWS error: Illegal Code
+D37B 94B6 - SSL: Error entry for SSL: LWS error: angle jump too big
+D37C 94B7 - SSL: Error entry for SSL: LWS error: Measuring range exceeded (Overflow round)
+D37D 94B8 - SSL: Error entry for SSL: LWS error: Angle verification by Main and Sub flawed
+D37E 94B9 - SSL: Error entry for SSL: LWS error: LWS not compared: EEPROM defective
+D37F 94BA - DSC-SSL: Error entry for SSL: Exposure Time = 0
+D380 94BB - DSC-SSL: Error entry for SSL: when launched by comparators
+D381 94BC - DSC-SSL: Error entry for SSL: CRC errors in Codierdatenblock
+D382 94BD - DSC-SSL: Error entry for SSL: CRC error in RAM Save area
+D383 94BE - DSC-SSL: Error entry for SSL: Digital Angle out prediction
+FFFF 94BF - DSC-SSL: Error entry for SSL: StartUp process communication timeout

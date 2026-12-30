@@ -1,0 +1,62 @@
+9312 Energiesparmode aktiv
+9313 TEMPERATURFUEHLER_LCD
+9315 GWSZ_FEHLER_CAS_ODER_KOMBI
+9316 GWSZ_FEHLER_EEPROM
+9317 EEPROM: Fehler Codierdaten BMW
+9319 Fehler Signal Tank Rohdaten_Fuellstand_Links
+931A Fehler Signal Tank Rohdaten_Fuellstand_Rechts
+931B AUSSENTEMPERATURSENSOR
+931C Kurzschluss Display-Heizung
+931D BORDNETZSPANNUNG, UEBERSPANNUNG ODER UNTERSPANNUNG
+931E EEPROM: Fehler Codierdaten Lieferant
+A3A8 CAN_NO ID
+A3A9 CAN_ID_1EE_ERROR_Ausfall_Botschaft_LSS
+A3AA CAN_ID_1D2_ERROR_Botschaft_Getriebedaten
+A3AB CAN_ID_193_ERROR_Ausfall_Botschaft_Anzeige_ACC_DCC
+A3AC CAN_ID_1A6_ERROR_Ausfall_Botschaft_Wegstrecke
+A3AD CAN_ID_1D0_ERROR_Ausfall_Botschaft_Motordaten
+A3AE CAN_ID_0AA_ERROR_Ausfall_Botschaft_Drehzahl_Leerlauf
+A3AF CAN_ID_200_ERROR_Ausfall_Botschaft_Regelgeschw_Stufentempomat
+A3B1 CAN_ID_1F6_ERROR_Ausfall_Botschaft_Blinken
+A3B2 CAN_ID_130_ERROR_Ausfall_Botschaft_Klemmenstatus
+A3B3 CAN_ID_0BE_ERROR_Ausfall_Botschaft_ARS_Alive_Zaehler_oder_SFY
+A3B4 CAN_ID_21A_ERROR_Ausfall_Botschaft_Lampenzustand
+A3B6 CAN_ID_5C0_ERROR_Ausfall_Botschaft_CAS_Antwort_RDA_DATEN_fehlen
+A3B9 CAN_ID_19E_ERROR_Ausfall_Botschaft_Status_DSC
+A3BB CAN_ID_2FC_ERROR_Ausfall_Botschaft_ZV_Klappenzustand
+A3BC NO_ANSWER_TO_REQUEST (580h+60h)
+A3BD CAN_ID_0C0_ERROR_Ausfall_Botschaft_Alive_Zentrales_Gateway
+A3BE CAS_AUSFALL_NETZWERKMANAGMENT
+A3C0 AHM_AUSFALL_NETZWERKMANAGMENT
+A3C1 FRMFA_AUSFALL_NETZWERKMANAGMENT
+A3C3 RDC_AUSFALL_NETZWERKMANAGMENT
+A3C7 Luftfeder_AUSFALL_NETZWERKMANAGMENT
+A548 ID_Ausfall 1FCh AFS
+A549 ID_Ausfall 315h Fahrzeugmodus
+A54A Checksummenfehler Antwort CAS auf CAN-Anfrage ID 394h
+A54B ID_Ausfall oder Alive EPS
+A54C ID_Ausfall Rohdaten Fuellstand Tank
+A54D ID_Ausfall oder Alive EKP
+A54E ID_Ausfall oder Alive Sitzlehnenverriegelung Fahrer
+A54F ID_Ausfall oder Alive Sitzlehnenverriegelung Beifahrer
+A550 ID_Ausfall 1A0h Geschwindigkeit
+A551 ID_Ausfall 0x34F Kontakt Handbremse
+A553 CBS-EEPROM-Lesefehler
+A554 Alive Telefon
+A555 Sitzbelegung Gurtkontakte
+A556 Ausfall HDC-Anzeige
+A557 Debuginfo Kombi
+A559 KL30g_f Abschaltung
+E104 CAN LOW ERROR
+E105 CAN HIGH ERROR
+E106 GROUND SHIFT ERROR
+E107 CAN BUS OFF
+E13C CAN Fehlerwert_erhalten
+E13D CAN unplausibles_Signal
+E13E CAN Telegramm_Timeout
+E13F CAN Fehler_Empfang_NM-Botschaft
+E140 CAN Fehler_von_KI_gesendet
+E141 CAN unplausibles_Signal_gesendet
+E142 CAN Telegramm_Timeout_senden
+E143 CAN Fehler_Senden_NM-Botschaft
+FFFF unbekannter Fehlerort

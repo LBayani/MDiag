@@ -1,0 +1,8 @@
+Replace the wireframe car placeholder in the reference image with an ultra-photorealistic [МАРКА, МОДЕЛЬ, ГОД, КОМПЛЕКТАЦИЯ — например: BMW M3 F80 Competition] painted in [ЦВЕТ И ФАКТУРА — например: glossy Yas Marina Blue metallic], with [СОСТОЯНИЕ СВЕТА — например: glowing white LED daytime running lights and illuminated low-beam headlights].
+
+STRICT COMPOSITION & TECHNICAL SPECIFICATIONS:
+- Output resolution and aspect ratio: strictly 1280x480 pixels (8:3 ultra-widescreen format for an 8.8-inch automotive display).
+- Placement & Scale: Position the new vehicle in the exact spot, scale, and front-left three-quarter angle of the wireframe silhouette on the right side of the frame, leaving the left 60% of the canvas completely pure pitch-black (#000000) negative space for UI widgets.
+- Grounding & Reflections: Remove all wireframe lines completely. Anchor the car realistically onto the dark glossy textured asphalt studio floor with deep contact shadows directly beneath all four tires, soft headlight light pools on the asphalt, and smooth realistic reflections of the body and wheels on the floor surface.
+- Studio Lighting: Preserve the exact low-key automotive studio lighting with a subtle, soft radial ambient glow behind the vehicle against the pitch-black background.
+- Clean Asset: Output strictly the standalone vehicle and studio floor reflections—zero text, zero watermarks, zero UI elements, zero borders.

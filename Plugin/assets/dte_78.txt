@@ -1,0 +1,73 @@
+9C48 Air mixing flap, left (LIN)
+9C49 Air mixing flap, right (LIN)
+9C4A Fresh air / recirculation / dynamic pressure flap (LIN)
+9C4B Defrost flap (LIN)
+9C4C Footwell flap (LIN)
+9C4D Central drive (LIN)
+9C4E Stratification flap (LIN)
+9C50 Rear ventilation flap (LIN)
+9C52 Ventilation flap (LIN)
+9C53 PTC (LIN)
+9C54 Auto addressing (LIN)
+9C56 Temperature sensor, footwell
+9C58 Temperature sensor, interior
+9C5F Temperature sensor, ventilation
+9C61 5V output peripherals
+9C62 Temperature sensor, evaporator
+9C63 Switch control disk
+9C6C 12V output peripherals
+9C6E Sun sensor
+9C75 Under-/overvoltage
+9C7B Interior sensor fan
+9C8F Power management intervention
+9C90 Control unit defective
+9C97 Stratification potentiometer
+9CA7 Energy saving mode active
+9CA8 Heating system shutdown
+9CA9 Heater communication
+9CB0 Heater glow plug
+9CB1 Heater combustion air blower
+9CB2 Heating water pump
+9CB3 Heater solenoid valve
+9CB4 Heater metering pump
+9CB5 Heating temperature sensor
+9CB6 Heater over / under voltage
+9CB7 Heater unit
+9CB8 Heater overheating sensor
+9CB9 Heater flame out
+9CBA Heater fuel pressure
+9CBB Heater LIN communication
+9CBC Heating system
+9CBD Heater shut-off valve
+9CBE DTC button
+E704 CAN-BUS. Physical bus error
+E707 CAN bus off
+E714 CAN message of terminal status
+E715 CAN message, outside temperature
+E716 CAN message Dim
+E717 CAN message engine data
+E718 CAN message, refrigerant circuit pressure
+E719 CAN message mileage/reach
+E71A CAN message torque 3
+E71B CAN message, engine heat flow
+E71C CAN message speed
+E71D CAN message status PDC
+E71E CAN message, passenger seat status
+E71F CAN message, driver seat status
+E720 CAN message power management consumer control
+E721 CAN message status sensor AUC
+E722 CAN message, remote key status
+E723 CAN message windscreen misting status
+E724 CAN message rear stratification status
+E725 The inside door handle lighting is controlled via CAN message by the ILC.
+E726 CAN message units
+E727 CAN message, LCD brightness
+E728 CAN message relative time
+E729 CAN message status HDC
+E72A CAN message status water valve
+E72B CAN message status of auxiliary water pump
+E72C CAN message crash
+E72D The inside door handle lighting is controlled via CAN message by the ILC.
+E72E CAN message status MSA
+E72F CAN message status DSC
+FFFF Unknown fault location

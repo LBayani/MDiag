@@ -1,0 +1,53 @@
+9CA8 Internal error
+9CA9 Terminal 30A connection faulty
+9CAA Terminal 30B connection faulty
+9CAB Terminal 15 missing
+9CAC Brake light switch defective
+9CAD AHM (trailer module) communication disturbed
+9CAE Control panel error
+9CAF Light switch position 1 defective
+9CB0 Light switch position 2 faulty
+9CB1 Dimmer potentiometer defective
+9CB2 Headlight range potentiometer defective
+9CB3 Ride height sensor, front, defective
+9CB4 Ride height sensor, rear, defective
+9CB5 Energy saving mode active
+9CB6 Headlight range, coil open circuit
+9CB7 Headlight range, driver error
+9CB8 SPI disturbed (EEPROM, headlight range)
+9CB9 Short circuit fault 4
+9CBA Short circuit fault 3
+9CBB Short circuit fault 2
+9CBC Short circuit fault 1
+9CBD Communication with stepper motor box, left, disturbed
+9CBE Communication with stepper motor box, right, disturbed
+9CBF SMC left defective
+9CC0 SMC right defective
+9CC1 Communication disturbed with mirror driver's side
+9CC2 Communication with mirror passenger side disturbed
+9CC3 Mirror heating, driver's side, defective
+9CC4 Mirror heating, passenger side, defective
+9CC5 Hall sensor, driver's window, defective
+9CC6 Hall sensor, passenger window, defective
+9CC7 Time window, driver's window, disturbed
+9CC8 Time window, passenger window, disturbed
+9CC9 Window lift EEPROM disturbed
+9CCA Relay, driver's window, defective
+9CCB Relay, passenger window, defective
+9CCC Deep discharge protection of the battery: parking light switched off
+9CCD Deep discharge protection of the battery: parking light switched off
+9CCE Battery deeply discharged
+9CCF Communication with LIN panel disturbed
+9CD0 Mirror drive, driver's side, defective
+9CD1 Mirror drive, passenger side, defective
+9CD2 Mirror folding drive, driver's side, defective
+9CD3 Mirror folding drive, passenger side, defective
+9CD4 Communication disturbed with belt feeder driver's side
+9CD5 Communication disturbed with belt feeder passenger side
+E584 CAN low, physical errors
+E585 CAN high, short circuit VB
+E586 Ground Shift to high
+E587 Controller K-CAN, bus Off
+E588 Controller PT-CAN, Bus Off
+E58B Controller PT-CAN, Bus Off
+FFFF Unknown fault

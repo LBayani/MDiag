@@ -1,0 +1,62 @@
+9312 Energy saving mode active
+9313 LCD temperature sensor
+9315 Total mileage error, CAS or KOMBI
+9316 Total mileage error, EEPROM
+9317 EEPROM: BMW coding data error
+9319 Fuel tank signal error, raw level, left
+931A Fuel tank signal error, raw level, right
+931B Outside temperature sensor
+931C Display heater short circuit
+931D Vehicle supply voltage, overvoltage or undervoltage
+931E EEPROM: supplier coding data error
+A3A8 CAN no ID
+A3A9 CAN ID 1EE error message missing, LSS
+A3AA CAN ID 1D2 error message, gearbox data
+A3AB CAN ID 193 error message missing, ACC/DCC display
+A3AC CAN ID 1A6 error message missing, distance
+A3AD CAN ID 1D0 error message missing, engine data
+A3AE CAN ID 0AA error message missing, engine speed, idle
+A3AF CAN ID 200 error message missing, set speed, cruise control
+A3B1 CAN ID 1F6 error message missing, turn signals
+A3B2 CAN ID 130 error message missing, terminal status
+A3B3 CAN ID 0BE error message missing, ARS alive counter or SFY
+A3B4 CAN ID 21A error message missing, lamp status
+A3B6 CAN ID 5C0 error message missing, CAS answer, RDA data missing
+A3B9 CAN ID 19E error message missing, DSC status
+A3BB CAN ID 2FC error message missing, central locking, door status
+A3BC No answer to request (580h+60h)
+A3BD CAN ID 0C0 error message missing, alive, central gateway
+A3BE CAS network management missing
+A3C0 AHM network management missing
+A3C1 FRMFA network management missing
+A3C3 RDC network management missing
+A3C7 Air suspension network management missing
+A548 ID missing, 1FCh AFS
+A549 ID missing, 315h vehicle mode
+A54A Checksum error, CAS answer to CAN request ID 394h
+A54B ID missing or alive, EPS
+A54C ID missing, raw fuel tank level
+A54D ID missing or alive, EKP
+A54E ID missing or alive, seat back lock, driver
+A54F ID missing or alive, seat back lock, passenger
+A550 ID missing, 1A0h speed
+A551 ID missing, 0x34F handbrake contact
+A553 CBS EEPROM read error
+A554 Alive, telephone
+A555 Seat occupancy, belt contacts
+A556 HDC display failure
+A557 KOMBI debug info
+A559 KL30g f switch-off
+E104 CAN LOW error
+E105 CAN HIGH error
+E106 GROUND SHIFT error
+E107 CAN BUS OFF
+E13C CAN error value received
+E13D CAN implausible signal
+E13E CAN telegram timeout
+E13F CAN error receiving NM message
+E140 CAN error sent by KOMBI
+E141 CAN implausible signal sent
+E142 CAN telegram timeout on send
+E143 CAN error sending NM message
+FFFF Unknown fault location

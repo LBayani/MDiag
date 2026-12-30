@@ -1,0 +1,1662 @@
+2E3B EWS-Manipulationsschutz
+2E3C EWS-Manipulationsschutz
+2E3D Schnittstelle EWS-DDE
+2E3F Schnittstelle EWS-DDE
+2E40 Schnittstelle EWS-DDE
+2E41 Schnittstelle EWS-DDE
+2E42 DDE-Steuergerat intern (EWS-Daten)
+2E43 DDE-Steuergerat intern (EWS-Daten)
+2E44 DDE-Steuergerat intern (EWS-Daten)
+2E45 DDE-Steuergerat intern (EWS-Daten)
+2E46 Botschaft EWS-DDE fehlerhaft
+2E47 Botschaft EWS-DDE fehlerhaft
+32ED Manipulationsschutz SWT
+32EE Manipulationsschutz SWT
+32EF Manipulationsschutz SWT
+3E81 CC-Meldung (ID 278)
+3E82 CC-Meldung (ID 220)
+3E83 CC-Meldung (ID 397)
+3E84 CC-Meldung (ID 450)
+3E85 CC-Meldung (ID 27)
+3E86 CC-Meldung (ID 229)
+3E87 CC-Meldung (ID 25)
+3E88 CC-Meldung (ID 212)
+3E89 CC-Meldung (ID 39)
+3E8A CC-Meldung (ID 257)
+3E90 Kurbelwellensensor, Signal
+3E91 Kurbelwellensensor, Signal
+3EAA Raildruck-Plausibilitat CPC (gekoppelte Druck/Mengen-Regelung)
+3EBA Raildruck-Plausibilitat CPC (gekoppelte Druck/Mengen-Regelung)
+3EC0 Nockenwellensensor, Signal
+3EC1 Nockenwellensensor, Signal
+3ECA Raildruck-Plausibilitat CPC (gekoppelte Druck/Mengen-Regelung)
+3EE0 Kuhlmitteltemperatursensor, Signal
+3EE1 Kuhlmitteltemperatursensor, Signal
+3EE2 Kuhlmitteltemperatursensor, Signal
+3EF0 Kuhlmitteltemperatursensor, Plausibilitat
+3F00 Ladedrucksensor, Signal
+3F01 Ladedrucksensor, Signal
+3F03 Ladedrucksensor, Signal
+3F10 Fahrpedalmodul Sensor 1, Signal
+3F11 Fahrpedalmodul Sensor 1, Signal
+3F20 Fahrpedalmodul Sensor 2, Signal
+3F21 Fahrpedalmodul Sensor 2, Signal
+3F25 Ladeluftschlauch-Uberwachung
+3F30 Raildrucksensor, Signal
+3F31 Raildrucksensor, Signal
+3F35 Ladeluftschlauch-Uberwachung im Leerlauf
+3F40 Raildrucksensor Offset-Test
+3F41 Raildrucksensor Offset-Test
+3F50 Fahrgeschwindigkeitssignal
+3F53 Fahrgeschwindigkeitssignal
+3F62 Fahrgeschwindigkeitssignal uber CAN
+3F70 Ansauglufttemperatursensor, Signal
+3F71 Ansauglufttemperatursensor, Signal
+3F80 Aussentemperatursensor, Signal
+3F81 Aussentemperatursensor, Signal
+3F90 Oldrucksensor, Signal
+3F91 Oldrucksensor, Signal
+3FF0 Luftmassenmesser
+3FF1 Luftmassenmesser
+4000 Kraftstofftemperatursensor, Signal
+4001 Kraftstofftemperatursensor, Signal
+4010 Abgasgegendrucksensor vor Partikelfilter, Signal
+4011 Abgasgegendrucksensor vor Partikelfilter, Signal
+4020 Abgastemperatursensor vor Partikelfilter, Signal
+4021 Abgastemperatursensor vor Partikelfilter, Signal
+4060 Umgebungsdrucksensor (im Steuergerat verbaut), Signal
+4061 Umgebungsdrucksensor (im Steuergerat verbaut), Signal
+4073 Kupplungsschalter, Signal
+4083 Bremslicht-/Bremstestschalter, Signale
+4093 Info - Sicherheitsfall
+40A4 Abgasruckfuhrsteller Position, Langzeit-Drift
+40B4 Abgasruckfuhrsteller Position, Kurzzeit-Drift
+40D4 Abgasruckfuhrsteller, Positionsregelung
+40E0 Generator
+40E9 Abgasruckfuhrsteller, Positionsregelung
+4120 DDE-Hauptrelais
+4121 DDE-Hauptrelais
+412E Botschaft (STAT_ZV_KLAPPEN, 0x2FC)
+412F Botschaft (STAT_ZV_KLAPPEN, 0x2FC)
+4130 Drallklappensteller, Ansteuerung
+4134 Nullgangsensor, Signal
+4139 Nullgangsensor, Signal
+413E Nullgangsensor, Signal
+413F Nullgangsensor, Signal
+4141 Drallklappensteller, Ansteuerung
+4152 Drallklappensteller, Ansteuerung
+4153 Drallklappensteller, Ansteuerung
+4160 Relais Vorforderpumpe, Ansteuerung
+4161 Relais Vorforderpumpe, Ansteuerung
+4162 Relais Vorforderpumpe, Ansteuerung
+4165 Partikelfiltersystem
+4166 Partikelfiltersystem
+416F Nullgangstellung, Abgleich
+4175 Abgastemperatursensor vor Partikelfilter, Signal
+4176 Abgastemperatursensor vor Partikelfilter, Signal
+4180 Ladedrucksteller, Ansteuerung
+4185 Abgastemperatursensor vor Kat, Signal
+4186 Abgastemperatursensor vor Kat, Signal
+4187 DFC_Layer_SPA_HS
+4191 Ladedrucksteller, Ansteuerung
+41A2 Ladedrucksteller, Ansteuerung
+41A3 Ladedrucksteller, Ansteuerung
+41B0 Abgasruckfuhrsteller, Ansteuerung
+41D1 Abgasruckfuhrsteller, Ansteuerung
+41D7 Lambdasonde, Signal Nernstspannung
+41E2 Abgasruckfuhrsteller, Ansteuerung
+41E3 Abgasruckfuhrsteller, Ansteuerung
+41E7 Lambdasonde, Signal Pumpstrom
+41ED DDE-Steuergerat intern (Zyklische Authentisierung)
+41F0 Elektrolufter, Ansteuerung
+41F1 Elektrolufter, Ansteuerung
+41F2 Elektrolufter, Ansteuerung
+41F3 Elektrolufter, Ansteuerung
+41F7 Lambdasonde, Signal virtuelle Masse
+41FA DFC_HegnAbrtSlfDiagB1S2
+41FB DFC_HegnAbrtSlfDiagB1S1
+41FC Abgastemperatursensor nach Zusatz-AGR-Kuhler, Bereich
+41FD DDE-Steuergerat intern (Zyklische Authentisierung)
+41FE Abgastemperatursensor nach Zusatz-AGR-Kuhler, Bereich
+41FF Kuhlmitteltemperatursensor vor AGR-Kuhler, Bereich
+4200 Kuhlmitteltemperatursensor vor AGR-Kuhler, Bereich
+4201 Kuhlmitteltemperatursensor vor AGR-Kuhler, Plausibilitat
+4202 Einspritzmengenuberwachung (FMO), diskret
+4205 Lambdasonde, Ansteuerung Heizung
+4206 Lambdasonde, Ansteuerung Heizung
+4207 Lambdasonde, Ansteuerung Heizung
+4208 Lambdasonde, Ansteuerung Heizung
+420A Einspritzmengenuberwachung (FMO), diskret
+420C DDE-Steuergerat intern (rMaxStackConsAppl)
+420D DDE-Steuergerat intern (rMaxStackCons)
+4210 DDE-Steuergerat intern (AccPedSailMOErr)
+4215 DFC_HegnUshtB1S2
+4216 DFC_HegnUshtB1S1
+4217 Lambdasonde
+4218 DFC_HegnSnsrSigRdnB1S2
+421A DFC_HegnSnsrSigRdnB1S1
+421C NOx-Sensor nach DeNOx-Kat, Plausibilitat Lambda
+421D NOx-Sensor vor DeNOx-Kat, Plausibilitat Lambda
+4220 NOx-Sensor nach DeNOx-Kat, Plausibilitat Lambda
+4225 Lambdasonde
+4226 Lambdasonde
+4227 NOx-Sensor vor DeNOx-Kat, Plausibilitat Lambda
+4228 NOx-Sensor nach DeNOx-Kat, Plausibilitat Lambda
+422B NOx-Sensor vor DeNOx-Kat, Plausibilitat Lambda
+422C NOx-Sensor nach DeNOx-Kat, Plausibilitat Lambda
+422D NOx-Sensor vor DeNOx-Kat, Plausibilitat Lambda
+422E NOx-Sensor nach DeNOx-Kat, Plausibilitat Lambda
+422F NOx-Sensor vor DeNOx-Kat, Plausibilitat Lambda
+4230 NOx-Sensor nach DeNOx-Kat, Plausibilitat Lambda
+4235 DDE-Steuergerat intern (LSU Kalibrierung)
+4236 DDE-Steuergerat intern (LSU Kalibrierung)
+4237 NOx-Sensor vor DeNOx-Kat, Plausibilitat Lambda
+4238 NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx
+423B NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx
+423C NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx
+423D NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx
+4240 NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx
+4245 DDE-Steuergerat intern (LSU Referenzwiderstand)
+4246 DDE-Steuergerat intern (LSU Referenzwiderstand)
+4247 NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx
+4248 NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx
+424B NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx
+424C DFC_HegnNoxDynChkLowB1S1
+4250 DFC_HegnNoxDynChkHighB1S1
+4255 NOx-Sensor nach DeNOx-Kat, Signal NOx
+4256 NOx-Sensor vor DeNOx-Kat, Signal NOx
+4257 DFC_HegnHtrRdnB1S2
+4258 DDE-Steuergerat intern (LSU SPI)
+425A DFC_HegnHtrRdnB1S1
+425B DFC_HegnHtrAvlB1S2
+425C DFC_HegnHtrAvlB1S1
+425D Fahrpedalmodul, Plausibilitat
+425E NOx-Sensor nach DeNOx-Kat, Signal NOx, binares Lambda, lineares Lambda oder Heizung
+425F NOx-Sensor vor DeNOx-Kat, Signal NOx, binares Lambda, lineares Lambda oder Heizung
+4260 NOx-Sensor nach DeNOx-Kat, Bereich lineares Lambda
+4264 NOx-Sensor vor DeNOx-Kat, Bereich lineares Lambda
+4265 NOx-Sensor nach DeNOx-Kat, Bereich lineares Lambda
+4266 NOx-Sensor vor DeNOx-Kat, Bereich lineares Lambda
+4267 Lambdasonde, Nebenschlusserkennung
+4268 NOx-Sensor nach DeNOx-Kat, Bereich binares Lambda
+4269 NOx-Sensor vor DeNOx-Kat, Bereich binares Lambda
+426B NOx-Sensor nach DeNOx-Kat, Bereich binares Lambda
+426C NOx-Sensor vor DeNOx-Kat, Bereich binares Lambda
+426D NOx-Sensor nach DeNOx-Kat, Signal NOx, binares Lambda, lineares Lambda oder Heizung
+426F NOx-Sensor vor DeNOx-Kat, Signal NOx, binares Lambda, lineares Lambda oder Heizung
+4270 NOx-Sensor nach DeNOx-Kat, Bereich NOx
+4274 NOx-Sensor vor DeNOx-Kat, Bereich NOx
+4275 Lambdasonde, Heizung
+4276 Lambdasonde, Heizung
+4277 NOx-Sensor nach DeNOx-Kat, Bereich NOx
+4278 NOx-Sensor vor DeNOx-Kat, Bereich NOx
+4279 Oldrucksystem
+427B Kraftstoff-Vorforderpumpe FPC, Diagnoseruckmeldung
+427C Kraftstoff-Vorforderpumpe FPC, Diagnoseruckmeldung
+427D Kraftstoff-Vorforderpumpe FPC, Diagnoseruckmeldung
+427F Kraftstoff-Vorforderpumpe FPC, Diagnoseruckmeldung
+4280 Kraftstoff-Vorforderpumpe FPC, Diagnoseruckmeldung
+4284 Kraftstoff-Vorforderpumpe FPC, Diagnoseruckmeldung
+4285 Kraftstoff-Vorforderpumpe FPC, Diagnoseruckmeldung
+4286 Kraftstoff-Vorforderpumpe FPC, Diagnoseruckmeldung
+4289 Kraftstoff-Vorforderpumpe FPC, Diagnoseruckmeldung
+428A NOx-Sensor nach DeNOx-Kat, Versorgungsspannung
+428B Ladedruckregelung Niederdruckstufe, Regelabweichung
+428C NOx-Sensor vor DeNOx-Kat, Versorgungsspannung
+428D Kat-Heizen, Plausibilitat
+428F Kat-Heizen, Plausibilitat
+4290 NOx-Sensor nach DeNOx-Kat, Plausibilitat
+4291 NOx-Sensor vor DeNOx-Kat, Plausibilitat
+4292 Relais Notlauf Zusatzkuhlmittelpumpe, Ansteuerung
+4293 DDE-Steuergerat intern (Recovery locked)
+4294 Relais Notlauf Zusatzkuhlmittelpumpe, Ansteuerung
+4295 Relais Notlauf Zusatzkuhlmittelpumpe, Ansteuerung
+4297 Relais Notlauf Zusatzkuhlmittelpumpe, Ansteuerung
+4299 Umschaltventil Kuhlmittelkreislauf fur Niedertemperatur-AGR, Plausibilitat
+429A Ladedruckregelung Niederdruckstufe, Regelabweichung
+429B Segelbetrieb, Funktion
+429C Lambdasonde nach Kat, Plausibilitat
+429D Lambdasonde, Plausibilitat
+429F Reduktionsmittel Umpumpeinheit, Plausibilitat
+42A4 Abgastemperatursensor vor SCR-Kat, Signal
+42A5 Abgastemperatursensor vor SCR-Kat, Signal
+42A8 Abgastemperatursensor vor SCR-Kat, Plausibilitat
+42A9 Ladedrucksteller (VNT), Plausibilitat
+42AB Ladedrucksteller (VNT), Plausibilitat
+42AC Ladedrucksteller (VNT), Positionsregelung
+42AD Ladedrucksteller (VNT), Positionsregelung
+42AF Ladedrucksteller, Plausibilitat
+42B0 Ladedrucksteller, Plausibilitat
+42B3 Ladedrucksteller, Positionsregelung
+42B4 Ladedrucksteller, Positionsregelung
+42B5 Drehzahluberwachung
+42B6 Abgastemperatursensor vor Partikelfilter, Signal
+42B7 Abgastemperatursensor vor Partikelfilter, Signal
+42B8 Abgastemperatursensor vor Partikelfilter, Plausibilitat
+42B9 Partikelsensor, Plausibilitat
+42BB Partikelsensor, Plausibilitat
+42BC Partikelsensor, Diagnoseruckmeldung
+42BD Partikelsensor, Plausibilitat
+42BF xDFC_PPDsSnsrSWIdNPL, Partikelsensor
+42C4 Botschaft (EGSPM_Sig, 0x250, Sensor-CAN)
+42C5 Partikelsensor, Plausibilitat
+42C6 Partikelsensor, Diagnoseruckmeldung
+42C8 Partikelsensor, Diagnoseruckmeldung
+42C9 Partikelsensor, Diagnoseruckmeldung
+42CF Partikelsensor, Diagnoseruckmeldung
+42D4 Partikelsensor, Diagnoseruckmeldung
+42D9 Partikelsensor, Diagnoseruckmeldung
+42DD Partikelsensor, Diagnoseruckmeldung
+42DF Partikelsensor, Diagnoseruckmeldung
+42E0 Botschaft (EGSPM_Diag, 0x249, Sensor-CAN)
+42E1 Partikelsensor, Diagnoseruckmeldung
+42E2 Umschaltung Raildruckregelung PCV
+42E3 Partikelfiltersystem, Plausibilitat mit Partikelsensor
+42F0 Botschaft (EGSPM_SIG, 0x250, Sensor-CAN)
+42F1 Botschaft (EGSPM_DIAG, 0x249, Sensor-CAN)
+42F2 Umschaltung Raildruckregelung MeUn
+42F3 Reduktionsmittel Dosierventil, Plausibilitat
+42F9 Reduktionsmittel Dosierventil, Plausibilitat
+42FC DeNOx-System, Effizienz (aktive Fullstandsuberwachung)
+42FD Kuhlmittelthermostat, Plausibilitat
+42FE Absperrventil Ausgleichsbehalter fur Kuhlmittel, Ansteuerung
+42FF Abgasruckfuhr-Regelung, Funktion
+4300 Mengenregelventil, Ansteuerung
+4301 Abgasruckfuhr-Regelung, Funktion
+4304 DDE-Steuergerat intern (rMaxUsrStackCons)
+4309 DDE-Steuergerat intern (rMaxCSACons)
+430E Botschaft (FAHRZEUGTYP, 0x388)
+4310 Mengenregelventil, Ansteuerung
+4311 Kraftstoffeinspritzmenge, Plausibilitat
+4312 Kraftstoffeinspritzmenge, Plausibilitat
+4313 Abgasruckfuhrraten-Regelung, Regelabweichung
+4314 Abgasruckfuhr-Regelung, Regelabweichung
+4319 Reduktionsmittel Dosierung, Langzeit-Adaption
+431D Reduktionsmittel Dosierung, Langzeit-Adaption
+4320 Mengenregelventil, Ansteuerung
+4322 NOx-Sensor vor DeNOx-Kat, Plausibilitat Nox
+4323 NOx-Sensor vor DeNOx-Kat, Plausibilitat Nox
+4324 Kuhlluftklappensystem
+4329 Kuhlluftklappensystem
+432A Umgebungsdrucksensor (im Steuergerat verbaut), Bereich
+432B Umgebungsdrucksensor (im Steuergerat verbaut), Bereich
+432C Oldrucksystem
+432D Oldrucksensor, Plausibilitat
+432E Oldrucksensor, Plausibilitat
+432F Kuhlluftklappensystem
+4330 Raildruckregelventil, Ansteuerung
+4331 Oldrucksensor, Plausibilitat
+4334 Kuhlluftklappensystem
+4339 Oldruckregelung, Regelabweichung statisch
+433A Ladedrucksensor, Bereich
+433B Ladedrucksensor, Bereich
+433C Oldruckregelung, Regelabweichung statisch
+433D Oldruckregelventil, Plausibilitat
+433E Oldruckregelventil, Plausibilitat
+433F Oldruckregelventil, Plausibilitat
+4340 Raildruckregelventil, Ansteuerung
+4341 CC-Meldung (ID 212)
+4342 CC-Meldung (ID 427)
+4343 Oldruckregelung, Regelabweichung dynamisch
+4344 Kuhlluftklappensystem, Ansteuerung
+4346 Geregelte Olpumpe, Plausibilitat
+4347 Geregelte Olpumpe, Plausibilitat
+4348 Botschaft (ST_RESO_SCRA, 0x8A, Sensor-CAN)
+4349 Kuhlluftklappensystem, Ansteuerung
+434A Kuhlmitteltemperatursensor, Bereich
+434B Kuhlmitteltemperatursensor, Bereich
+434C Botschaft (ST_RESO_SCRA, 0x8A, Sensor-CAN)
+434D Botschaft (ST_FFLV_SCRA, 0x40B, Sensor-CAN)
+434E Kuhlluftklappensystem, Ansteuerung
+434F Kuhlluftklappensystem, Ansteuerung
+4350 Raildruckregelventil, Ansteuerung
+4352 Botschaft (ST_FFLV_SCRA, 0x40B, Sensor-CAN)
+4353 Botschaft (DIAG_OBD_SCR, 0x3EE, Sensor-CAN)
+4354 Botschaft (DIAG_OBD_SCR, 0x3EE, Sensor-CAN)
+4356 Zusatz-Abgasruckfuhr-Kuhlung, Plausibilitat
+4357 Lambdasonde, Funktion
+4358 Lambdasonde, Funktion
+4359 Einspritzmengenuberwachung (FMO), Funktion
+435A Kraftstofftemperatursensor, Bereich
+435B Kraftstofftemperatursensor, Bereich
+435C Ladedrucksensor nach Niederdruck-Verdichter, Signal
+435D Ladedrucksensor nach Niederdruck-Verdichter, Signal
+435E Ladedrucksensor nach Niederdruck-Verdichter, Signal
+4360 Stromregelung fur Raildruckregelventil (SRCmin)
+4361 Stromregelung fur Raildruckregelventil (SRCmax)
+4363 Ladedrucksensor nach Niederdruck-Verdichter, Bereich
+4364 Ladedrucksensor nach Niederdruck-Verdichter, Bereich
+4366 Ladedruck nach Niederdruck-Verdichter, Regelabweichung
+4367 Ladedruck nach Niederdruck-Verdichter, Regelabweichung
+436A Ladelufttemperatursensor, Bereich
+436B Ladelufttemperatursensor, Bereich
+4371 NOx-Sensor nach DeNOx-Kat, Plausibilitat
+4372 NOx-Sensor vor DeNOx-Kat, Plausibilitat
+4375 Niederdruck Abgasruckfuhr-Kuhler, Plausibilitat
+4376 Zusatz-AGR-Kuhler, Plausibilitat
+4377 Zusatz-AGR-Kuhler, Plausibilitat
+437A Nullmengenadaption, Funktion
+437B Abgastemperatursensor nach Zusatz-AGR-Kuhler, Signal
+437C Abgastemperatursensor nach Zusatz-AGR-Kuhler, Signal
+437D Drehmomentuberwachung DCC
+4380 Zusatzkuhlmittelpumpe fur Niedertemperatur-AGR, Ansteuerung
+4381 Zusatz-AGR-Kuhler Bypassklappe, Ansteuerung
+4383 Umschaltventil Kuhlmittelkreislauf fur Niedertemperatur-AGR, Ansteuerung
+4384 Kuhlmitteltemperatursensor vor AGR-Kuhler, Signal
+4386 Kuhlmitteltemperatursensor vor AGR-Kuhler, Signal
+4387 Zusatzkuhlmittelpumpe fur Niedertemperatur-AGR, Ansteuerung
+4388 Zusatzkuhlmittelpumpe fur Niedertemperatur-AGR, Ansteuerung
+4389 Zusatzkuhlmittelpumpe fur Niedertemperatur-AGR, Ansteuerung
+438E Zusatz-AGR-Kuhler Bypassklappe, Ansteuerung
+4390 Ladelufttemperatursensor, Signal
+4391 Ladelufttemperatursensor, Signal
+4393 Zusatz-AGR-Kuhler Bypassklappe, Ansteuerung
+4394 Zusatz-AGR-Kuhler Bypassklappe, Ansteuerung
+4395 Umschaltventil Kuhlmittelkreislauf fur Niedertemperatur-AGR, Ansteuerung
+4396 Umschaltventil Kuhlmittelkreislauf fur Niedertemperatur-AGR, Ansteuerung
+4398 Umschaltventil Kuhlmittelkreislauf fur Niedertemperatur-AGR, Ansteuerung
+4399 Kurbelwellensensor, Signal
+439B Brennraumdrucksensor Zylinder 4, Sammeleintrag
+439D Brennraumdrucksensor Zylinder 2, Sammeleintrag
+439E Brennraumdrucksensor Zylinder 6, Sammeleintrag
+439F Nullgangsensor, Plausibilitat
+43A0 Startfreigabeleitung zum CAS, Ansteuerung
+43A1 Startfreigabeleitung zum CAS, Ansteuerung
+43A2 Startfreigabeleitung zum CAS, Ansteuerung
+43A3 Startfreigabeleitung zum CAS, Ansteuerung
+43A6 Brennraumdrucksensor Zylinder 3, Sammeleintrag
+43A7 Brennraumdrucksensor Zylinder 5, Sammeleintrag
+43A8 Brennraumdrucksensor Zylinder 1, Sammeleintrag
+43A9 Brennraumdrucksensoren, Sammeleintrag
+43AA Absperrventil Ausgleichsbehalter fur Kuhlmittel, Ansteuerung
+43AB Brennraumdrucksensor Zylinder 4, oberer Totpunkt-Uberprufung
+43AC Brennraumdrucksensor Zylinder 2, oberer Totpunkt-Uberprufung
+43AE Brennraumdrucksensor Zylinder 6, oberer Totpunkt-Uberprufung
+43AF Brennraumdrucksensor Zylinder 3, oberer Totpunkt-Uberprufung
+43B6 Brennraumdrucksensor Zylinder 5, oberer Totpunkt-Uberprufung
+43B7 Brennraumdrucksensor Zylinder 1, oberer Totpunkt-Uberprufung
+43B8 Brennraumdrucksensor Zylinder 4, Empfindlichkeits-Uberprufung
+43BA Brennraumdrucksensor Zylinder 2, Empfindlichkeits-Uberprufung
+43BB Brennraumdrucksensor Zylinder 6, Empfindlichkeits-Uberprufung
+43BC Brennraumdrucksensor Zylinder 3, Empfindlichkeits-Uberprufung
+43BF Brennraumdrucksensor Zylinder 5, Empfindlichkeits-Uberprufung
+43C0 Drosselklappensteller, Ansteuerung
+43C1 Brennraumdrucksensor Zylinder 1, Empfindlichkeits-Uberprufung
+43C2 Brennraumdrucksensor Zylinder 4, Plausibilitat
+43C3 Brennraumdrucksensor Zylinder 2, Plausibilitat
+43C6 Brennraumdrucksensor Zylinder 6, Plausibilitat
+43C7 Brennraumdrucksensor Zylinder 3, Plausibilitat
+43C8 Brennraumdrucksensor Zylinder 5, Plausibilitat
+43CA Brennraumdrucksensor Zylinder 1, Plausibilitat
+43CB Brennraumdrucksensor Zylinder 4, Bereich
+43CD Brennraumdrucksensor Zylinder 2, Bereich
+43CF Brennraumdrucksensor Zylinder 6, Bereich
+43D0 Brennraumdrucksensor Zylinder 3, Bereich
+43D1 Drosselklappensteller, Ansteuerung
+43D2 Brennraumdrucksensor Zylinder 5, Bereich
+43D3 Brennraumdrucksensor Zylinder 1, Bereich
+43D4 Brennraumdrucksensor Zylinder 4, Bereich
+43D6 Brennraumdrucksensor Zylinder 2, Bereich
+43D7 Brennraumdrucksensor Zylinder 6, Bereich
+43D8 Brennraumdrucksensor Zylinder 3, Bereich
+43D9 Brennraumdrucksensor Zylinder 5, Bereich
+43DE Brennraumdrucksensor Zylinder 1, Bereich
+43E0 Brennraumdrucksensor Zylinder 4, Signal
+43E1 Brennraumdrucksensor Zylinder 2, Signal
+43E2 Drosselklappensteller, Ansteuerung
+43E3 Drosselklappensteller, Ansteuerung
+43E4 Brennraumdrucksensor Zylinder 6, Signal
+43E6 Brennraumdrucksensor Zylinder 3, Signal
+43E7 Brennraumdrucksensor Zylinder 5, Signal
+43E8 Brennraumdrucksensor Zylinder 1, Signal
+43E9 Brennraumdrucksensor Zylinder 4, Signal
+43EC Brennraumdrucksensor Zylinder 2, Signal
+43EE Brennraumdrucksensor Zylinder 6, Signal
+43F0 Elektrischer Zuheizer, Ansteuerung
+43F1 Elektrischer Zuheizer, Ansteuerung
+43F2 Elektrischer Zuheizer, Ansteuerung
+43F3 Elektrischer Zuheizer, Ansteuerung
+43F4 Brennraumdrucksensor Zylinder 3, Signal
+43F6 Brennraumdrucksensor Zylinder 5, Signal
+43F7 Brennraumdrucksensor Zylinder 1, Signal
+43F8 Brennraumdruck, Signalerfassung
+43F9 Brennraumdrucksensor Zylinder 4, Hysterese-Uberprufung
+43FA Brennraumdrucksensor Zylinder 2, Hysterese-Uberprufung
+43FB Brennraumdrucksensor Zylinder 6, Hysterese-Uberprufung
+43FC Brennraumdrucksensor Zylinder 3, Hysterese-Uberprufung
+43FD Lambdasonde
+43FE Brennraumdrucksensor Zylinder 5, Hysterese-Uberprufung
+4400 Brennraumdrucksensor Zylinder 1, Hysterese-Uberprufung
+4401 Brennraumdrucksensor Zylinder 4, Storungs-Uberprufung
+4402 Brennraumdrucksensor Zylinder 2, Storungs-Uberprufung
+4403 DDE-Steuergerat intern (Recovery suppressed)
+4404 Brennraumdrucksensor Zylinder 6, Storungs-Uberprufung
+4406 Brennraumdrucksensor Zylinder 3, Storungs-Uberprufung
+4407 Brennraumdrucksensor Zylinder 5, Storungs-Uberprufung
+4408 Brennraumdrucksensor Zylinder 1, Storungs-Uberprufung
+4409 Absperrventil Ausgleichsbehalter fur Kuhlmittel, Ansteuerung
+440A Lambdasonde
+440B Lambdasonde
+440C Absperrventil Ausgleichsbehalter fur Kuhlmittel, Ansteuerung
+440D Absperrventil Ausgleichsbehalter fur Kuhlmittel, Ansteuerung
+4413 Injektor Zylinder 1, Ansteuerung
+4415 Abgastemperatursensor nach Zusatz-AGR-Kuhler, Plausibilitat
+4416 Verbrennungslageregelung Zylinder 4, Regelabweichung
+4418 Verbrennungslageregelung Zylinder 2, Regelabweichung
+441C Injektor Zylinder 1, Ansteuerung
+4423 Injektor Zylinder 2, Ansteuerung
+4425 Verbrennungslageregelung Zylinder 6, Regelabweichung
+4426 Verbrennungslageregelung Zylinder 3, Regelabweichung
+442C Injektor Zylinder 2, Ansteuerung
+4433 Injektor Zylinder 3, Ansteuerung
+4435 Verbrennungslageregelung Zylinder 5, Regelabweichung
+4436 Verbrennungslageregelung Zylinder 1, Regelabweichung
+443C Injektor Zylinder 3, Ansteuerung
+4443 Injektor Zylinder 4, Ansteuerung
+4445 Botschaft (DREHMOMENT_ANF_AFS, 0xB9)
+4446 Botschaft (DREHMOMENT_ANF_AFS, 0xB9)
+4447 Botschaft (DREHMOMENT_ANF_AFS, 0xB9)
+4448 Botschaft (DREHMOMENT_ANF_AFS, 0xB9)
+444C Injektor Zylinder 4, Ansteuerung
+4453 Injektor Zylinder 5, Ansteuerung
+4455 Verbrennungslageregelung Zylinder 4, Regelabweichung
+4456 Verbrennungslageregelung Zylinder 2, Regelabweichung
+4457 Botschaft (LENKRADWINKEL, 0xC4)
+4458 Botschaft (LENKRADWINKEL, 0xC4)
+445C Injektor Zylinder 5, Ansteuerung
+4463 Injektor Zylinder 6, Ansteuerung
+446C Injektor Zylinder 6, Ansteuerung
+4470 Verbrennungslageregelung Zylinder 6, Regelabweichung
+4471 Verbrennungslageregelung Zylinder 3, Regelabweichung
+4472 Verbrennungslageregelung Zylinder 5, Regelabweichung
+4473 DDE-Steuergerat intern (Recovery visible)
+4476 Verbrennungslageregelung Zylinder 1, Regelabweichung
+4477 Intelligenter Batteriesensor
+447A Lambdasonde
+447B Lambdasonde
+447C Reduktionsmittel Umpumpeinheit
+4481 Reduktionsmittel Umschaltventil, Ansteuerung
+4482 Reduktionsmittel-Aktivtank Forderbecher Heizung, Ansteuerung
+4483 Raildrucksensor Offset-Test
+4486 Raildrucksensor Offset-Test
+448A Lambdasonde
+448B Lambdasonde
+448C Montagemodus aktiv
+448D Getriebesteuergerat, Zustandsmeldung
+4490 Motorschutz, Sicherheitskonzept
+4492 Motor-Start-Stop-Automatik MSA (Layer_MSASTARTERREFLEX), Starter
+4493 Motor-Start-Stop-Automatik MSA (Layer_MSASTARTERTOTAL), Starter
+4494 Intelligentes Starter-Generator-Cluster (Layer_ISGCOMP)
+4499 Getriebeolkuhlerleitungen Automatikgetriebe (Layer_GRBX_RP_OT_DMG)
+449A Ladedrucksteller, Positionssensor oder Statusleitung
+449B Ladedrucksteller, Positionssensor oder Statusleitung
+44B9 Getriebeolkuhlerleitungen Automatikgetriebe (Layer_GRBX_RP_OT)
+44BE Botschaft (BEDIENUNG_HDC, 0x31A)
+44BF Botschaft (BEDIENUNG_HDC, 0x31A)
+44C0 Anzahl gewunschter Einspritzungen begrenzt
+44C1 Anzahl gewunschter Einspritzungen begrenzt
+44C2 Anzahl gewunschter Einspritzungen begrenzt
+44C3 Anzahl gewunschter Einspritzungen begrenzt
+44C4 Niederdruck Abgasruckfuhrventil, Plausibilitat
+44C9 Niederdruck Abgasruckfuhrventil, Plausibilitat
+44CA Abgasruckfuhrventil, Plausibilitat
+44CB Abgasruckfuhrventil, Plausibilitat
+44CC Ladedrucksteller
+44CD Drallklappensteller, Ansteuerung
+44CE Drosselklappensteller, Ansteuerung
+44CF Partikelfiltersystem
+44D1 Abgasruckfuhr-Regelung, Regelabweichung
+44DA Abgasruckfuhrraten-Regelung, Regelabweichung
+44DB Abgasruckfuhr-Regelung, Regelabweichung
+44DC Ladedrucksteller
+44DD Abgasruckfuhrraten-Regelung, Regelabweichung
+44E0 Drallklappensteller
+44E1 Drallklappensteller
+44EA Drallklappensteller
+44EB Drallklappensteller
+44EC Ladedrucksteller, Ansteuerung
+44ED Drallklappensteller
+44F1 Drosselklappensteller
+44F2 Drosselklappensteller
+44F3 Drosselklappensteller
+44FA Drosselklappensteller
+44FB Raildruck-Plausibilitat, Sammeleintrag
+44FC Ladedrucksteller
+44FD Raildruck-Plausibilitat, Sammeleintrag
+4500 Raildruck-Plausibilitat
+4501 Abgasruckfuhr-Regelung, Regelabweichung
+4502 Raildruck-Plausibilitat
+4503 Botschaft (STAT_SOLL_MOM_UMSETZUNG, 0xBC)
+4505 Botschaft (STAT_SOLL_MOM_UMSETZUNG, 0xBC)
+4507 Abgasruckfuhr-Regelung, Regelabweichung
+4508 Zusatzkuhlmittelpumpe, Plausibilitat
+450C Oldruck, Plausibilitat
+450D Oldruck, Plausibilitat
+4511 DDE Programmierung, Plausibilitat
+451C Kupplungstemperatur, CC-Meldung (Layer_CLUTCH_TEMP2)
+451D Kupplungstemperatur, CC-Meldung (Layer_CLUTCH_TEMP1)
+451E Elektrolufter, Spannungsruckmessung
+451F Elektrolufter Stufe 2, Ansteuerung
+4520 Gluhsteuergerat, Diagnoseruckmeldung
+4521 Ladedruckregelung, Regelabweichung
+4522 Gluhsteuergerat, Diagnoseruckmeldung
+4523 VSU Spannungsstabilisator zur Bordnetzunterstutzung, Ansteuerung
+452A Info - Partikelfiltersystem
+452B VSU Spannungsstabilisator zur Bordnetzunterstutzung, Ansteuerung
+452C VSU Spannungsstabilisator zur Bordnetzunterstutzung, Ansteuerung
+452D VSU Spannungsstabilisator zur Bordnetzunterstutzung, Ansteuerung
+452E Momenteneingriff Getriebe, Plausibilitat
+452F Thermischer Olniveausensor, Plausibilitat
+4530 Ladedruckregelung, Regelabweichung
+4531 Thermischer Olniveausensor, Signal
+4532 Thermischer Olniveausensor, Signal
+4533 Thermischer Olniveausensor, Plausibilitat
+453E Botschaft (ST_GSG_LIN, 0x18, LIN)
+453F Botschaft (VRS_AUWP_LIN, 0x3A, LIN)
+4540 Botschaft (ST_AUWP_LIN, 0x38, LIN)
+4542 Botschaft (ST_GEN_LIN, 0x15, LIN)
+4543 Botschaft (IDENT_GEN_LIN, 0x12, LIN)
+454E Generator, Diagnoseruckmeldung
+454F Elektrolufter Stufe 1, Ansteuerung
+4551 Schaltzeitpunkt
+4552 Motor-Start-Stop-Automatik MSA (Layer_MSA_KUPP_PLAUS)
+4553 Hinterachsubersetzung, Plausibilitat
+4556 Botschaft (IDENT_GEN_LIN, 0x12, LIN)
+4560 Raildruck-Plausibilitat mengengeregelt
+4563 Raildruck-Plausibilitat mengengeregelt
+4565 LIN Bus, Kommunikation
+4566 Botschaft (ANZEIGE_ACC_DCC, 0x193)
+456C Schaltbare Kolbenkuhlung, Ansteuerung
+456D Schaltbare Kolbenkuhlung, Ansteuerung
+456E Schaltbare Kolbenkuhlung, Ansteuerung
+456F Schaltbare Kolbenkuhlung, Ansteuerung
+4570 Raildruck-Plausibilitat mengengeregelt
+4571 Botschaft (ANZEIGE_ACC_DCC, 0x193)
+4572 Botschaft (ANZEIGE_ACC_DCC, 0x193)
+4573 Botschaft (ANZEIGE_ACC_DCC, 0x193)
+4577 Botschaft (CTR_CRASH_SWO_EKP, 0x135)
+4578 Botschaft (CTR_CRASH_SWO_EKP, 0x135)
+457A Abgastemperatur vor Kat, Plausibilitat
+457B Botschaft (ST_GEN_LIN, 0x15, LIN)
+457D Abgastemperatur vor Kat, Plausibilitat
+457E Reduktionsmittel-Aktivtank Temperatursensor, Bereich
+457F Reduktionsmittel-Aktivtank Temperatursensor, Bereich
+4580 Raildruck-Plausibilitat mengengeregelt
+4581 Reduktionsmittel-Druckleitung Heizung, Ansteuerung
+4582 Reduktionsmittel-Aktivtank Heizung, Ansteuerung
+4583 Botschaft (CALId-CVN von NOx-Sensor nach DeNOx-Kat, 0x35B, Sensor-CAN)
+4585 Botschaft (CALId-CVN von NOx-Sensor vor DeNOx-Kat, 0x362, Sensor-CAN)
+4586 DDE-Steuergerat intern (AccMonAccPedErr)
+4588 Botschaft (STAT_DS_VRFD_BN2000, 0x1E1)
+458A Abgastemperatur vor Kat wahrend Regeneration, Plausibilitat
+458B Botschaft (STAT_DS_VRFD_BN2000, 0x1E1)
+458C Botschaft (STAT_DS_VRFD_BN2000, 0x1E1)
+458D Botschaft (STAT_DS_VRFD_BN2000, 0x1E1)
+458E Motor-Start-Stop-Automatik MSA (Layer_STARTTIMEOUT)
+458F Motor-Start-Stop-Automatik MSA (Layer_MSASTARTVERZ)
+4590 Raildruck-Plausibilitat mengengeregelt
+4591 Laufruheregler, Funktion
+4592 Laufruheregler Zylinder 4
+4593 Laufruheregler Zylinder 2
+4595 Laufruheregler Zylinder 6
+4596 Laufruheregler Zylinder 3
+459A Abgastemperatur vor Partikelfilter, Plausibilitat
+459B Laufruheregler Zylinder 5
+459C Laufruheregler Zylinder 1
+459D Abgastemperatur vor Partikelfilter, Plausibilitat
+45A0 Raildruck-Plausibilitat mengengeregelt
+45A1 Gluhsteuergerat, Fertigungsmodus aktiv
+45A2 Kuhlmitteltemperatursensor nach Niederdruck-Ladeluftkuhler, Signal
+45A3 Kuhlmitteltemperatursensor nach Niederdruck-Ladeluftkuhler, Signal
+45A8 Kuhlmitteltemperatursensor nach Niederdruck-Ladeluftkuhler, Signal
+45AA Abgastemperatur vor Partikelfilter wahrend Regeneration, Plausibilitat
+45B1 Kuhlmitteltemperatursensor nach Niederdruck-Ladeluftkuhler, Plausibilitat
+45B2 Kuhlmitteltemperatursensor nach Niederdruck-Ladeluftkuhler, Bereich
+45B6 Kuhlmitteltemperatursensor nach Niederdruck-Ladeluftkuhler, Bereich
+45B7 Abgasruckfuhrraten-Regelung, Dynamik
+45B8 Abgasruckfuhrraten-Regelung, Dynamik
+45BC Abgasruckfuhr-Regelung, Dynamik
+45BD Abgasruckfuhr-Regelung, Dynamik
+45C1 Nacheinspritzung, Plausibilitat
+45C2 NOx-Sensor nach DeNOx-Kat, Plausibilitat
+45C3 NOx-Sensor vor DeNOx-Kat, Plausibilitat
+45C6 NOx-Sensor nach DeNOx-Kat, Plausibilitat Lambda
+45C7 NOx-Sensor vor DeNOx-Kat, Plausibilitat Lambda
+45C8 NOx-Sensor nach DeNOx-Kat, Plausibilitat Lambda
+45D1 NOx-Sensor vor DeNOx-Kat, Plausibilitat Lambda
+45D2 NOx-Sensor nach DeNOx-Kat, Plausibilitat Lambda
+45D3 NOx-Sensor vor DeNOx-Kat, Plausibilitat Lambda
+45D6 NOx-Sensor nach DeNOx-Kat, Plausibilitat Lambda
+45D7 NOx-Sensor vor DeNOx-Kat, Plausibilitat Lambda
+45D8 NOx-Sensor nach DeNOx-Kat, Plausibilitat Lambda
+45E1 NOx-Sensor vor DeNOx-Kat, Plausibilitat Lambda
+45E2 NOx-Sensor nach DeNOx-Kat, Plausibilitat Lambda
+45E6 NOx-Sensor vor DeNOx-Kat, Plausibilitat Lambda
+45E7 NOx-Sensor nach DeNOx-Kat, Plausibilitat Lambda
+45E8 NOx-Sensor vor DeNOx-Kat, Plausibilitat Lambda
+45F1 Reduktionsmittel-Fordermodul Heizung, Ansteuerung
+4600 Raildruck-Plausibilitat druckgeregelt
+4601 Reduktionsmittel-Fordermodul Heizung, Ansteuerung
+4602 Reduktionsmittel-Druckleitung Heizung, Ansteuerung
+4603 Reduktionsmittel-Druckleitung Heizung, Ansteuerung
+4604 Reduktionsmittel-Aktivtank Fullstandssensor, Plausibilitat
+4607 Luftmassenmesser, Driftkompensation
+4608 Luftmassenmesser, Driftkompensation
+4609 Reduktionsmittel-Heizung, Plausibilitat
+460E Reduktionsmittel-Aktivtank Temperatur, Plausibilitat
+4610 Raildruck-Plausibilitat druckgeregelt
+4611 Versorgungsspannung Luftmassenmesser
+4612 Lambdaregelung, Plausibilitat
+4613 Lambdaregelung, Plausibilitat
+4618 Umgebungsdrucksensor (im Steuergerat verbaut)
+4620 Raildruck-Plausibilitat druckgeregelt
+4621 Lambdaregelung, Plausibilitat
+4622 LIN Bus, Kommunikation
+4628 Partikelfiltersystem
+462A Zusatzkuhlmittelpumpe, Diagnoseruckmeldung
+462B Zusatzkuhlmittelpumpe, Diagnoseruckmeldung
+4630 Raildruck-Plausibilitat druckgeregelt
+4631 Zusatzkuhlmittelpumpe, Diagnoseruckmeldung
+4633 Zusatzkuhlmittelpumpe, Diagnoseruckmeldung
+4634 Partikelfiltersystem
+4635 Zusatzkuhlmittelpumpe, Diagnoseruckmeldung
+4636 Zusatzkuhlmittelpumpe, Diagnoseruckmeldung
+4638 Botschaft (DIENSTE-Verbraucherstatus, 0x580-0x5FF)
+4639 Partikelfiltersystem
+463E Reduktionsmittel Drucksensor, Plausibilitat
+4640 Raildruck-Plausibilitat druckgeregelt
+4642 Zusatzkuhlmittelpumpe, Diagnoseruckmeldung
+4644 Botschaft (VERZOEGERUNG_ANF_EMF, 0xAE)
+4649 Botschaft (VERZOEGERUNG_ANF_EMF, 0xAE)
+464A Drosselklappe, Positionsregelung
+464B Drosselklappe, Positionsregelung
+464C Botschaft (VRS_AUWP_LIN, 0x3A, LIN)
+464D Botschaft (ST_AUWP_LIN, 0x38, LIN)
+464E Botschaft (VERZOEGERUNG_ANF_EMF, 0xAE)
+464F Botschaft (VERZOEGERUNG_ANF_EMF, 0xAE)
+4654 DDE-Steuergerat intern (MoCSOPPSIniTimeOut)
+4656 DDE-Steuergerat intern (LSU SPI)
+4659 DDE-Steuergerat intern (MoCSOPOSTimeOut)
+465B Botschaft (GETRIEBEDATEN_4, 0x10A)
+465C Botschaft (GETRIEBEDATEN_4, 0x10A)
+465D Botschaft (GETRIEBEDATEN_4, 0x10A)
+465E DDE-Steuergerat intern (MoCSOPErrSPI)
+465F DDE-Steuergerat intern (MoCSOPErrRespTime)
+4660 Versorgungsspannung
+4661 Versorgungsspannung
+4662 Botschaft (GETRIEBEDATEN_4, 0x10A)
+4663 Bypassklappe Niederdruck-Verdichter, Ansteuerung
+4664 DDE-Steuergerat intern (MoCSOPErrMMRespByte)
+4665 Partikelfiltersystem
+4666 Partikelfiltersystem
+4667 Partikelfiltersystem
+4668 Ladedrucksteller Hochdruck-Verdichter 2 (VNT 2)
+4669 DDE-Steuergerat intern (IVHFreeInjPlcErr)
+466C Ladedrucksteller Hochdruck-Verdichter 2 (VNT 2), Ansteuerung
+466D Ladedrucksteller Hochdruck-Verdichter 2 (VNT 2)
+4670 Speisespannung 1
+4672 Ladedrucksteller Hochdruck-Verdichter 2 (VNT 2), Statusleitung
+4673 Ladedrucksteller Hochdruck-Verdichter 2 (VNT 2), Statusleitung
+4674 Einspritzmengenuberwachung (FMO)
+4675 Ladedrucksteller Hochdruck-Verdichter 2 (VNT 2)
+4676 Ladedrucksteller Hochdruck-Verdichter 2 (VNT 2), Ansteuerung
+4677 Drosselklappensteller
+4678 Batteriezustandserkennung (Layer_BZETE)
+4679 Einspritzmengenuberwachung (FMO)
+467C Intelligenter Batteriesensor (Layer_IBSNPL)
+467D Dummyfehler 2
+4680 Speisespannung 2
+4682 Intelligentes Starter-Generator-Cluster
+4683 Intelligenter Batteriesensor (Layer_IBSWUSC)
+4684 Drallklappensteller, Positionsregelung
+4685 Intelligenter Batteriesensor (Layer_IBSWUOP)
+4686 Generator (Layer_ISGGENBUS)
+4687 Drosselklappensteller
+4688 Generator (Layer_ISGGENEL)
+4689 Drallklappensteller, Positionsregelung
+468C Generator (Layer_ISGGENHT)
+468D Generator (Layer_ISGGENELB)
+4690 Speisespannung 3
+4692 Generator (Layer_ISGGENUP)
+4693 Generator (Layer_ISGGENSUL)
+4695 Generator (Layer_ISGGENME)
+4696 Starter-Generator im Riemen (Layer_ISGSGRBUS)
+4697 Drosselklappensteller
+4698 Starter-Generator im Riemen (Layer_ISGSGRELB)
+469A Starter-Generator im Riemen (Layer_ISGSGREL)
+469B Starter-Generator im Riemen (Layer_ISGSGRME)
+469C Starter-Generator im Riemen (Layer_ISGSGRHT)
+46A4 NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx
+46A5 Starter-Generator im Riemen (Layer_ISGSGRMSAHWL)
+46A6 Starter-Generator im Riemen (Layer_ISGSGRMSAPD)
+46A7 Drallklappensteller
+46A8 Starter-Generator im Riemen (Layer_ISGSGRMSATD)
+46A9 NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx
+46AA Drosselklappensteller Position, Langzeit-Drift
+46AB Starter-Generator im Riemen (Layer_ISGSGRUP)
+46AC Starter-Generator im Riemen (Layer_ISGSGRSUL)
+46AD Starter-Generator im Riemen (Layer_ISGSGRSENS)
+46AE NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx
+46AF Reduktionsmittel Umschaltventil, Ansteuerung
+46B4 NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx
+46B5 Motor-Start-Stop-Automatik MSA, Sicherheitskonzept (Layer_MSASIKO)
+46B6 Umluftklappe Hochdruck-Verdichter 2, Ansteuerung
+46B7 Drallklappensteller
+46B8 Umluftklappe Hochdruck-Verdichter 2, Ansteuerung
+46B9 NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx
+46BA Drosselklappensteller Position, Kurzzeit-Drift
+46BB Bypassklappe Niederdruck-Verdichter, Ansteuerung
+46BC Umluftklappe Hochdruck-Verdichter 2, Ansteuerung
+46BD Umluftklappe Hochdruck-Verdichter 2, Ansteuerung
+46BE NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx
+46BF Reduktionsmittel Umschaltventil, Ansteuerung
+46C0 DDE-Steuergerat intern (MoCComErrCnt)
+46C1 DDE-Steuergerat intern (MoCComSPI)
+46C3 Bypassklappe Niederdruck-Verdichter, Ansteuerung
+46C4 Reduktionsmittel-Druckleitung Heizung, Ansteuerung
+46C5 Bypassklappe Niederdruck-Verdichter, Ansteuerung
+46C6 Ladedrucksteller Hochdruck-Verdichter 2 (VNT 2), Ansteuerung
+46C7 Drallklappensteller
+46C8 Ladedrucksteller Hochdruck-Verdichter 2 (VNT 2), Ansteuerung
+46C9 Reduktionsmittel-Druckleitung Heizung, Ansteuerung
+46CE Reduktionsmittel-Druckleitung Heizung, Ansteuerung
+46CF Reduktionsmittel Umschaltventil, Ansteuerung
+46D4 Reduktionsmittel-Aktivtank Heizungsdiagnose, Signal
+46D5 Verdichter-Bypassklappe, Ansteuerung
+46D6 Verdichter-Bypassklappe, Ansteuerung
+46D7 Verdichter-Bypassklappe, Ansteuerung
+46D8 Verdichter-Bypassklappe, Ansteuerung
+46D9 Reduktionsmittel-Aktivtank Heizungsdiagnose, Signal
+46DE Reduktionsmittel-Druckleitung Heizungsdiagnose, Signal
+46DF Reduktionsmittel-Druckleitung Heizungsdiagnose, Signal
+46E1 Dummyfehler (DFC_INVALID)
+46E2 Ladedrucksteller Hochdruck-Verdichter 2 (VNT 2), Ansteuerung
+46E4 Reduktionsmittel-Aktivtank Heizung, Ansteuerung
+46E5 Wastegate-Ventil, Ansteuerung
+46E6 Nacheinspritzmenge 1, Plausibilitat
+46E7 Nacheinspritzmenge 2, Plausibilitat
+46E8 DeNOx-System, Effizienz
+46E9 Reduktionsmittel-Aktivtank Heizung, Ansteuerung
+46EB Reduktionsmittel Umpumpeinheit
+46EE Reduktionsmittel-Aktivtank Heizung, Ansteuerung
+46F2 DeNOx-System, Funktion
+46F3 Reduktionsmittel-Passivtank Fullstand
+46F4 Reduktionsmittel-Aktivtank Temperatursensor, Signal
+46F6 Wastegate-Ventil, Ansteuerung
+46F9 Reduktionsmittel-Aktivtank Temperatursensor, Signal
+46FE xDFC_UTnkTSig
+4702 Intelligenter Batteriesensor (Layer_IBSU)
+4704 Reduktionsmittel Drucksensor, Signal
+4706 Intelligenter Batteriesensor (Layer_IBST)
+4707 Wastegate-Ventil, Ansteuerung
+4708 Wastegate-Ventil, Ansteuerung
+4709 Reduktionsmittel Drucksensor, Signal
+470B Intelligenter Batteriesensor (Layer_IBSSYS)
+470C Intelligenter Batteriesensor (Layer_IBSI)
+470E xDFC_SigUPmpP
+4711 DDE-Steuergerat intern (MoCSOPMM)
+4712 DDE-Steuergerat intern (MoCSOPUpLi)
+4713 DDE-Steuergerat intern (MoCSOPLoLi)
+4714 Abgastemperatursensor vor SCR-Kat, Signal
+4716 Dummyfehler 1
+4719 Abgastemperatursensor vor SCR-Kat, Signal
+471C Intelligenter Batteriesensor (Layer_IBSELIN)
+4722 Powermanagement (Layer_AEPVERBRED)
+4724 NOx-Sensor nach DeNOx-Kat, Plausibilitat Lambda
+4729 NOx-Sensor nach DeNOx-Kat, Plausibilitat Lambda
+472C Powermanagement (Layer_AEPUSPG)
+472D Powermanagement (Layer_AEPUESPG)
+472E NOx-Sensor nach DeNOx-Kat, Bereich NOx
+472F NOx-Sensor nach DeNOx-Kat, Bereich NOx
+4730 Mengenregelventil Stromregelung
+4731 Mengenregelventil Stromregelung
+4733 Powermanagement, Batterieuberwachung (Layer_AEPTIEFENTL)
+4737 Powermanagement, Ruhestromuberwachung (Layer_AEPRUHVERL)
+4738 Powermanagement (Layer_AEPBNS)
+4740 DDE-Steuergerat intern (MoFOvR)
+4741 Relais Vorforderpumpe, Ansteuerung
+4742 Lambdasonde, Plausibilitat
+4743 Lambdasonde nach Kat, Plausibilitat
+4744 NOx-Sensor nach DeNOx-Kat, Signal NOx, binares Lambda, lineares Lambda oder Heizung
+4746 DeNOx-System, Warn- und Abschaltszenario
+4748 DeNOx-System, Warn- und Abschaltszenario
+4749 NOx-Sensor nach DeNOx-Kat, Signal NOx, binares Lambda, lineares Lambda oder Heizung
+474C DeNOx-System, Warn- und Abschaltszenario
+474D Ladeluftkuhler, Plausibilitat
+474E NOx-Sensor nach DeNOx-Kat, Plausibilitat
+474F NOx-Sensor vor DeNOx-Kat, Plausibilitat
+4751 Ladedrucksteller Position, Kurzzeit-Drift
+4752 Ladedrucksteller, Positionsregelung
+4754 NOx-Sensor vor DeNOx-Kat, Bereich NOx
+4755 Ladedrucksteller, Positionsregelung
+4756 Ladedrucksteller, Plausibilitat
+4758 Ladedrucksteller Position, Langzeit-Drift
+4759 NOx-Sensor vor DeNOx-Kat, Bereich NOx
+475C DDE-Steuergerat intern (TECUSPIErr)
+475D Nullgangsensor, Plausibilitat (Layer_NGPLAUS)
+475E NOx-Sensor vor DeNOx-Kat, Signal NOx, binares Lambda, lineares Lambda oder Heizung
+475F NOx-Sensor vor DeNOx-Kat, Signal NOx, binares Lambda, lineares Lambda oder Heizung
+4760 Olniveau (Layer_MOELNIV)
+4764 NOx-Sensor vor DeNOx-Kat, Bereich lineares Lambda
+4769 NOx-Sensor vor DeNOx-Kat, Bereich lineares Lambda
+476E NOx-Sensor vor DeNOx-Kat, Plausibilitat Lambda
+476F NOx-Sensor vor DeNOx-Kat, Plausibilitat Lambda
+4774 Niederdruck Abgasruckfuhrsteller Position, Langzeit-Drift
+4779 Niederdruck Abgasruckfuhrsteller Position, Kurzzeit-Drift
+477E NOx-Sensor vor DeNOx-Kat, Bereich binares Lambda
+477F NOx-Sensor vor DeNOx-Kat, Bereich binares Lambda
+4780 DDE-Steuergerat intern (MoCADCTst)
+4784 Niederdruck Abgasruckfuhrsteller Positionssensor, Signal
+4789 Niederdruck Abgasruckfuhrsteller Positionssensor, Signal
+478E Niederdruck Abgasruckfuhrventil, Plausibilitat
+478F Niederdruck Abgasruckfuhrventil, Plausibilitat
+4794 Niederdruck Abgasruckfuhrsteller, Ansteuerung
+4799 Niederdruck Abgasruckfuhrsteller, Ansteuerung
+479E Niederdruck Abgasruckfuhrsteller, Ansteuerung
+479F Niederdruck Abgasruckfuhrventil, Plausibilitat
+47A4 Niederdruck Abgasruckfuhrsteller Ausgang 2 (DC-), Ansteuerung
+47A9 Niederdruck Abgasruckfuhrsteller, Ansteuerung
+47AE Niederdruck Abgasruckfuhrsteller, Ansteuerung
+47AF Niederdruck Abgasruckfuhrsteller, Ansteuerung
+47B4 Niederdruck Abgasruckfuhrsteller, Ansteuerung
+47B9 Niederdruck Abgasruckfuhrsteller Ausgang 1 (DC+), Ansteuerung
+47BE Niederdruck Abgasruckfuhrsteller Ausgang 2 (DC-), Ansteuerung
+47BF Niederdruck Abgasruckfuhrsteller Ausgang 1 (DC+), Ansteuerung
+47C4 Niederdruck Abgasruckfuhrsteller Positionsregelung
+47C9 Niederdruck Abgasruckfuhrsteller Positionsregelung
+47CE Niederdruck Abgasruckfuhrsteller, Ansteuerung
+47CF Niederdruck Abgasruckfuhrsteller, Ansteuerung
+47E4 Reduktionsmittel Forderpumpe, Ansteuerung
+47E9 Reduktionsmittel Forderpumpe, Ansteuerung
+47EE Reduktionsmittel Forderpumpe, Ansteuerung
+47EF Reduktionsmittel Forderpumpe, Ansteuerung
+47F4 Reduktionsmittel Dosierventil, Ansteuerung
+47F9 Reduktionsmittel Dosierventil, Ansteuerung
+47FE Reduktionsmittel Dosierventil, Ansteuerung
+47FF Reduktionsmittel Dosierventil, Ansteuerung
+4804 Reduktionsmittel Druckaufbau, Plausibilitat
+4809 Reduktionsmittel Druckabbau, Plausibilitat
+480A Partikelfiltersystem
+480B TD-Drehzahlsignal, Ansteuerung
+480C Ladedrucksteller, Ansteuerung
+480D Ladedrucksteller, Ansteuerung
+480F Botschaft (NOx-Sensor nach DeNOx-Kat, 0x130, Sensor-CAN)
+4811 Ladedrucksteller, Ansteuerung
+4812 Ladedrucksteller Ausgang 2 (DC-), Ansteuerung
+4813 Ladedrucksteller Ausgang 1 (DC-), Ansteuerung
+4814 DDE-Steuergerat intern (R2S2_MscComm1)
+4815 Ladedrucksteller Ausgang 2 (DC+), Ansteuerung
+4817 Ladedrucksteller Ausgang 1 (DC+), Ansteuerung
+4818 Ladedrucksteller, Ansteuerung
+4819 DDE-Steuergerat intern (R2S2_MscComm2)
+481A Partikelfiltersystem
+481B Ladedrucksteller, Ansteuerung
+481C Ladedrucksteller, Ansteuerung
+481D Ladedrucksteller (VNT), Statusleitung
+481F Botschaft (NOx-Sensor vor DeNOx-Kat, 0x135, Sensor-CAN)
+4820 Klimaleistungsausgang, Ansteuerung
+4821 Klimaleistungsausgang, Ansteuerung
+4822 Klimaleistungsausgang, Ansteuerung
+4823 Klimaleistungsausgang, Ansteuerung
+4824 Botschaft (ANF_RADMOM_PT, 0xBF)
+4825 Ladedrucksteller (VNT), Statusleitung
+4827 Ladedrucksteller (VNT)
+4828 Ladedrucksteller (VNT), Ansteuerung
+4829 Botschaft (ANF_RADMOM_PT, 0xBF)
+482A Energiesparmode aktiv
+482B Energiesparmode aktiv
+482C Energiesparmode aktiv
+482D Ladedrucksteller (VNT)
+482E Botschaft (ANF_RADMOM_PT, 0xBF)
+482F Botschaft (ANF_RADMOM_PT, 0xBF)
+4830 Ansauglufttemperatursensor
+4831 Ansauglufttemperatursensor
+4833 Ladedrucksteller (VNT)
+4834 Botschaft (DREHMOMENT_ANF_DKG, 0xB8)
+4835 Ladedrucksteller, Statusleitung
+4837 Ladedrucksteller, Statusleitung
+4838 Ladedrucksteller
+4839 Botschaft (DREHMOMENT_ANF_DKG, 0xB8)
+483A Ladedrucksteller, Ansteuerung
+483B Ladedrucksteller
+483C Ladedrucksteller
+483D Drosselklappensteller
+483E Botschaft (DREHMOMENT_ANF_DKG, 0xB8)
+483F Botschaft (DREHMOMENT_ANF_DKG, 0xB8)
+4840 Ladedrucksteller
+4842 Ladedrucksteller, Ansteuerung
+4843 Ladedrucksteller
+4844 Botschaft (GETRIEBEDATEN_3, 0x3B1)
+4845 Ladedrucksteller
+4847 DDE-Steuergerat intern (MonUMinSupply2)
+4848 DDE-Steuergerat intern (MonUMaxSupply2)
+4849 Botschaft (GETRIEBEDATEN_3, 0x3B1)
+484B NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx
+484C NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx
+484D Drallklappensteller
+484E Botschaft (GETRIEBEDATEN_3, 0x3B1)
+484F Botschaft (GETRIEBEDATEN_3, 0x3B1)
+4851 Abgasruckfuhr-Kuhler, Plausibilitat
+4852 Klimadrucksensor, Signal
+4853 Klimadrucksensor, Signal
+4854 Motorprozessgrossen
+4855 Elektrolufter 2, Ansteuerung
+4858 Elektrolufter 2, Ansteuerung
+485A AGR-Kuhler Bypassklappe, Ansteuerung
+485B AGR-Kuhler Bypassklappe, Ansteuerung
+485C AGR-Kuhler Bypassklappe, Ansteuerung
+485D AGR-Kuhler Bypassklappe, Ansteuerung
+4860 Elektrolufter 2, Ansteuerung
+4861 Elektrolufter 2, Ansteuerung
+4862 Luftsystem, Luft- zu AGR-Massenstrom Plausibilitat
+4865 Luftsystem, Luft- zu AGR-Massenstrom Plausibilitat
+4868 Luftsystem, Luft- zu AGR-Massenstrom Plausibilitat
+486A Luftsystem, Luft- zu AGR-Massenstrom Plausibilitat
+486B NOx-Sensor vor DeNOx-Kat, Plausibilitat
+486C NOx-Sensor nach DeNOx-Kat, Plausibilitat
+4871 NOx-Sensor vor DeNOx-Kat, Plausibilitat
+4872 NOx-Sensor nach DeNOx-Kat, Plausibilitat
+4873 Abgasruckfuhr-Kuhlung, Plausibilitat
+487E Abgasruckfuhrventil, Plausibilitat
+4894 TD-Drehzahlsignal, Ansteuerung
+4899 TD-Drehzahlsignal, Ansteuerung
+489E TD-Drehzahlsignal, Ansteuerung
+48A0 Ladedrucksteller (VNT) Position, Kurzzeit-Drift
+48A1 Ladedrucksteller (VNT), Positionsregelung
+48A5 Botschaft (VEH_MOD, 0x315)
+48A6 Botschaft (VEH_MOD, 0x315)
+48A7 Botschaft (VEH_MOD, 0x315)
+48A8 Botschaft (VEH_MOD, 0x315)
+48A9 Raildrucksensor, Plausibilitat
+48B0 Ladedrucksteller (VNT), Positionsregelung
+48B1 Ladedrucksteller (VNT), Plausibilitat
+48B4 Bremsunterdrucksensor, Plausibilitat
+48B8 Ladedrucksteller (VNT) Position, Langzeit-Drift
+48BA Ladedrucksteller (VNT), Ansteuerung
+48BB Ladedrucksteller (VNT), Ansteuerung
+48BD Ladedrucksteller (VNT), Ansteuerung
+48BF Niederdruck Abgasruckfuhrventil, Plausibilitat
+48C0 Ladedrucksteller (VNT) Ausgang 2 (DC-), Ansteuerung
+48C1 Ladedrucksteller (VNT) Ausgang 1 (DC-), Ansteuerung
+48C8 Ladedrucksteller (VNT) Ausgang 2 (DC+), Ansteuerung
+48CC Ladedrucksteller (VNT) Ausgang 1 (DC+), Ansteuerung
+48CD Ladedrucksteller (VNT), Ansteuerung
+48D0 Abgasdrucksensor vor Turbine, Plausibilitat
+48D1 Abgasdrucksensor vor Turbine, Plausibilitat
+48D8 Ladedrucksteller (VNT), Ansteuerung
+48DC Ladedrucksensor, Plausibilitat
+48DD Ladedrucksensor, Plausibilitat
+48E0 Umgebungsdrucksensor (im Steuergerat verbaut), Plausibilitat
+48E1 Umgebungsdrucksensor (im Steuergerat verbaut), Plausibilitat
+48E4 DDE-Steuergerat intern (MoCADCNTP)
+48E8 Ladedrucksteller (VNT), Ansteuerung
+48EC Drucksensoren, Plausibilitat
+48ED Ansauglufttemperatursensor, Plausibilitat
+48EF NOx-Sensoren, Anfragemodus
+48F1 Ladedrucksteller (VNT)
+48F2 DDE-Steuergerat intern (Antriebsstrang CAN-Bus)
+48F5 Ladedrucksteller (VNT), Ansteuerung
+48F6 Ladedrucksteller (VNT)
+48F8 Ladedrucksteller (VNT)
+48FA Ladedrucksteller (VNT)
+48FB Ladedrucksteller (VNT), Positionssensor oder Statusleitung
+48FC Ladedrucksteller (VNT), Positionssensor oder Statusleitung
+48FE Ansauglufttemperatursensor, Plausibilitat
+4901 Ladedrucksteller (VNT)
+4902 Ladedrucksteller (VNT)
+4903 Ladedrucksteller (VNT), Ansteuerung
+4905 Raildruckregelungsmodus, Plausibilitat
+4906 Drehzahlsensor Getriebe, Plausibilitat
+4908 Reduktionsmittel Tankfullstand
+4909 Mengendriftkompensation zurucksetzen
+490A Olzustandssensor, Plausibilitat
+490C Olzustandssensor, Signal
+490D Olzustandssensor, Plausibilitat
+4910 CAN-Bus B
+4911 Olzustandssensor, Signal
+4914 DDE-Steuergerat intern (MoFDCS)
+4915 Olzustandssensor, Plausibilitat
+4916 Olzustandssensor, Signal
+4917 Injektoren Bank 1, Ladeschalter
+4918 Oltemperatursensor, Plausibilitat
+491A Oltemperatursensor, Signal
+491B Olniveausensor, Plausibilitat
+491D Olniveausensor, Plausibilitat
+491F Injektor Zylinder 6, Ansteuerung
+4921 Olniveausensor, Signal
+4922 NOx-Sensor vor DeNOx-Kat, Plausibilitat Heizung
+4923 NOx-Sensor vor DeNOx-Kat, Plausibilitat
+4924 Injektor Zylinder 5, Ansteuerung
+4926 NOx-Sensor nach DeNOx-Kat, Plausibilitat Heizung
+4927 NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx
+4928 NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx
+4929 Injektor Zylinder 4, Ansteuerung
+492C Reduktionsmittel-Aktivtank Temperatursensor, Plausibilitat
+492D Reduktionsmittel-Aktivtank Temperatursensor, Signal
+492E Injektor Zylinder 3, Ansteuerung
+492F Injektor Zylinder 2, Ansteuerung
+4931 Reduktionsmittel Umpumpeinheit
+4934 Injektor Zylinder 1, Ansteuerung
+493B Botschaft (DIENSTE-ID2=8 Powermanagement Standverbraucher, 0x580-0x5FF)
+493F Vorforderdrucksensor, Signal
+4941 DDE-Steuergerat intern (MoCSOPErrNoChk)
+4944 Vorforderdrucksensor, Signal
+4945 Botschaft (DIENSTE-ID2=19 Anforderung MSA Funktion, 0x580-0x5FF)
+4946 Botschaft (DIENSTE-ID2=21 Anforderung Stufe Elektrolufter, 0x580-0x5FF)
+4949 Gluhsteuergerat, Diagnoseruckmeldung
+494A Gluhsteuergerat, Diagnoseruckmeldung
+4951 Reduktionsmittel Dosierung, Freigabe
+4952 Reduktionsmittel Druckregelung, Plausibilitat
+4953 Reduktionsmittel Forderpumpe
+4954 DDE-Steuergerat intern (IVPSplyDCDCOff_0)
+4955 NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx
+4956 NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx
+4958 Reduktionsmittel-Aktivtank Forderbecher Heizungsdiagnose, Signal
+4959 DDE-Steuergerat intern (IVPSplyDCDCOff_1)
+495C Reduktionsmittel-Aktivtank Forderbecher Heizungsdiagnose, Signal
+495D Reduktionsmittel-Aktivtank Forderbecher Heizung, Ansteuerung
+4961 Reduktionsmittel-Aktivtank Forderbecher Heizung, Ansteuerung
+4962 Reduktionsmittel-Aktivtank Forderbecher Heizung, Ansteuerung
+4963 Reduktionsmittel-Aktivtank Forderbecher Heizung
+4965 Reduktionsmittel-Aktivtank Forderbecher Heizung
+4966 Reduktionsmittel-Aktivtank Forderbecher Heizung
+4968 Reduktionsmittel-Druckleitung Heizung
+496B NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx
+496C NOx-Sensor nach DeNOx-Kat, Plausibilitat NOx
+496D NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx
+4976 NOx-Sensor vor DeNOx-Kat, Plausibilitat NOx
+4977 Reduktionsmittel-Aktivtank Forderbecher Heizung
+4979 Freigabeleitung zum CAS, Ansteuerung
+497B Botschaft (OBDSensDiag, 0x580-0x5FF ID2=140)
+497C Ladedrucksensor, Plausibilitat
+497D Abgasdrucksensor vor Turbine, Plausibilitat
+497E Botschaft (STAT_GANG_RUECKWAERTS, 0x3B0)
+497F Botschaft (STAT_GANG_RUECKWAERTS, 0x3B0)
+4986 Abgastemperatursensor vor Katalysator, Signal
+4987 Abgastemperatursensor vor Katalysator, Signal
+4988 Abgastemperatursensor vor Kat, Plausibilitat
+498B Abgastemperatursensor nach Niederdruck-Abgasruckfuhrkuhler, Bereich
+498C Abgastemperatursensor nach Niederdruck-Abgasruckfuhrkuhler, Bereich
+4990 Abgasdrucksensor vor Turbine, Plausibilitat
+4991 Botschaft (STAT_KOMBI, 0x1B4)
+4992 Botschaft (STAT_KOMBI, 0x1B4)
+4993 Botschaft (STAT_KOMBI, 0x1B4)
+4995 Drehzahlsensor Getriebe, Plausibilitat
+4996 Drehzahlsensor Getriebe, Signal
+4998 Drehzahlsensor Getriebe, Signal
+499B Lambdasonde nach Kat
+499C Lambdasonde
+49A2 Botschaft (A_TEMP_RELATIVZEIT, 0x310)
+49A3 Botschaft (A_TEMP_RELATIVZEIT, 0x310)
+49A5 LIN Bus, Kommunikation
+49A6 LIN Bus, Kommunikation
+49AB Kupplung, Plausibilitat (Layer_CLTPRTS3)
+49B7 Botschaft (STAT_EKP, 0x335)
+49B8 Botschaft (STAT_EKP, 0x335)
+49BE Drallklappe, Plausibilitat
+49C9 DDE-Steuergerat intern (MoCROMErrXPg)
+49CD Kraftstoff-Fullstandssensor 2, Signal
+49D0 Kraftstoff-Fullstandssensor 2, Signal
+49D1 Kraftstoff-Fullstandssensor 1, Signal
+49D4 Raildruckregelventil, Ansteuerung
+49D5 Kraftstoff-Fullstandssensor 1, Signal
+49D9 Abgasgegendruck nach Turbine, Plausibilitat
+49DC Reduktionsmittel-Aktivtank Heizung
+49DD Reduktionsmittel-Aktivtank Heizung
+49E1 Reduktionsmittel-Aktivtank Heizung
+49E2 Reduktionsmittel-Druckleitung Heizung
+49E4 Lambdasonde, Signal Pumpstrom, Nernstspannung oder virtuelle Masse
+49E5 Reduktionsmittel-Druckleitung Heizung
+49E6 Kraftstoff-Fullstandssensor 2, Bereich
+49E7 Drosselklappensteller
+49E8 Kraftstoff-Fullstandssensor 2, Bereich
+49EB Kraftstoff-Fullstandssensor 1, Bereich
+49EC Kraftstoff-Fullstandssensor 1, Bereich
+49ED Reduktionsmittel-Aktivtank Heizung
+49EF Lambdasonde, Signal Pumpstrom, Nernstspannung oder virtuelle Masse
+49F0 CAN-Bus C
+49F1 Sensor-CAN-Bus
+49F2 Botschaft (GESCHWINDIGKEIT_RAD, 0xCE)
+49F3 Botschaft (GESCHWINDIGKEIT_RAD, 0xCE)
+49F5 DDE-Steuergerat intern (LSU nach Kat SPI)
+49F6 Lambdasonde nach Kat, Nebenschlusserkennung
+49F7 Drallklappensteller
+49F9 DDE-Steuergerat intern (MonUMinSupply1)
+49FC DDE-Steuergerat intern (LSU nach Kat Referenzwiderstand)
+49FD DDE-Steuergerat intern (LSU nach Kat Referenzwiderstand)
+49FE DDE-Steuergerat intern (MonUMaxSupply1)
+49FF Gluhsteuergerat, Diagnoseruckmeldung
+4A00 Lambdasonde nach Kat, Druckkompensation
+4A01 Lambdasonde nach Kat, Druckkompensation
+4A02 Wake-up-Leitung
+4A03 Wake-up-Leitung
+4A04 Gluhsteuergerat, Diagnoseruckmeldung
+4A09 Gluhsteuergerat, Diagnoseruckmeldung
+4A0B Lambdasonde nach Kat
+4A0C Lambdasonde nach Kat
+4A0D Lambdasonde nach Kat
+4A0E Gluhsteuergerat, Diagnoseruckmeldung
+4A0F Gluhsteuergerat, Diagnoseruckmeldung
+4A10 Bitserielle Datenschnittstelle BSD
+4A11 Lambdasonde nach Kat
+4A12 Lambdasonde nach Kat
+4A14 Gluhstift Zylinder 6, Ansteuerung
+4A19 Gluhstift Zylinder 6, Ansteuerung
+4A1B Lambdasonde nach Kat
+4A1C DDE-Steuergerat intern (LSU nach Kat Kalibrierung)
+4A1D DDE-Steuergerat intern (LSU nach Kat Kalibrierung)
+4A1E Gluhstift Zylinder 6, Ansteuerung
+4A1F Gluhsteuergerat
+4A21 Lambdasonde nach Kat
+4A24 Gluhstift Zylinder 5, Ansteuerung
+4A29 Gluhstift Zylinder 5, Ansteuerung
+4A2A Lambdasonde nach Kat, Signal Pumpstrom, Nernstspannung oder virtuelle Masse
+4A2B Lambdasonde nach Kat, Signal Pumpstrom, Nernstspannung oder virtuelle Masse
+4A2D DDE-Steuergerat intern (LSU nach Kat SPI)
+4A2E Gluhstift Zylinder 5, Ansteuerung
+4A2F Gluhsteuergerat
+4A34 Gluhstift Zylinder 4, Ansteuerung
+4A39 Gluhstift Zylinder 4, Ansteuerung
+4A3B Lambdasonde nach Kat
+4A3C Lambdasonde nach Kat
+4A3D Lambdasonde nach Kat, Signal virtuelle Masse
+4A3E Gluhstift Zylinder 4, Ansteuerung
+4A3F Gluhsteuergerat
+4A44 Gluhstift Zylinder 3, Ansteuerung
+4A49 Gluhstift Zylinder 3, Ansteuerung
+4A4B Lambdasonde nach Kat, Signal Pumpstrom
+4A4C Lambdasonde nach Kat, Signal Nernstspannung
+4A4D Lambdasonde nach Kat, Heizung
+4A4E Gluhstift Zylinder 3, Ansteuerung
+4A4F Gluhsteuergerat
+4A52 Lambdasonde nach Kat, Heizung
+4A53 Lambdasonde nach Kat, Ansteuerung Heizung
+4A54 Gluhstift Zylinder 2, Ansteuerung
+4A59 Gluhstift Zylinder 2, Ansteuerung
+4A5B Lambdasonde nach Kat, Ansteuerung Heizung
+4A5C Lambdasonde nach Kat, Ansteuerung Heizung
+4A5D Lambdasonde nach Kat, Ansteuerung Heizung
+4A5E Gluhstift Zylinder 2, Ansteuerung
+4A5F Gluhsteuergerat
+4A64 Gluhstift Zylinder 1, Ansteuerung
+4A69 Gluhstift Zylinder 1, Ansteuerung
+4A6B Lambdasonde nach Kat
+4A6D DDE-Steuergerat intern (IVPSplyStopDCDC_1)
+4A6E Gluhstift Zylinder 1, Ansteuerung
+4A6F Gluhsteuergerat
+4A70 Kennfelder PhyMod_trq2qBasX_MAP falsch appliziert
+4A71 DDE-Steuergerat intern (IVPSplyStopDCDC_0)
+4A72 Drehzahlbegrenzung bei stehendem Fahrzeug
+4A74 Botschaft (ST_GSG_LIN, 0x18, LIN)
+4A79 Botschaft (ERR_ST_GSG_LIN, 0x17, LIN)
+4A7D Drehmomentuberwachung DCC
+4A7E Gluhsteuergerat, Diagnoseruckmeldung
+4A7F Gluhsteuergerat, Diagnoseruckmeldung
+4A89 Botschaft (GETRIEBEDATEN, 0xBA)
+4A8E DDE-Steuergerat intern (Injektor Zylinder 1, Entladezeitregelung)
+4A8F DDE-Steuergerat intern (Injektor Zylinder 2, Entladezeitregelung)
+4A91 Kupplung, Plausibilitat (Layer_CLTPRTS2)
+4A94 DDE-Steuergerat intern (Injektor Zylinder 3, Entladezeitregelung)
+4A95 Kupplung, Plausibilitat (Layer_CLTPRTS1)
+4A99 DDE-Steuergerat intern (Injektor Zylinder 4, Entladezeitregelung)
+4A9C Generator
+4A9E DDE-Steuergerat intern (Injektor Zylinder 5, Entladezeitregelung)
+4A9F DDE-Steuergerat intern (Injektor Zylinder 6, Entladezeitregelung)
+4AA4 DDE-Steuergerat intern (Injektor Zylinder 1, Spannungsregelung)
+4AA6 DDE-Steuergerat intern (MoFVSS)
+4AA7 Botschaft (STAT_ANHAENGER, 0x2E4)
+4AA8 Botschaft (STAT_ANHAENGER, 0x2E4)
+4AA9 DDE-Steuergerat intern (Injektor Zylinder 2, Spannungsregelung)
+4AAA Abgastemperatursensor 6, Plausibilitat
+4AAB Abgastemperatursensor 5, Plausibilitat
+4AAD Abgastemperatursensor vor SCR-Kat, Plausibilitat
+4AAE DDE-Steuergerat intern (Injektor Zylinder 3, Spannungsregelung)
+4AAF DDE-Steuergerat intern (Injektor Zylinder 4, Spannungsregelung)
+4AB1 Abgastemperatursensoren, Plausibilitat
+4AB2 Elektrischer Zuheizer
+4AB3 Abgastemperatursensor 6, Plausibilitat
+4AB4 DDE-Steuergerat intern (Injektor Zylinder 5, Spannungsregelung)
+4AB5 Abgastemperatursensor 5, Plausibilitat
+4AB6 Abgastemperatursensor 4, Plausibilitat
+4AB7 Botschaft (UHRZEIT_DATUM, 0x2F8)
+4AB8 Botschaft (UHRZEIT_DATUM, 0x2F8)
+4AB9 DDE-Steuergerat intern (Injektor Zylinder 6, Spannungsregelung)
+4ABA Abgastemperatursensor vor SCR-Kat, Plausibilitat
+4ABB Abgastemperatursensor vor Partikelfilter, Plausibilitat
+4ABC Olzustandssensor
+4ABD Abgastemperatursensor vor Kat, Plausibilitat
+4ABE DDE-Steuergerat intern (Injektor Zylinder 1, Ansteuerspannung)
+4ABF DDE-Steuergerat intern (Injektor Zylinder 2, Ansteuerspannung)
+4AC1 xDFC_EnhSRCMinT6ExhTMon
+4AC2 Elektrischer Zuheizer 2 (nv)
+4AC3 xDFC_EnhSRCMinT5ExhTMon
+4AC4 DDE-Steuergerat intern (Injektor Zylinder 3, Ansteuerspannung)
+4AC5 Olzustandssensor
+4AC9 DDE-Steuergerat intern (Injektor Zylinder 4, Ansteuerspannung)
+4ACA xDFC_EnhSRCMinT4ExhTMon
+4ACB xDFC_EnhSRCMaxT6ExhTMon
+4ACD xDFC_EnhSRCMaxT5ExhTMon
+4ACE DDE-Steuergerat intern (Injektor Zylinder 5, Ansteuerspannung)
+4ACF DDE-Steuergerat intern (Injektor Zylinder 6, Ansteuerspannung)
+4AD1 xDFC_EnhSRCMaxT4ExhTMon
+4AD2 Elektrischer Zuheizer 3 (nv)
+4AD4 DDE-Steuergerat intern (MoCSOPHwNoRdy)
+4AD5 Nullmengenadaption Injektor Zylinder 1
+4AD6 Nullmengenadaption Injektor Zylinder 1
+4ADA Raildruckregelventil, Ansteuerung
+4ADB Mengenregelventil, Ansteuerung
+4ADC NOx Speicherkat, Plausibilitat
+4ADE Drallklappe, Plausibilitat
+4AE0 E-Boxlufter, Ansteuerung
+4AE1 E-Boxlufter, Ansteuerung
+4AE2 E-Boxlufter, Ansteuerung
+4AE3 E-Boxlufter, Ansteuerung
+4AE4 Drallklappensteller, Ansteuerung
+4AE5 Nullmengenadaption Injektor Zylinder 2
+4AE6 Nullmengenadaption Injektor Zylinder 2
+4AE9 DDE-Steuergerat intern (EEP)
+4AEB NOx Speicherkat, Plausibilitat
+4AEC xDFC_NSCNOxStkRM
+4AED xDFC_NSCNOxSlipMax
+4AEE DDE-Steuergerat intern (EEP)
+4AEF Botschaft (GETRIEBEDATEN, 0xBA)
+4AF2 xDFC_NSCNOxDyn
+4AF4 Drallklappensteller Ausgang 1 (DC-), Ansteuerung
+4AF5 Nullmengenadaption Injektor Zylinder 3
+4AF6 Nullmengenadaption Injektor Zylinder 3
+4AF9 Drallklappensteller Ausgang 2 (DC-), Ansteuerung
+4AFA Bremsunterdrucksensor, Signal
+4AFB Bremsunterdrucksensor, Signal
+4AFE Drallklappensteller, Ansteuerung
+4AFF Drallklappensteller, Ansteuerung
+4B00 Steuergeratetemperatur
+4B04 Drallklappensteller, Ansteuerung
+4B05 Nullmengenadaption Injektor Zylinder 4
+4B06 Nullmengenadaption Injektor Zylinder 4
+4B09 Drallklappensteller, Ansteuerung
+4B0E Drallklappensteller Ausgang 1 (DC+), Ansteuerung
+4B0F Drallklappensteller Ausgang 2 (DC+), Ansteuerung
+4B12 Botschaft (GESCHWINDIGKEIT, 0x1A0)
+4B13 Botschaft (GESCHWINDIGKEIT, 0x1A0)
+4B14 Drallklappensteller, Ansteuerung
+4B15 Nullmengenadaption Injektor Zylinder 5
+4B16 Nullmengenadaption Injektor Zylinder 5
+4B19 Abgasruckfuhrsteller, Ansteuerung
+4B1A Kraftstofffilterheizung, Ansteuerung
+4B1B Kraftstofffilterheizung, Ansteuerung
+4B1C Kraftstofffilterheizung, Ansteuerung
+4B1D Kraftstofffilterheizung, Ansteuerung
+4B1E Abgasruckfuhrsteller, Ansteuerung
+4B1F Abgasruckfuhrsteller, Ansteuerung
+4B22 Elektrolufter
+4B24 Abgasruckfuhrsteller Ausgang 1 (DC+), Ansteuerung
+4B25 Nullmengenadaption Injektor Zylinder 6
+4B26 Nullmengenadaption Injektor Zylinder 6
+4B29 Abgasruckfuhrsteller Ausgang 2 (DC-), Ansteuerung
+4B2C Botschaft (BEDIENUNG_MSA, 0x195)
+4B2D Botschaft (BEDIENUNG_MSA, 0x195)
+4B2E Abgasruckfuhrsteller Ausgang 1 (DC+), Ansteuerung
+4B2F Abgasruckfuhrsteller Ausgang 2 (DC-), Ansteuerung
+4B31 Reduktionsmittel Forderpumpe
+4B32 Elektrolufter
+4B39 Abgasruckfuhrsteller, Ansteuerung
+4B3A NOx-Sensor nach DeNOx-Kat, Signal lineares Lambda
+4B3B NOx-Sensor nach DeNOx-Kat, Signal lineares Lambda
+4B3E Abgasruckfuhrsteller, Ansteuerung
+4B3F Abgasruckfuhrsteller, Ansteuerung
+4B41 NOx-Sensor nach DeNOx-Kat, Signal binares Lambda
+4B42 Elektrolufter
+4B43 NOx-Sensor nach DeNOx-Kat, Signal binares Lambda
+4B4A Botschaft (DREHMOMENT_ANF_STE, 0xB1)
+4B4B Botschaft (DREHMOMENT_ANF_STE, 0xB1)
+4B4C Botschaft (DREHMOMENT_ANF_STE, 0xB1)
+4B4D Botschaft (DREHMOMENT_ANF_STE, 0xB1)
+4B50 DDE-Steuergerat intern (Mengenabgleich)
+4B51 Reduktionsmittel-Heizungsrelais, Ansteuerung
+4B52 Reduktionsmittel-Heizungsrelais, Ansteuerung
+4B53 Reduktionsmittel-Heizungsrelais, Ansteuerung
+4B60 DDE-Steuergerat intern (Mengendriftkompensation)
+4B61 Reduktionsmittel-Heizungsrelais, Ansteuerung
+4B62 Reduktionsmittel-Passivtank Fullstandssensor, Plausibilitat
+4B63 Reduktionsmittel-Aktivtank Fullstand
+4B64 Motorol, kritische Olmasse
+4B69 Motorol, kritische Olmasse
+4B6A NOx-Sensor vor DeNOx-Kat, Plausibilitat
+4B6B Abgastemperatursensor vor DeNOx-Kat, Plausibilitat
+4B6C Motorentluftungsheizung, Ansteuerung
+4B6E Motorol, Zustand
+4B70 Motorentluftungsheizung, Ansteuerung
+4B72 Motorentluftungsheizung, Ansteuerung
+4B73 Motorentluftungsheizung, Ansteuerung
+4B74 Motorol, kritische Olviskositat
+4B79 Motorol, kritische Olviskositat
+4B7C Versorgungsspannung
+4B7D Versorgungsspannung
+4B7E Abgasdrucksensor vor Turbine, Signal
+4B7F Abgasdrucksensor vor Turbine, Signal
+4B81 Abgasruckfuhrraten-Regelung, Regelabweichung
+4B82 Abgasruckfuhrraten-Regelung, Regelabweichung
+4B83 Botschaft (NACHTANKMENGE, 0x311)
+4B8C Abgasruckfuhr-Regelung, Funktion
+4B8D Niederdruck-Abgasruckfuhr-Regelung
+4B90 Raildruckuberwachung bei Motorstart
+4B91 Oxidationskatalysator, Plausibilitat
+4B92 Abgastemperatursensor nach Niederdruck-Abgasruckfuhrkuhler, Plausibilitat
+4B93 Partikelfiltersystem
+4B94 Injektoren Bank 1, Ansteuerung
+4B99 Injektoren Bank 2, Ansteuerung
+4B9C Partikelfiltersystem, Plausibilitat
+4B9D Injektor Zylinder 4, Injektormengenabgleich
+4BA0 Ansauglufttemperatursensor, Signal
+4BA1 Ansauglufttemperatursensor, Signal
+4BA2 Injektor Zylinder 2, Injektormengenabgleich
+4BA3 Injektor Zylinder 6, Injektormengenabgleich
+4BA4 Injektoren, Spannungsmessung
+4BA5 Injektor Zylinder 3, Injektormengenabgleich
+4BA6 Injektor Zylinder 5, Injektormengenabgleich
+4BA8 Injektor Zylinder 1, Injektormengenabgleich
+4BA9 Injektoren, Spannungsmessung
+4BAB Reduktionsmittel-Aktivtank Fullstandssensor, Signal
+4BAC Reduktionsmittel-Aktivtank Fullstandssensor, Signal
+4BAD Reduktionsmittel-Aktivtank Fullstandssensor, Plausibilitat
+4BAE Injektor Zylinder 1, Ansteuerung
+4BAF Injektor Zylinder 2, Ansteuerung
+4BB2 NOx-Sensor vor DeNOx-Kat, Plausibilitat Nox
+4BB3 NOx-Sensor vor DeNOx-Kat, Plausibilitat Nox
+4BB4 Injektor Zylinder 3, Ansteuerung
+4BB9 Injektor Zylinder 4, Ansteuerung
+4BBA Partikelfiltersystem
+4BBC NOx-Sensor nach DeNOx-Kat, Plausibilitat Nox
+4BBD NOx-Sensor nach DeNOx-Kat, Plausibilitat Nox
+4BBE Injektor Zylinder 5, Ansteuerung
+4BBF Injektor Zylinder 6, Ansteuerung
+4BC0 Luftmassenmesser
+4BC1 Luftmassenmesser
+4BC2 Luftmassenmesser
+4BC3 Abgastemperaturregler, Plausibilitat
+4BC4 Injektor Zylinder 1, Ansteuerung
+4BC5 Ansauglufttemperatursensor (Referenzsignal fur Luftmassenmesser)
+4BC6 Ansauglufttemperatursensor (Referenzsignal fur Luftmassenmesser)
+4BC8 Abgastemperaturregler, Plausibilitat
+4BC9 Injektor Zylinder 2, Ansteuerung
+4BCA Diagnosemodus Kompressionstest
+4BCB Reduktionsmittel-Passivtank Fullstandssensor, Signal
+4BCC Reduktionsmittel-Passivtank Fullstandssensor, Signal
+4BCD Reduktionsmittel-Passivtank Fullstandssensor, Plausibilitat
+4BCE Injektor Zylinder 3, Ansteuerung
+4BCF Injektor Zylinder 4, Ansteuerung
+4BD3 Reduktionsmittel, Plausibilitat
+4BD4 Injektor Zylinder 5, Ansteuerung
+4BD5 Motorlager, Ansteuerung
+4BD6 Motorlager, Ansteuerung
+4BD7 Motorlager, Ansteuerung
+4BD8 Motorlager, Ansteuerung
+4BD9 Injektor Zylinder 6, Ansteuerung
+4BDA Kraftstoff-Vorforderdruckregelung (Layer_NDR1)
+4BDB Kraftstoff-Vorforderdruckregelung (Layer_NDR1)
+4BDC Kraftstoff-Vorforderdruckregelung (Layer_NDR1)
+4BDD Kraftstoff-Vorforderdruckregelung (Layer_NDR1)
+4BDE DDE-Steuergerat intern (EEP)
+4BDF Botschaft (CODIERUNG_PM, 0x395)
+4BE2 Botschaft (GETRIEBEDATEN, 0xBA)
+4BE3 Botschaft (GETRIEBEDATEN, 0xBA)
+4BE4 Uberdrehzahlerkennung
+4BE5 Botschaft (GETRIEBEDATEN_2, 0x1A2)
+4BE6 Botschaft (GETRIEBEDATEN_2, 0x1A2)
+4BE7 Botschaft (GETRIEBEDATEN_2, 0x1A2)
+4BE8 Botschaft (GETRIEBEDATEN_2, 0x1A2)
+4BEB Kraftstoff-Vorforderdruckregelung (Layer_NDR2)
+4BED Kraftstoff-Vorforderdruckregelung (Layer_NDR2)
+4BEE xDFC_EnhSRCMaxT3ExhTMon
+4BF0 NOx-Sensor nach DeNOx-Kat, Signal NOx
+4BF1 NOx-Sensor nach DeNOx-Kat, Versorgungsspannung
+4BF2 Botschaft (WAERMESTROM_KLIMA, 0x1B5)
+4BF3 Botschaft (WAERMESTROM_KLIMA, 0x1B5)
+4BF4 Abgasdifferenzdrucksensor Partikelfilter, Signal
+4BF5 NOx-Sensor vor DeNOx-Kat, Signal NOx
+4BF6 NOx-Sensor vor DeNOx-Kat, Versorgungsspannung
+4BF7 Botschaft (KILOMETERSTAND, 0x330)
+4BF8 Botschaft (KILOMETERSTAND, 0x330)
+4BF9 Abgasdifferenzdrucksensor Partikelfilter, Signal
+4BFC xDFC_ExhFlpLPSRCMin
+4BFD xDFC_ExhFlpLPSRCMax
+4BFE xDFC_EnhSRCMinT3ExhTMon
+4C00 Botschaft (BEDIENUNG_TEMPOMAT, 0x194)
+4C01 Botschaft (BEDIENUNG_TEMPOMAT, 0x194)
+4C02 Botschaft (BEDIENUNG_TEMPOMAT, 0x194)
+4C03 Botschaft (BEDIENUNG_TEMPOMAT, 0x194)
+4C04 Abgastemperatursensor vor Kat, Plausibilitat
+4C06 Botschaft (STAT_ARS, 0x1AC)
+4C07 Botschaft (STAT_ARS, 0x1AC)
+4C08 Botschaft (STAT_ARS, 0x1AC)
+4C09 Abgastemperatursensor vor Partikelfilter, Plausibilitat
+4C0B xDFC_ExhFlpLPSCG
+4C0C xDFC_ExhFlpLPSCB
+4C0D xDFC_ExhFlpLPOL
+4C0E Abgastemperatursensor vor SCR-Kat, Plausibilitat
+4C0F DDE-Steuergerat intern (IVDiaChp_0)
+4C10 xDFC_ExhFlpLPGovDvtMin
+4C11 xDFC_ExhFlpLPGovDvtMax
+4C12 Botschaft (STAT_DSC, 0x19E)
+4C13 Botschaft (STAT_DSC, 0x19E)
+4C15 Botschaft (KLEMMENSTATUS, 0x130)
+4C16 Botschaft (KLEMMENSTATUS, 0x130)
+4C17 Botschaft (KLEMMENSTATUS, 0x130)
+4C18 Botschaft (KLEMMENSTATUS, 0x130)
+4C1B Aussentemperatursensor, Bereich
+4C1C Aussentemperatursensor, Bereich
+4C1D Abgasruckfuhrsteller Positionssensor, Bereich
+4C20 Botschaft (DREHMOMENT_ANF_DSC, 0xB6)
+4C21 Botschaft (DREHMOMENT_ANF_DSC, 0xB6)
+4C22 Botschaft (DREHMOMENT_ANF_DSC, 0xB6)
+4C23 Botschaft (DREHMOMENT_ANF_DSC, 0xB6)
+4C25 Abgasruckfuhrsteller Positionssensor, Bereich
+4C26 Niederdruck Abgasruckfuhrsteller Positionssensor, Bereich
+4C27 Botschaft (GESCHWINDIGKEIT, 0x1A0)
+4C28 Botschaft (GESCHWINDIGKEIT, 0x1A0)
+4C2A Injektoren, Ansteuerung
+4C2B Niederdruck Abgasruckfuhrsteller Positionssensor, Bereich
+4C2C Luftmassenmesser, Bereich
+4C2D Luftmassenmesser, Bereich
+4C3C Botschaft (SOLL_MOM_ANF, 0xBB)
+4C3D Botschaft (SOLL_MOM_ANF, 0xBB)
+4C4D Reduktionsmittel Umpumpeinheit, Ansteuerung
+4C4E Raildruckregelventil, Adaption
+4C4F Raildruckregelventil, Adaption
+4C50 Abgastemperatursensor nach Niederdruck-Abgasruckfuhrkuhler, Plausibilitat
+4C51 Abgastemperatursensor nach Abgasruckfuhrkuhler, Plausibilitat
+4C52 Ladelufttemperatursensor, Plausibilitat
+4C59 Injektoren Bank 2, Ladeschalter
+4C5B Aussentemperatursensor, Plausibilitat
+4C5E Partikelfiltersystem
+4C63 Partikelfiltersystem
+4C6B Abgastemperaturregler, Regelabweichung
+4C6C Abgastemperaturregler, Regelabweichung
+4C6D Abgastemperaturregler, Regelabweichung
+4C70 Abgastemperaturregler, Regelabweichung
+4C72 Reduktionsmittel-Druckleitung Heizung
+4C77 Botschaft (Ladedrucksteller-Diagnoseruckmeldung, 0xXX)
+4C78 Botschaft (Ladedrucksteller-Diagnoseruckmeldung, 0xXX)
+4C7B Reduktionsmittel Dosierventil, Ansteuerung
+4C7C Reduktionsmittel Dosierventil, Ansteuerung
+4C7D Temperatursensoren, Plausibilitat
+4C81 Abgasdruck vor Turbine, Plausibilitat
+4C82 Botschaft (OBDSensDiag, 0xXX)
+4C83 Abgasdruck vor Turbine, Plausibilitat
+4C87 Niederdruck Abgasruckfuhr-Kuhler, Plausibilitat
+4C88 Abgasruckfuhr-Kuhler, Plausibilitat
+4C89 Kuhlmittelthermostat, Plausibilitat
+4C8B Abgasdruck vor Turbine, Plausibilitat
+4C8C Abgasdruck vor Turbine, Plausibilitat
+4C8D xDFC_ASModPIndVolDvtMinLP
+4C8F DDE-Steuergerat intern (CY320)
+4C91 xDFC_ASModPIndVolDvtMin
+4C92 xDFC_ASModPIndVolDvtMaxLP
+4C93 xDFC_ASModPIndVolDvtMax
+4C94 AGR-Kuhler Bypassklappe Positionssensor, Signal
+4C97 Botschaft (ST_DVRG Fahrererkennung, 0x2F1)
+4C98 Botschaft (ST_DVRG Fahrererkennung, 0x2F1)
+4C99 AGR-Kuhler Bypassklappe Positionssensor, Signal
+4C9B Botschaft (ST_DVRG Fahrererkennung, 0x2F1)
+4C9C Botschaft (ST_DVRG Fahrererkennung, 0x2F1)
+4C9E Abgasruckfuhrventil, Plausibilitat
+4C9F Abgasruckfuhrventil, Plausibilitat
+4CA0 Oldruckschalter, Plausibilitat
+4CA1 Motorschutz
+4CA4 Abgasruckfuhrventil, Plausibilitat
+4CA7 Kraftstofftemperatursensor, Plausibilitat
+4CA8 Vorforderdrucksensor, Offset-Test
+4CA9 Abgasruckfuhrsteller Positionssensor, Signal
+4CAE Abgasruckfuhrsteller Positionssensor, Signal
+4CAF DDE-Steuergerat intern (EngICO)
+4CB0 Botschaft (Status_Klemmenanforderung, 0x365)
+4CB1 Botschaft (Status_Klemmenanforderung, 0x365)
+4CB4 Freigabeleitung zum CAS, Ansteuerung
+4CB7 Kupplungsschalter, Plausibilitat
+4CB8 Botschaft (ANZEIGE_GETRIEBE, 0x1D2)
+4CB9 Freigabeleitung zum CAS, Ansteuerung
+4CBE Freigabeleitung zum CAS, Ansteuerung
+4CD7 DDE-Steuergerat intern (MoFVehAccET)
+4CD8 DDE-Steuergerat intern (MoFVehAccErrDiff)
+4CD9 Elektrolufter
+4CE0 Partikelfiltersystem
+4CE1 Aussetzererkennung Zylinder 1
+4CE2 Aussetzererkennung Zylinder 5
+4CE3 Aussetzererkennung Zylinder 3
+4CE4 Raildruck, Plausibiliat
+4CE6 Aussetzererkennung Zylinder 6
+4CE7 Aussetzererkennung Zylinder 2
+4CE8 Aussetzererkennung Zylinder 4
+4CE9 Injektor Zylinder 1, Injektormengenabgleich
+4CEE Injektor Zylinder 2, Injektormengenabgleich
+4CEF Injektor Zylinder 3, Injektormengenabgleich
+4CF0 Aussetzererkennung in mehreren Zylindern
+4CF1 Kuhlmitteltemperatursensor, Plausibilitat
+4CF2 Kuhlmitteltemperatursensor, Plausibilitat
+4CF3 Abgasgegendrucksensor, Signal
+4CF4 Injektor Zylinder 4, Injektormengenabgleich
+4CF6 Kraftstofftemperatursensor, Plausibilitat
+4CF9 Injektor Zylinder 5, Injektormengenabgleich
+4CFE Injektor Zylinder 6, Injektormengenabgleich
+4D00 Abgasgegendrucksensor, Signal
+4D01 Abgasgegendrucksensor
+4D02 Reduktionsmittel Druckregelung, Plausibilitat
+4D03 Abgasgegendrucksensor
+4D08 DeNOx-System, Warn- und Abschaltszenario
+4D10 Reduktionsmittel-Aktivtank Heizung, Plausibilitat
+4D11 Reduktionsmittel Dosierung, Langzeit-Adaption
+4D12 Reduktionsmittel Dosierung, Langzeit-Adaption
+4D13 Partikelfiltersystem
+4D16 DeNOx-System, Effizienz
+4D17 DeNOx-System, Effizienz
+4D18 DeNOx-System, Effizienz
+4D20 Reduktionsmittel Umschaltventil, Plausibilitat
+4D21 Reduktionsmittel-Aktivtank Fullstandssensor, Bereich
+4D22 Reduktionsmittel-Aktivtank Fullstandssensor, Bereich
+4D2A Botschaft (STATUS_EMF, 0x201)
+4D2B Botschaft (STATUS_EMF, 0x201)
+4D2C Botschaft (STATUS_EMF, 0x201)
+4D2D Botschaft (STATUS_EMF, 0x201)
+4D32 Reduktionsmittel-Aktivtank Temperatursensor, Plausibilitat
+4D33 Reduktionsmittel-Aktivtank Temperatursensor, Plausibilitat
+4D35 Reduktionsmittel Dosierventil, Plausibilitat
+4D36 Reduktionsmittel Drucksensor, Plausibilitat
+4D37 Reduktionsmittel Drucksensor, Plausibilitat
+4D3A Botschaft (STELLANF_EMF, 0x1A7)
+4D3B Botschaft (STELLANF_EMF, 0x1A7)
+4D3C Botschaft (STELLANF_EMF, 0x1A7)
+4D3D Botschaft (STELLANF_EMF, 0x1A7)
+4D40 Partikelfiltersystem
+4D41 Reduktionsmittel Umpumpeinheit, Ansteuerung
+4D42 Reduktionsmittel Umpumpeinheit, Ansteuerung
+4D43 Reduktionsmittel Umpumpeinheit, Ansteuerung
+4D44 Lambdasonden, Plausibilitat
+4D4A Partikelfiltersystem
+4D4C Lambdasonde, Druckkompensation
+4D4D Lambdasonde, Druckkompensation
+4D51 Reduktionsmittel Drucksensor, Bereich
+4D52 Reduktionsmittel Drucksensor, Bereich
+4D57 Reduktionsmittel-Passivtank Fullstandssensor, Bereich
+4D58 Reduktionsmittel-Passivtank Fullstandssensor, Bereich
+4D5C Abgastemperatursensor vor SCR-Kat, Bereich
+4D5D Abgastemperatursensor vor SCR-Kat, Bereich
+4D5F DDE-Steuergerat intern (MoCADCVltgRatio)
+4D62 Abgasruckfuhr-Kuhler, Plausibilitat
+4D64 DDE-Steuergerat intern (MoCSOPTimeOut)
+4D66 Niederdruck Abgasruckfuhr-Kuhler, Plausibilitat
+4D69 Funktionale Steuergerateuberwachung, Fahrpedalmodul
+4D6C Abgastemperatursensor vor Partikelfilter, Bereich
+4D6D Abgastemperatursensor vor Partikelfilter, Bereich
+4D6E DDE-Steuergerat intern (MoFESpd)
+4D6F DDE-Steuergerat intern (MoFInjDatPhi)
+4D70 Drosselklappe, Plausibilitat
+4D71 Abgastemperatursensor vor Katalysator, Bereich
+4D72 Abgastemperatursensor vor Katalysator, Bereich
+4D76 Ladelufttemperatursensor, Plausibilitat
+4D80 Abgastemperatursensor nach Abgasruckfuhrkuhler, Plausibilitat
+4D82 Abgastemperatursensor nach Niederdruck-Abgasruckfuhrkuhler, Signal
+4D83 Abgastemperatursensor nach Niederdruck-Abgasruckfuhrkuhler, Signal
+4D84 Abgasdifferenzdrucksensor Partikelfilter, Plausibilitat
+4D86 Reduktionsmittel Dosierventil
+4D87 Abgastemperatursensor nach Abgasruckfuhrkuhler, Signal
+4D88 Abgastemperatursensor nach Abgasruckfuhrkuhler, Signal
+4D8C Steuergeratetemperatursensor, Bereich
+4D8D Steuergeratetemperatursensor, Bereich
+4D8F Abgastemperatursensor vor Partikelfilter, Plausibilitat
+4D90 Abgastemperatursensor nach Abgasruckfuhrkuhler, Bereich
+4D91 Abgastemperatursensor nach Abgasruckfuhrkuhler, Bereich
+4D95 Aussentemperatursensor, Plausibilitat
+4D96 Abgasdrucksensor vor Turbine, Bereich
+4D97 Abgasdrucksensor vor Turbine, Bereich
+4D99 Partikelfiltersystem
+4D9C Abgasgegendrucksensor vor Partikelfilter, Bereich
+4D9D Abgasgegendrucksensor vor Partikelfilter, Bereich
+4DA0 Abgasdifferenzdrucksensor Partikelfilter, Plausibilitat
+4DA1 AGR-Kuhler Bypassklappe Positionssensor, Bereich
+4DA2 AGR-Kuhler Bypassklappe Positionssensor, Bereich
+4DA7 Niederdruck Abgasruckfuhrsteller, Ansteuerung
+4DA9 Partikelfiltersystem, Plausibilitat
+4DAC Drosselklappensteller, Ansteuerung
+4DAD Drosselklappensteller, Ansteuerung
+4DAE Partikelfiltersystem, Plausibilitat
+4DAF Partikelfiltersystem
+4DB1 Ladedrucksteller (VNT), Ansteuerung
+4DB2 Ladedrucksteller (VNT), Ansteuerung
+4DB3 Ladedrucksteller (VNT), Ansteuerung
+4DB4 EWS-Manipulationsschutz
+4DB5 Ladedrucksteller (VNT), Ansteuerung
+4DB6 Drosselklappensteller Ausgang 2 (DC-), Ansteuerung
+4DB7 Drosselklappensteller Ausgang 1 (DC-), Ansteuerung
+4DBC Drosselklappensteller Ausgang 2 (DC+), Ansteuerung
+4DBD Drosselklappensteller Ausgang 1 (DC+), Ansteuerung
+4DBF EWS-Manipulationsschutz
+4DC0 Drosselklappensteller, Ansteuerung
+4DC2 Drosselklappensteller, Ansteuerung
+4DC3 Drosselklappensteller, Ansteuerung
+4DC5 Drosselklappensteller, Ansteuerung
+4DDC Botschaft (ANZEIGE_GETRIEBE, 0x1D2)
+4DDD Botschaft (ANZEIGE_GETRIEBE, 0x1D2)
+4DE4 Botschaft EWS-DDE fehlerhaft
+4DEC Leerlaufdrehzahl, Plausibilitat
+4DED Leerlaufdrehzahl, Plausibilitat
+4DEE Botschaft EWS-DDE fehlerhaft
+4DF0 Botschaft (DREHMOMENT_ANF_EGS, 0xB5)
+4DF1 Botschaft (DREHMOMENT_ANF_EGS, 0xB5)
+4DF2 Botschaft (DREHMOMENT_ANF_EGS, 0xB5)
+4DF3 Botschaft (DREHMOMENT_ANF_EGS, 0xB5)
+4DF7 DDE-Steuergerat intern (CoVMErrL2)
+4DF9 Drosselklappensteller Positionssensor, Signal
+4DFB Motorabstellzeit
+4DFC Botschaft (SSM_Reply, 0xE8)
+4DFD Botschaft (SSM_Reply, 0xE8)
+4DFE Drosselklappensteller Positionssensor, Signal
+4DFF Drallklappensteller, Positionsregelung
+4E04 Drallklappensteller, Positionsregelung
+4E09 Drallklappe, Plausibilitat
+4E0E Drallklappensteller Position, Langzeit-Drift
+4E0F Drallklappe, Plausibilitat
+4E14 Drallklappensteller Position, Kurzzeit-Drift
+4E19 Drallklappensteller Positionssensor, Signal
+4E1E Drallklappensteller Positionssensor, Signal
+4E1F Elektrischer Zuheizer 4 (nv)
+CD87 Antriebsstrang CAN-Bus

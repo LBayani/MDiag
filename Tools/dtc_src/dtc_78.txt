@@ -1,0 +1,73 @@
+9C48 mixing air flap left (LIN)
+9C49 mixing air flap right (LIN)
+9C4A fresh air/recirculation/pressure valve (LIN)
+9C4B de frost flap (LIN)
+9C4C Fu room flap (LIN)
+9C4D Central drive (LIN)
+9C4E Layering flap (LIN)
+9C50 Fondbel ftungsklappe (LIN)
+9C52 Bel ftungsklappe (LIN)
+9C53 PTC (LIN)
+9C54 Auto addressing (LIN)
+9C56 Tempera turf counter Fu room
+9C58 Tempera turf counter Interior
+9C5F Tempera turf counter Bel ftung
+9C61 5V output peripherals
+9C62 tempering type URF counter evaporator
+9C63 Switch control disk
+9C6C 12V output peripherals
+9C6E Sun sensor
+9C75 under - / berspannung
+9C7B hlergebl se Innenraumf
+9C8F Power management intervention
+9C90 Steuerger t broken
+9C97 Schichtungspoti
+9CA7 Saving active
+9CA8 heating system shutdown
+9CA9 heater communication
+9CB0 Heater GL hstift
+9CB1 Heater Brennluftgebl se
+9CB2 heating water pump
+9CB3 Heater solenoid valve
+9CB4 Heater metering pump
+9CB5 Heating temperature sensor
+9CB6 heater over / under voltage
+9CB7 heater GER t
+9CB8 Berhitzungssensor heater
+9CB9 heater flame boot
+9CBA Heating heating fuel Pres
+9CBB Heater LIN communication
+9CBC heating system
+9CBD Heater shut-off valve
+9CBE DTC button
+E704 CAN-BUS. Physical bus error
+E707 Can Bus off
+E714 Can message of terminal status
+E715 Can message au entemperatur
+E716 Can message Dim
+E717 Can message engine data
+E718 Can message status print K ltekreislauf
+E719 Can message mileage/reach
+E71A Can message torque 3
+E71B Can message of W rmestrom motor
+E71C Can message speed
+E71D Can message status PDC
+E71E Can-Botschaft Status BFS
+E71F Can-Botschaft Status FAS
+E720 Can message power management consumer control
+E721 Can message status sensor AUC
+E722 Can message key status Funkschl
+E723 CAN message status fitting disc front
+E724 CAN message status stratification Fund
+E725 The inside door handle lighting is controlled via CAN message by the ILC.
+E726 CAN message units
+E727 CAN-Botschaft LCD-Leuchtdichte
+E728 CAN message relative time
+E729 CAN message status HDC
+E72A CAN message status water valve
+E72B CAN message status of auxiliary water pump
+E72C CAN message crash
+E72D The inside door handle lighting is controlled via CAN message by the ILC.
+E72E CAN message status MSA
+E72F CAN message status DSC
+FFFF unknown fault location

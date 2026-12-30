@@ -1,0 +1,56 @@
+5209 Klemme 30: Unterspannung
+520A Klemme 30: Uberspannung
+520B Klemme 30: Leitungsunterbrechung
+520C Klemme 30g: Unterspannung
+520D Klemme 30g: Leitungsunterbrechung
+5212 Motorlagesensor: fehlerhaft
+5213 Stellmotor: Fehler Lastkreis
+5214 Elektrischer Lastkreis: fehlerhaft
+5215 Steuergerat: interner Fehler (Watchdog)
+5216 Steuergerat: Ubertemperatur
+5219 Steuergerat: EEPROM Schreib-Lese-Fehler
+521A Steuergerat: EEPROM End of Life
+521C Steuergerat: nicht kodiert
+521D Kodierdaten: unplausibel
+521E Steuergerat: unerlaubter Kreuztausch
+521F Gestelltes Moment ausserhalb Momentenkennlinie
+5220 Anschlagsuche: unplausibel
+5221 Ankerkreiswiderstand: unplausibel
+5222 Steuergerat: Fehler Gesamtsystem
+5223 Ende Lebensdauer Getriebe erreicht
+5224 VTG: Olverschleiss
+5225 Klassierung: fehlt
+5226 Erstkalibrierung: fehlt
+5227 Kalibrierung: fehlerhaft
+522A Steuergerat: interner Fehler (Watchdog, unerwarteter Reset)
+522B Steuergerat: interner Fehler (Watchdog, deaktiviert)
+522D Steuergerat: interner Fehler
+522E Offset-Kompensation: fehlerhaft
+5245 Falschverbau - Allradverteilergetriebe passt nicht zur Fahrzeugvariante
+5246 Falschverbau - Allradverteilergetriebe ATCx5L passt nicht zur Fahrzeugvariante
+5247 VTG: Kalibrierwinkelabweichung ausserhalb Toleranz
+5248 VTG: Klassierungsplausibilisierung fehlgeschlagen oder nicht durchfuhrbar
+5249 Allradverteilergetriebe temporar stillgelegt
+524A Allradverteilergetriebe temporar stillgelegt - Aktuatorschutz
+524D Unerwartete Deaktivierung PWM
+524E Motorlagesensor: fehlerhaft
+524F Schutzfunktion Antriebsstrang deaktiviert
+5252 Gestelltes Moment ausserhalb Momentenkennlinie
+CF4B PT-CAN Kommunikationsfehler
+CF57 Botschaft (Engine 1, 1D0): Botschaft fehlt
+CF5D Botschaft (Kilometerstand/Reichweite, 330): Botschaft fehlt
+CF5E Botschaft (Klemmenstatus, 130): Botschaft fehlt
+CF60 Botschaft (Sollmomentanforderung, BB): Botschaft fehlt
+CF63 Botschaft (Drehmoment 3 PT-CAN, AA): Botschaft fehlt
+CF6D Botschaft (Kilometerstand/Reichweite, 330): Fehler in der Botschaft
+CF6E Botschaft (Klemmenstatus, 130): Fehler in der Botschaft
+CF70 Botschaft (Sollmomentanforderung, BB): Fehler in der Botschaft
+CF73 Botschaft (Drehmoment 3 PT-CAN, AA): Fehler in der Botschaft
+CF77 Botschaft (Engine 1, 1D0): unplausibles Signal oder Wert
+CF7D Signal vom Kombiinstrument: Kilometerstand/Reichweite
+CF7E Signal vom CAS: Klemmenstatus
+CF80 Signal von der DSC: Sollmomentenanforderung
+CF83 Signal von der Motorsteuerung: Drehmoment 3
+CF86 Botschaft (Drehmoment 3 PT-CAN, AA): Botschaft fehlt
+CF8C Pruefstandsmodus
+FFFF unbekannter Fehlerort

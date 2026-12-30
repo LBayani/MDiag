@@ -1,0 +1,18 @@
+MDiag, personal non-commercial build.
+
+The mtp03 session scheme (channel names, frames, registration order, tester preference, DDE7 and KOMBI
+measurement requests) is derived from BMW CIC Sport Data 1.1.11,
+Copyright (c) 2026 BMW CIC Sport Data Contributors,
+MIT + NO CLAUDE + NON-COMMERCIAL License (MITNC-NC-1.0), full text in LICENSE-SportData.txt.
+Any copy or derivative stays subject to Section 2 and Section 3 of that license.
+https://github.com/wangshihao0726-lang/bmw-cic-sport-data
+
+Required Notice: Copyright (c) 2026 josemalm32 (https://github.com/josemalm32)
+applies to the parts taken from these projects, PolyForm Noncommercial License 1.0.0, https://polyformproject.org/licenses/noncommercial/1.0.0
+- BMW Diagnostics, https://github.com/josemalm32/cic-bmw-diagnostics : fault descriptions (dtc_*.txt).
+  English texts (dte_*.txt) are a translation of that catalog made by Tools/translate_dtc.py.
+- CIC Live Monitor, https://github.com/josemalm32/cic-live-monitor : engine measurement numbers.
+- CIC xDrive, https://github.com/josemalm32/cic-xdrive : xDrive clutch request.
+- CIC Plugin Framework (CFW), https://github.com/josemalm32/cic-plugin-framework : runtime and SDK.
+
+LVGL: MIT. Font: Inter, SIL OFL 1.1, see FONT-OFL.txt.

@@ -1,0 +1,129 @@
+A0A8 BSW RAM CRC error
+A0A9 BSW system error
+A0AA BSW register error
+A0AB BSW ProgFlash CRC error
+A0AC BSW ECU error COP CM TRAP
+A0AD EEPROM write error
+A0AE Energy saving mode active
+A0AF Error external watchdog
+A0B0 ECU input, brake light
+A0B1 ECU input, P/N
+A0B2 Error CAS supply
+A0B3 Error starter activation KL50
+A0B4 Error engine start, starter operation
+A0B5 Speed signal detection error
+A0B6 Interlock PLOCK error
+A0B8 Hall sensor latched short circuit
+A0B9 Hall sensor eject short circuit
+A0BA Hall sensor SSTA short circuit
+A0BB Hall sensor SSTB short circuit
+A0BC Solenoid AZSP
+A0BD Driver KL15 WUP short circuit
+A0BE Driver KL15 1 vehicle short circuit
+A0BF Driver KL15 2 vehicle short circuit
+A0C0 Driver KL15 3 vehicle short circuit
+A0C1 Driver KL50L short circuit
+A0C2 Driver KL50RS short circuit
+A0C3 Driver KL15 WUP RS short circuit
+A0C4 Driver KL15 4 vehicle short circuit
+A0C5 MFS signal missing
+A0C6 Driver KLR short circuit
+A0C7 Driver KLR MRS short circuit
+A0C8 Comfort access, lock cylinder, driver door
+A0CC Comfort access, remote control
+A0CF Comfort access, outer door handle
+A0E0 Central locking button, lock
+A0E1 Central locking button, unlock
+A0E2 Dummy 1
+A0E3 Dummy 2
+A0E4 Dummy 3
+A0E5 Dummy 4
+A0E6 Dummy 5
+A0E7 Dummy 6
+A0E8 Dummy 7
+A0E9 Dummy 8
+A0EA Dummy 9
+A0EB Dummy A
+A0EC Dummy B
+A0ED Dummy C
+A0EE Dummy D
+A0EF Dummy E
+A0F0 Error base station antenna
+A0F1 Error transponder Page3
+A0F2 Error type, spare key
+A0F3 Error transponder crypto data
+A0F4 Error transponder authentication
+A0F5 Dummy G
+A0F6 Dummy H
+A0F7 Dummy I
+A0F8 Dummy J
+A0F9 Dummy K
+A0FA Dummy L
+A0FB Dummy M
+A0FC Dummy N
+A0FD Dummy O
+A0FE Dummy P
+A0FF Dummy Q
+A100 DME lost
+A101 EWS4 EEPROM CRC error
+A102 EWS4 tamper protection
+A103 EWS4 CAS bus error
+A104 EWS4 FSC SecretKey memory error
+A105 EWS4 FSC error
+A106 EWS4 Random error
+A107 EWS4 CAN Frame error
+A108 EWS4 CAN telegram syntax error
+A109 EWS4 telegram type error
+A10A EWS4 Timing Chall Resp error
+A10B EWS4 CalcTo error
+A10C EWS4 state error
+A110 ELV SW CAS error 1
+A111 ELV HW CAS error 1
+A112 ELV ECU HW steering lock error
+A113 ELV ECU Sensor error
+A114 ELV ECU communication error
+A115 ELV ECU sequence error 1
+A116 ELV ECU abort error
+A117 ASW SW CAS error 2
+A118 ASW speed signal detection error
+A119 ELV HW CAS error 3
+A11A ELV Hsd error
+A11B ELV Lsd error
+A11C FLAG NOT ALLOWED
+A11D ASW KL30 error
+A11E ELV P star point error
+A11F ELV M star point error
+A120 KL30g short circuit
+A121 Driver LED short circuit
+A122 Driver VCC12 short circuit
+A123 Driver VCC34 short circuit
+A124 Error terminal state
+A125 Error MSA request
+A126 Implausible ACK KL15 Off
+A127 Error ACK KL15 Off before request
+A128 KL15 automatic switch-off due to OSFG
+D904 K CAN line fault
+D905 K CAN HIGH
+D906 Ground shift
+D907 BUS OFF
+D90C CAN ENG error
+D90D CAN error 2 lines
+D93C Error value received
+D93D Implausible signal
+D93E Telegram timeout on receive
+D93F Error receiving NM message
+D940 Error value sent
+D941 Implausible signal 1
+D942 Telegram timeout on send
+E904 K CAN LOW PER
+E905 K CAN HIGH PER
+E906 Ground shift PER
+E93C Error value received PER
+E93D Implausible signal PER
+E93E Telegram timeout on receive PER
+E93F Error receiving NM message PER
+E940 Error value sent PER
+E941 Implausible signal 1 PER
+E942 Telegram timeout on send PER
+E943 Error sending NM message PER
+FFFF Unknown fault
